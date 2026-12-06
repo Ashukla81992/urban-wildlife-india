@@ -1,9 +1,15 @@
 baseURL = "/"
 languageCode = "en-gb"
 title = "Urban Wildlife India"
+enableRobotsTXT = true
 
 [params]
-  description = "A curated gallery of urban wildlife photography across India."
+  description = "Original urban wildlife photography from Indian cities: birds, street dogs, snakes, kites, kingfishers, herons, parakeets and more, photographed where the wild meets the city."
+  homeTitle = "Urban Wildlife India – Wildlife Photography of Birds & Animals in Indian Cities"
+  # Links shown in the footer and in structured data (leave a value empty to hide it)
+  xURL = "https://x.com/UrbanWildlifeIn"
+  redbubbleURL = ""
+  openseaURL = ""
   author = "@urbanwildlifeindia"
   watermark = "@urbanwildlifeindia"
   # PhotoSwipe lightbox version

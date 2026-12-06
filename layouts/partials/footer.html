@@ -4,5 +4,16 @@
       &copy; {{ now.Year }} {{ .Site.Title }} &mdash; All photographs are original works and protected under copyright law.
     </p>
     <p class="footer-handle">{{ .Site.Params.author }}</p>
+    <p class="footer-links">
+      {{ with .Site.Params.xURL }}<a href="{{ . }}" rel="me">X / Twitter</a>{{ end }}
+      {{ with .Site.Params.redbubbleURL }} · <a href="{{ . }}">Prints &amp; T-shirts on Redbubble</a>{{ end }}
+      {{ with .Site.Params.openseaURL }} · <a href="{{ . }}">NFTs on OpenSea</a>{{ end }}
+    </p>
+    <p class="footer-links">More by the same creator:
+      <a href="https://solar-system-five-alpha.vercel.app/">3D Solar System</a> ·
+      <a href="https://onepieceinfosite-six.vercel.app/">One Piece World Map</a> ·
+      <a href="https://kingdom-chaos.vercel.app/">Kingdom of Four Gems</a> ·
+      <a href="https://abaloneonline.vercel.app/">Abalone Online</a>
+    </p>
   </div>
 </footer>

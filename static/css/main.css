@@ -656,6 +656,8 @@ a:hover { color: var(--text); }
 
 .footer-copy { font-size: 0.72rem; color: var(--text-muted); }
 .footer-handle { font-size: 0.75rem; color: var(--accent); }
+.footer-links { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.4rem; }
+.footer-links a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
 /* ── PhotoSwipe overrides ── */
 .pswp { --pswp-bg: #0a0a0a; }
