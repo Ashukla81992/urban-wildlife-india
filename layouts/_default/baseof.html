@@ -6,14 +6,49 @@
   <meta name="google-site-verification" content="{{ . }}" />
   {{- end }}
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
+  {{- $desc := "" -}}
+  {{- with .Description -}}{{ $desc = . }}{{- else -}}
+    {{- if and .IsPage .Params.species -}}
+      {{- $desc = printf "%s photographed in %s. %s Original urban wildlife photography from India." .Params.species (.Params.location | default "India") (.Params.caption | default "") -}}
+    {{- else -}}{{ $desc = .Site.Params.description }}{{- end -}}
+  {{- end -}}
+  {{- $desc = $desc | plainify | replaceRE `\s+` " " | strings.TrimSpace -}}
+  {{- $title := printf "%s | %s" .Title .Site.Title -}}
+  {{- if .IsHome -}}{{ $title = .Site.Params.homeTitle | default .Site.Title }}{{- end -}}
+  {{- $ogImage := "" -}}
+  {{- $cover := "" -}}
+  {{- if .IsPage -}}{{ $cover = .Resources.GetMatch "cover.*" }}{{- end -}}
+  {{- with $cover -}}{{ $ogImage = (.Fit "1200x900 webp q82").Permalink }}{{- end -}}
+  {{- with .Params.cover_image -}}{{ $ogImage = . | absURL }}{{- end -}}
+  <meta name="description" content="{{ $desc }}" />
   <meta name="author" content="{{ .Site.Params.author }}" />
-  <meta property="og:title" content="{{ .Title }} | {{ .Site.Title }}" />
-  <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
-  {{ with .Params.cover_image }}
-  <meta property="og:image" content="{{ . | absURL }}" />
-  {{ end }}
-  <title>{{ .Title }} | {{ .Site.Title }}</title>
+  <link rel="canonical" href="{{ .Permalink }}" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
+  <meta property="og:site_name" content="{{ .Site.Title }}" />
+  <meta property="og:url" content="{{ .Permalink }}" />
+  <meta property="og:title" content="{{ $title }}" />
+  <meta property="og:description" content="{{ $desc }}" />
+  {{ with $ogImage }}<meta property="og:image" content="{{ . }}" />
+  <meta name="twitter:image" content="{{ . }}" />{{ end }}
+  <meta name="twitter:card" content="{{ if $ogImage }}summary_large_image{{ else }}summary{{ end }}" />
+  <meta name="twitter:title" content="{{ $title }}" />
+  <meta name="twitter:description" content="{{ $desc }}" />
+  {{ with .Site.Params.xURL }}<meta name="twitter:site" content="@UrbanWildlifeIn" />{{ end }}
+  {{- if and .IsPage $cover -}}
+  {{- $img := $cover.Fit "1600x1200 webp q85" -}}
+  {{- $ld := dict "@context" "https://schema.org" "@type" "ImageObject" "name" .Title "contentUrl" $img.Permalink "url" .Permalink "description" $desc "caption" (.Params.caption | default .Title) "creditText" .Site.Title "creator" (dict "@type" "Person" "name" .Site.Params.author) "copyrightNotice" (printf "© %s" .Site.Title) "width" $img.Width "height" $img.Height -}}
+  {{- with .Params.location }}{{ $ld = merge $ld (dict "contentLocation" (dict "@type" "Place" "name" .)) }}{{ end -}}
+  {{- with .Params.date }}{{ $ld = merge $ld (dict "dateCreated" (time.Format "2006-01-02" .)) }}{{ end -}}
+  {{- with .Site.Params.redbubbleURL }}{{ $ld = merge $ld (dict "acquireLicensePage" .) }}{{ end -}}
+  <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+  {{- end -}}
+  {{- if .IsHome -}}
+  {{- $same := slice -}}
+  {{- range slice .Site.Params.xURL .Site.Params.redbubbleURL .Site.Params.openseaURL }}{{ with . }}{{ $same = $same | append . }}{{ end }}{{ end -}}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.Home.Permalink "description" $desc "sameAs" $same | jsonify | safeJS }}</script>
+  {{- end }}
+  <title>{{ $title }}</title>
 
   {{/* PhotoSwipe CSS */}}
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.3/dist/photoswipe.min.css" />
