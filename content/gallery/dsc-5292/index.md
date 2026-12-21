@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO280"
 caption: "Black-winged Kite (Elanus caeruleus)."
-description: "Black-winged Kite. Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel over open ground"
+description: "Black-winged Kite: Black-winged Kite. Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel over open gr"
 categories: ["Birds"]
 animals: ["Black-winged Kite"]
 places: ["India"]

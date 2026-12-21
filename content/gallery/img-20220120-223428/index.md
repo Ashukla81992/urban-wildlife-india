@@ -1,5 +1,5 @@
 ---
-title: "Praying Mantis, hidden among leaves"
+title: "Mantis in the leaves, hidden master"
 date: 2022-01-20
 location: "India"
 species: "Praying Mantis (Mantodea)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO250"
 caption: "Praying Mantis (Mantodea), hidden among leaves."
-description: "Praying Mantis, hidden among leaves. A mantis can turn its head almost all the way round, and it watches the photographer as closely as the photographer watch"
+description: "Praying Mantis: Mantis in the leaves, hidden master. A mantis can turn its head almost all the way round, and it watches the photographer as closely as the ph"
 categories: ["Insects & Spiders"]
 animals: ["Praying Mantis"]
 places: ["India"]

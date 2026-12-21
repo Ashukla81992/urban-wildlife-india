@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Grey Hornbill (Ocyceros birostris)."
-description: "Indian Grey Hornbill. Hornbills are fig specialists and important seed dispersers"
+description: "Indian Grey Hornbill: Indian Grey Hornbill. Hornbills are fig specialists and important seed dispersers"
 categories: ["Birds"]
 animals: ["Indian Grey Hornbill"]
 places: ["India"]

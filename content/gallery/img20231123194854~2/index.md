@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Pariah Dog (Canis lupus familiaris)."
-description: "Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside people"
+description: "Indian Pariah Dog: Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside peop"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]
@@ -24,6 +24,6 @@ The Indian pariah dog is one of the oldest dog types in the world, shaped by tho
 
 Mammals in the city live in the gaps we leave them: old trees, empty plots, lake edges and the kindness of neighbours.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I kept my distance, used a long lens and moved on before it showed any sign of stress.

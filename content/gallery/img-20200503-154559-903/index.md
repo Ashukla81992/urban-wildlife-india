@@ -1,5 +1,5 @@
 ---
-title: "House Sparrow (male)"
+title: "Sparrow in the leaves, chirping secrets"
 date: 2020-01-01
 location: "India"
 species: "House Sparrow (male) (Passer domesticus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "House Sparrow (male) (Passer domesticus)."
-description: "House Sparrow (male). The male sparrow wears a grey crown and a black bib that grows larger as he matures."
+description: "House Sparrow (male): Sparrow in the leaves, chirping secrets. The male sparrow wears a grey crown and a black bib that grows larger as he matures."
 categories: ["Birds"]
 animals: ["House Sparrow"]
 places: ["India"]
@@ -23,6 +23,6 @@ The male sparrow wears a grey crown and a black bib that grows larger as he matu
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

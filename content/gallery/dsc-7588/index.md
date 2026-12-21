@@ -1,5 +1,5 @@
 ---
-title: "White Pekin Duck"
+title: "Pekin duck parade"
 date: 2023-06-17
 location: "India"
 species: "White Pekin Duck (Anas platyrhynchos domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "White Pekin Duck (Anas platyrhynchos domesticus)."
-description: "White Pekin Duck. Snow-white Pekin ducks are domestic birds, but they share our lakes with wild species"
+description: "White Pekin Duck: Pekin duck parade. Snow-white Pekin ducks are domestic birds, but they share our lakes with wild species"
 categories: ["Birds"]
 animals: ["White Pekin Duck"]
 places: ["India"]

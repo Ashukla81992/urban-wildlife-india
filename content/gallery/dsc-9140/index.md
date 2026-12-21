@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Cattle (Zebu) (Bos indicus)."
-description: "Indian Cattle (Zebu). Free-roaming cattle are a familiar part of Indian streets and fields."
+description: "Indian Cattle (Zebu): Indian Cattle (Zebu). Free-roaming cattle are a familiar part of Indian streets and fields."
 categories: ["Mammals"]
 animals: ["Indian Cattle"]
 places: ["India"]

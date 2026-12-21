@@ -1,5 +1,5 @@
 ---
-title: "Indian Black Turtle basking beside a coot"
+title: "Log timeshare, two tenants"
 date: 2024-09-22
 location: "Kannamangala Lake, Bengaluru"
 species: "Indian Black Turtle (Melanochelys trijuga)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Black Turtle (Melanochelys trijuga), basking beside a coot."
-description: "Indian Black Turtle basking beside a coot. Freshwater turtles haul out on logs to warm up in the sun"
+description: "Indian Black Turtle: Log timeshare, two tenants. Freshwater turtles haul out on logs to warm up in the sun"
 categories: ["Reptiles"]
 animals: ["Indian Black Turtle"]
 places: ["Bengaluru"]

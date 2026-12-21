@@ -1,5 +1,5 @@
 ---
-title: "Ashy Drongo"
+title: "Tail longer than my patience"
 date: 2023-12-30
 location: "India"
 species: "Ashy Drongo (Dicrurus leucophaeus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Ashy Drongo (Dicrurus leucophaeus)."
-description: "Ashy Drongo. A slate-grey drongo with a long forked tail and a ruby eye, usually seen in wooded gardens in winter."
+description: "Ashy Drongo: Tail longer than my patience. A slate-grey drongo with a long forked tail and a ruby eye, usually seen in wooded gardens in winter."
 categories: ["Birds"]
 animals: ["Ashy Drongo"]
 places: ["India"]

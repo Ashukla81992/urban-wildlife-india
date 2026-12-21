@@ -1,5 +1,5 @@
 ---
-title: "Purple Heart"
+title: "Purple foliage, green ambitions"
 date: 2024-03-21
 location: "India"
 species: "Purple Heart (Tradescantia pallida)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Purple Heart (Tradescantia pallida)."
-description: "Purple Heart. A hardy ornamental plant whose small pink flowers attract bees on balconies."
+description: "Purple Heart: Purple foliage, green ambitions. A hardy ornamental plant whose small pink flowers attract bees on balconies."
 categories: ["Plants & Fungi"]
 animals: ["Purple Heart"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Cotton Stainer Bug"
+title: "Red bug, black spots, big attitude"
 date: 2020-10-13
 location: "India"
 species: "Cotton Stainer Bug (Dysdercus cingulatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Cotton Stainer Bug (Dysdercus cingulatus)."
-description: "Cotton Stainer Bug. Red-and-black cotton stainers gather on mallow plants, often in large mating clusters."
+description: "Cotton Stainer Bug: Red bug, black spots, big attitude. Red-and-black cotton stainers gather on mallow plants, often in large mating clusters."
 categories: ["Insects & Spiders"]
 animals: ["Cotton Stainer Bug"]
 places: ["India"]

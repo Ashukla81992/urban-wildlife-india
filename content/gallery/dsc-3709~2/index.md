@@ -1,5 +1,5 @@
 ---
-title: "Green Bee-eater"
+title: "Two bee-eaters, one wire, no personal space"
 date: 2020-01-01
 location: "India"
 species: "Green Bee-eater (Merops orientalis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Green Bee-eater (Merops orientalis)."
-description: "Green Bee-eater. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees and dragonflies"
+description: "Green Bee-eater: Two bee-eaters, one wire, no personal space. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees"
 categories: ["Birds"]
 animals: ["Green Bee-eater"]
 places: ["India"]
@@ -23,6 +23,6 @@ The Green Bee-eater is a jewel of open country, sallying out from wires and twig
 
 Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I kept my distance, used a long lens and moved on before it showed any sign of stress.

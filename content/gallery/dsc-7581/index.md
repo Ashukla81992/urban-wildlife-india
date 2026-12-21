@@ -1,5 +1,5 @@
 ---
-title: "Domestic Duck"
+title: "White duck, close-up and personal"
 date: 2023-06-17
 location: "India"
 species: "Domestic Duck (Anas platyrhynchos domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO450"
 caption: "Domestic Duck (Anas platyrhynchos domesticus)."
-description: "Domestic Duck. Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wild relatives."
+description: "Domestic Duck: White duck, close-up and personal. Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wild relativ"
 categories: ["Birds"]
 animals: ["Domestic Duck"]
 places: ["India"]

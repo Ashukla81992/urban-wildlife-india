@@ -1,5 +1,5 @@
 ---
-title: "Indian Grey Hornbill"
+title: "Hornbill in the papaya leaves, eyeing breakfast"
 date: 2023-04-29
 location: "India"
 species: "Indian Grey Hornbill (Ocyceros birostris)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Grey Hornbill (Ocyceros birostris)."
-description: "Indian Grey Hornbill. Hornbills are fig specialists and important seed dispersers"
+description: "Indian Grey Hornbill: Hornbill in the papaya leaves, eyeing breakfast. Hornbills are fig specialists and important seed dispersers"
 categories: ["Birds"]
 animals: ["Indian Grey Hornbill"]
 places: ["India"]

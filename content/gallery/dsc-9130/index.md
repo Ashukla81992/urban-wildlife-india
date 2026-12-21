@@ -1,5 +1,5 @@
 ---
-title: "House Sparrow, female at a birdhouse"
+title: "Sparrow checking the rent on the birdhouse"
 date: 2024-03-22
 location: "India"
 species: "House Sparrow (Passer domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO100"
 caption: "House Sparrow (Passer domesticus), female at a birdhouse."
-description: "House Sparrow, female at a birdhouse. Once everywhere, House Sparrows have declined in many Indian cities as old buildings with nooks have disappeared"
+description: "House Sparrow: Sparrow checking the rent on the birdhouse. Once everywhere, House Sparrows have declined in many Indian cities as old buildings with nooks hav"
 categories: ["Birds"]
 animals: ["House Sparrow"]
 places: ["India"]

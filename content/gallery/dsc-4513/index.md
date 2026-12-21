@@ -1,5 +1,5 @@
 ---
-title: "Jumping Spider on a marigold"
+title: "Jumping spider in the marigold"
 date: 2020-11-15
 location: "India"
 species: "Jumping Spider (Salticidae)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Jumping Spider (Salticidae), on a marigold."
-description: "Jumping Spider on a marigold. Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats"
+description: "Jumping Spider: Jumping spider in the marigold. Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats"
 categories: ["Insects & Spiders"]
 animals: ["Jumping Spider"]
 places: ["India"]

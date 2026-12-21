@@ -1,5 +1,5 @@
 ---
-title: "Common Moorhen on its nest"
+title: "Moorhen in the shadows, secret agent"
 date: 2024-07-20
 location: "India"
 species: "Common Moorhen (Gallinula chloropus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Common Moorhen (Gallinula chloropus), on its nest."
-description: "Common Moorhen on its nest. The red-and-yellow bill and the white flash under the tail make the moorhen easy to pick out among floating plants"
+description: "Common Moorhen: Moorhen in the shadows, secret agent. The red-and-yellow bill and the white flash under the tail make the moorhen easy to pick out among float"
 categories: ["Birds"]
 animals: ["Common Moorhen"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Wasp Moth"
+title: "Wasp moth, dressed for a gala"
 date: 2021-03-15
 location: "India"
 species: "Wasp Moth (Amata sp.)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO640"
 caption: "Wasp Moth (Amata sp.)."
-description: "Wasp Moth. A day-flying moth dressed like a wasp, a clever trick that keeps birds at a distance."
+description: "Wasp Moth: Wasp moth, dressed for a gala. A day-flying moth dressed like a wasp, a clever trick that keeps birds at a distance."
 categories: ["Insects & Spiders"]
 animals: ["Wasp Moth"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Yellow-footed Green Pigeon"
+title: "Pigeon, but make it lime green"
 date: 2024-03-22
 location: "India"
 species: "Yellow-footed Green Pigeon (Treron phoenicopterus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Yellow-footed Green Pigeon (Treron phoenicopterus)."
-description: "Yellow-footed Green Pigeon. The state bird of Maharashtra, this green pigeon lives on figs and is easy to overlook among the leaves until it moves."
+description: "Yellow-footed Green Pigeon: Pigeon, but make it lime green. The state bird of Maharashtra, this green pigeon lives on figs and is easy to overlook among the l"
 categories: ["Birds"]
 animals: ["Yellow-footed Green Pigeon"]
 places: ["India"]

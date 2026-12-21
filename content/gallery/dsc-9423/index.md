@@ -1,5 +1,5 @@
 ---
-title: "Common Kingfisher"
+title: "Kingfisher on the driftwood throne"
 date: 2024-06-27
 location: "India"
 species: "Common Kingfisher (Alcedo atthis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1250"
 caption: "Common Kingfisher (Alcedo atthis)."
-description: "Common Kingfisher. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Kingfisher on the driftwood throne. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["India"]

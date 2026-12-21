@@ -1,5 +1,5 @@
 ---
-title: "Red-vented Bulbul"
+title: "Bulbul on a wire, eyes on the snacks"
 date: 2020-07-29
 location: "India"
 species: "Red-vented Bulbul (Pycnonotus cafer)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2500"
 caption: "Red-vented Bulbul (Pycnonotus cafer)."
-description: "Red-vented Bulbul. One of India's most common garden birds, with a crest, a scaly breast and a red patch under the tail"
+description: "Red-vented Bulbul: Bulbul on a wire, eyes on the snacks. One of India's most common garden birds, with a crest, a scaly breast and a red patch under the tail"
 categories: ["Birds"]
 animals: ["Red-vented Bulbul"]
 places: ["India"]

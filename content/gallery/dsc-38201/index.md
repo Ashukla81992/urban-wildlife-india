@@ -1,5 +1,5 @@
 ---
-title: "Ashy Prinia"
+title: "Prinia on a pole, singing loud"
 date: 2024-08-14
 location: "India"
 species: "Ashy Prinia (Prinia socialis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Ashy Prinia (Prinia socialis)."
-description: "Ashy Prinia. A small, long-tailed warbler with a loud song, common in gardens and scrub."
+description: "Ashy Prinia: Prinia on a pole, singing loud. A small, long-tailed warbler with a loud song, common in gardens and scrub."
 categories: ["Birds"]
 animals: ["Ashy Prinia"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "House Crow on a railing"
+title: "The crow has opinions"
 date: 2020-01-01
 location: "India"
 species: "House Crow (Corvus splendens)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "House Crow (Corvus splendens), on a railing."
-description: "House Crow on a railing. Clever, bold and endlessly curious, the House Crow is the true city bird of India"
+description: "House Crow: The crow has opinions. Clever, bold and endlessly curious, the House Crow is the true city bird of India"
 categories: ["Birds"]
 animals: ["House Crow"]
 places: ["India"]
@@ -23,6 +23,6 @@ Clever, bold and endlessly curious, the House Crow is the true city bird of Indi
 
 Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

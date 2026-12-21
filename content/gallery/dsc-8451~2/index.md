@@ -1,5 +1,5 @@
 ---
-title: "Grey Heron with a pond heron below"
+title: "Grey heron, statue mode"
 date: 2020-01-01
 location: "India"
 species: "Grey Heron (Ardea cinerea)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Grey Heron (Ardea cinerea), with a pond heron below."
-description: "Grey Heron with a pond heron below. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes before the lightning "
+description: "Grey Heron: Grey heron, statue mode. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes before the lightning"
 categories: ["Birds"]
 animals: ["Grey Heron"]
 places: ["India"]
@@ -23,6 +23,6 @@ The Grey Heron is patience in feathers: it can stand motionless at the water's e
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

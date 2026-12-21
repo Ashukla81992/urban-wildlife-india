@@ -1,5 +1,5 @@
 ---
-title: "Plains Zebra"
+title: "Barcode with ears"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Plains Zebra (Equus quagga)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Plains Zebra (Equus quagga)."
-description: "Plains Zebra. An African species in the care of a zoo"
+description: "Plains Zebra: Barcode with ears. An African species in the care of a zoo"
 categories: ["Mammals"]
 animals: ["Plains Zebra"]
 places: ["Bengaluru"]

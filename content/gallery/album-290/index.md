@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant swimming"
+title: "Swimming with my neck out, as usual"
 date: 2024-10-07
 location: "Kannamangala Lake, Bengaluru"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Little Cormorant (Microcarbo niger), swimming."
-description: "Little Cormorant swimming. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Swimming with my neck out, as usual. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["Bengaluru"]

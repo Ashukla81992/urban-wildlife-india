@@ -1,5 +1,5 @@
 ---
-title: "Nilgai, bull feeding"
+title: "Blue bull, mid-chew"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Nilgai (Boselaphus tragocamelus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Nilgai (Boselaphus tragocamelus), bull feeding."
-description: "Nilgai, bull feeding. Asia's largest antelope"
+description: "Nilgai: Blue bull, mid-chew. Asia's largest antelope"
 categories: ["Mammals"]
 animals: ["Nilgai"]
 places: ["Bengaluru"]

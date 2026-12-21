@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Barn Swallow (Hirundo rustica)."
-description: "Barn Swallow. Barn Swallows travel thousands of kilometres each year and gather on wires in long lines before moving on"
+description: "Barn Swallow: Barn Swallow. Barn Swallows travel thousands of kilometres each year and gather on wires in long lines before moving on"
 categories: ["Birds"]
 animals: ["Barn Swallow"]
 places: ["India"]
@@ -24,6 +24,6 @@ Barn Swallows travel thousands of kilometres each year and gather on wires in lo
 
 Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

@@ -1,5 +1,5 @@
 ---
-title: "Common Kingfisher"
+title: "Kingfisher on the ledge, waiting for applause"
 date: 2025-09-23
 location: "India"
 species: "Common Kingfisher (Alcedo atthis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Common Kingfisher (Alcedo atthis)."
-description: "Common Kingfisher. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Kingfisher on the ledge, waiting for applause. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean wate"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Cinereous Tit"
+title: "Bandit mask on, mission ongoing"
 date: 2023-12-15
 location: "India"
 species: "Cinereous Tit (Parus cinereus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Cinereous Tit (Parus cinereus)."
-description: "Cinereous Tit. A busy little bird with a black cap and a white cheek patch, always exploring bark and twigs for insects"
+description: "Cinereous Tit: Bandit mask on, mission ongoing. A busy little bird with a black cap and a white cheek patch, always exploring bark and twigs for insects"
 categories: ["Birds"]
 animals: ["Cinereous Tit"]
 places: ["India"]

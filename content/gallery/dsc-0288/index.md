@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Indian Pond Heron (Ardeola grayii)."
-description: "Indian Pond Heron. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stump"
+description: "Indian Pond Heron: Indian Pond Heron. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stump"
 categories: ["Birds"]
 animals: ["Indian Pond Heron"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant on a dead tree"
+title: "Cormorant in a lonely tree"
 date: 2023-11-15
 location: "India"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "Little Cormorant (Microcarbo niger), on a dead tree."
-description: "Little Cormorant on a dead tree. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Cormorant in a lonely tree. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Eurasian Coot with a Little Grebe"
+title: "Coot and chick, swimming lesson"
 date: 2024-06-13
 location: "India"
 species: "Eurasian Coot (Fulica atra)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Eurasian Coot (Fulica atra), with a Little Grebe."
-description: "Eurasian Coot with a Little Grebe. Coots are slate-black with a bright white bill and forehead shield"
+description: "Eurasian Coot: Coot and chick, swimming lesson. Coots are slate-black with a bright white bill and forehead shield"
 categories: ["Birds"]
 animals: ["Eurasian Coot"]
 places: ["India"]

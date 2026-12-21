@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO160"
 caption: "Rhinoceros Beetle (Oryctes rhinoceros)."
-description: "Rhinoceros Beetle. A heavy, armoured beetle drawn to street lights at night"
+description: "Rhinoceros Beetle: Rhinoceros Beetle. A heavy, armoured beetle drawn to street lights at night"
 categories: ["Insects & Spiders"]
 animals: ["Rhinoceros Beetle"]
 places: ["India"]

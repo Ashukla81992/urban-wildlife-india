@@ -1,5 +1,5 @@
 ---
-title: "Domestic Duck resting"
+title: "Ducks in the leaf litter, plotting a heist"
 date: 2024-05-23
 location: "India"
 species: "Domestic Duck (Anas platyrhynchos domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Domestic Duck (Anas platyrhynchos domesticus), resting."
-description: "Domestic Duck resting. Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wild relatives."
+description: "Domestic Duck: Ducks in the leaf litter, plotting a heist. Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wil"
 categories: ["Birds"]
 animals: ["Domestic Duck"]
 places: ["India"]

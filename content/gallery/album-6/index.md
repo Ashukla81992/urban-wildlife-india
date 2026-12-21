@@ -1,5 +1,5 @@
 ---
-title: "Spotted Deer (Chital), fawn grazing"
+title: "Grazing in the open, like a brave one"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Spotted Deer (Chital) (Axis axis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Spotted Deer (Chital) (Axis axis), fawn grazing."
-description: "Spotted Deer (Chital), fawn grazing. Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled light"
+description: "Spotted Deer (Chital): Grazing in the open, like a brave one. Chital are the most common deer of Indian forests, and their white spots break up their outline "
 categories: ["Mammals"]
 animals: ["Spotted Deer"]
 places: ["Bengaluru"]

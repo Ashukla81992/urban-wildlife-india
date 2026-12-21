@@ -1,5 +1,5 @@
 ---
-title: "Common Mormon (female) resting on a ledge"
+title: "Polka-dotted wing at full display"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Common Mormon (female) (Papilio polytes)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Mormon (female) (Papilio polytes), resting on a ledge."
-description: "Common Mormon (female) resting on a ledge. This female wears the red-spotted 'Common Rose' disguise, borrowing the warning colours of a toxic butterfly."
+description: "Common Mormon (female): Polka-dotted wing at full display. This female wears the red-spotted 'Common Rose' disguise, borrowing the warning colours of a toxic "
 categories: ["Insects & Spiders"]
 animals: ["Common Mormon"]
 places: ["Bengaluru"]

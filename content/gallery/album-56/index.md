@@ -1,5 +1,5 @@
 ---
-title: "Asian Forest Scorpion"
+title: "Armoured, angry and very shiny"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Asian Forest Scorpion (Heterometrus sp.)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Asian Forest Scorpion (Heterometrus sp.)."
-description: "Asian Forest Scorpion. Large black forest scorpions are shy and mostly nocturnal, and their sting is milder than their looks suggest."
+description: "Asian Forest Scorpion: Armoured, angry and very shiny. Large black forest scorpions are shy and mostly nocturnal, and their sting is milder than their looks s"
 categories: ["Insects & Spiders"]
 animals: ["Asian Forest Scorpion"]
 places: ["Bengaluru"]

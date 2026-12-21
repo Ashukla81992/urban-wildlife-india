@@ -1,5 +1,5 @@
 ---
-title: "Great Cormorant, pair on a pole"
+title: "Cormorant on the pole, wings spread"
 date: 2023-11-07
 location: "India"
 species: "Great Cormorant (Phalacrocorax carbo)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "Great Cormorant (Phalacrocorax carbo), pair on a pole."
-description: "Great Cormorant, pair on a pole. The largest of our cormorants, with a white cheek patch and a yellow throat"
+description: "Great Cormorant: Cormorant on the pole, wings spread. The largest of our cormorants, with a white cheek patch and a yellow throat"
 categories: ["Birds"]
 animals: ["Great Cormorant"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog"
+title: "Puppy wrestling league"
 date: 2020-11-14
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO100"
 caption: "Indian Pariah Dog (Canis lupus familiaris)."
-description: "Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside people"
+description: "Indian Pariah Dog: Puppy wrestling league. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

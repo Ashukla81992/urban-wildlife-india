@@ -1,5 +1,5 @@
 ---
-title: "Indian Roller on a wire"
+title: "Roller on the wire, blue on blue"
 date: 2024-09-22
 location: "India"
 species: "Indian Roller (Coracias benghalensis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1400"
 caption: "Indian Roller (Coracias benghalensis), on a wire."
-description: "Indian Roller on a wire. The Indian Roller looks dull on a wire until it opens its wings and turns into a burst of two blues"
+description: "Indian Roller: Roller on the wire, blue on blue. The Indian Roller looks dull on a wire until it opens its wings and turns into a burst of two blues"
 categories: ["Birds"]
 animals: ["Indian Roller"]
 places: ["India"]

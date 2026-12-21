@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO100"
 caption: "Spotted Owlet (Athene brama)."
-description: "Spotted Owlet. The Spotted Owlet is India's most familiar small owl, nesting in tree hollows, old walls and even buildings"
+description: "Spotted Owlet: Spotted Owlet. The Spotted Owlet is India's most familiar small owl, nesting in tree hollows, old walls and even buildings"
 categories: ["Birds"]
 animals: ["Spotted Owlet"]
 places: ["India"]

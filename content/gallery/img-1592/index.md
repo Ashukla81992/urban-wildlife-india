@@ -1,5 +1,5 @@
 ---
-title: "Domestic Chicken foraging under a hedge"
+title: "Black hen, scratching for snacks"
 date: 2023-06-17
 location: "India"
 species: "Domestic Chicken (Gallus gallus domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2000"
 caption: "Domestic Chicken (Gallus gallus domesticus), foraging under a hedge."
-description: "Domestic Chicken foraging under a hedge. Backyard hens forage under hedges much as their wild ancestor, the Red Junglefowl, still does in Indian forests."
+description: "Domestic Chicken: Black hen, scratching for snacks. Backyard hens forage under hedges much as their wild ancestor, the Red Junglefowl, still does in Indian fo"
 categories: ["Birds"]
 animals: ["Domestic Chicken"]
 places: ["India"]

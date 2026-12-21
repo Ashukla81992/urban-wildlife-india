@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Domestic Duck (Anas platyrhynchos domesticus)."
-description: "Domestic Duck. Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wild relatives."
+description: "Domestic Duck: Domestic Duck. Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wild relatives."
 categories: ["Birds"]
 animals: ["Domestic Duck"]
 places: ["India"]

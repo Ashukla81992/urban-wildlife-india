@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog lounging at night"
+title: "Dog doing yoga on the pavement"
 date: 2020-12-27
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO1000"
 caption: "Indian Pariah Dog (Canis lupus familiaris), lounging at night."
-description: "Indian Pariah Dog lounging at night. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside peopl"
+description: "Indian Pariah Dog: Dog doing yoga on the pavement. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living a"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

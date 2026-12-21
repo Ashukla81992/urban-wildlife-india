@@ -1,5 +1,5 @@
 ---
-title: "White-throated Kingfisher on a pole-top insulator"
+title: "King of the insulator"
 date: 2024-10-07
 location: "Kannamangala Lake, Bengaluru"
 species: "White-throated Kingfisher (Halcyon smyrnensis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "White-throated Kingfisher (Halcyon smyrnensis), on a pole-top insulator."
-description: "White-throated Kingfisher on a pole-top insulator. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and posts far fr"
+description: "White-throated Kingfisher: King of the insulator. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and posts far fro"
 categories: ["Birds"]
 animals: ["White-throated Kingfisher"]
 places: ["Bengaluru"]

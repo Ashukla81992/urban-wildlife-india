@@ -1,5 +1,5 @@
 ---
-title: "Brahminy Kite in flight"
+title: "Flying in like I own the lake"
 date: 2024-09-26
 location: "Kannamangala Lake, Bengaluru"
 species: "Brahminy Kite (Haliastur indus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Brahminy Kite (Haliastur indus), in flight."
-description: "Brahminy Kite in flight. Chestnut wings and a snow-white head make the Brahminy Kite one of the most handsome raptors near water"
+description: "Brahminy Kite: Flying in like I own the lake. Chestnut wings and a snow-white head make the Brahminy Kite one of the most handsome raptors near water"
 categories: ["Birds"]
 animals: ["Brahminy Kite"]
 places: ["Bengaluru"]

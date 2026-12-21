@@ -1,5 +1,5 @@
 ---
-title: "Asian Koel, male in a neem tree"
+title: "Black from head to toe, and the red eye stares"
 date: 2020-06-25
 location: "India"
 species: "Asian Koel (Eudynamys scolopaceus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Asian Koel (Eudynamys scolopaceus), male in a neem tree."
-description: "Asian Koel, male in a neem tree. The koel's rising call announces summer across India"
+description: "Asian Koel: Black from head to toe, and the red eye stares. The koel's rising call announces summer across India"
 categories: ["Birds"]
 animals: ["Asian Koel"]
 places: ["India"]

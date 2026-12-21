@@ -1,5 +1,5 @@
 ---
-title: "Green Bee-eater with a dragonfly catch"
+title: "Green arrow on a wire"
 date: 2025-02-12
 location: "India"
 species: "Green Bee-eater (Merops orientalis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Green Bee-eater (Merops orientalis), with a dragonfly catch."
-description: "Green Bee-eater with a dragonfly catch. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees and dragonflies"
+description: "Green Bee-eater: Green arrow on a wire. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees and dragonflies"
 categories: ["Birds"]
 animals: ["Green Bee-eater"]
 places: ["India"]

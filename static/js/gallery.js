@@ -169,7 +169,7 @@
       pre.src = d.full;
       el(".lb-group").textContent = d.groupname || "";
       el(".lb-title").textContent = d.title || "";
-      el(".lb-sci").textContent = d.sci || "";
+      el(".lb-sci").textContent = [d.species, d.sci].filter(Boolean).join(" · ");
       el(".lb-caption").textContent = d.caption || "";
       el(".lb-meta").textContent = [d.place, d.date].filter(Boolean).join(" · ");
       var more = el(".lb-more");

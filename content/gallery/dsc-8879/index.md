@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Glossy Ibis (Plegadis falcinellus), foraging in the grass."
-description: "Glossy Ibis foraging in the grass. From a distance a Glossy Ibis looks black, but in good light its plumage turns metallic bronze, green and purple"
+description: "Glossy Ibis: Glossy Ibis foraging in the grass. From a distance a Glossy Ibis looks black, but in good light its plumage turns metallic bronze, green and purp"
 categories: ["Birds"]
 animals: ["Glossy Ibis"]
 places: ["India"]

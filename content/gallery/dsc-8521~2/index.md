@@ -1,5 +1,5 @@
 ---
-title: "Cattle Egret with a frog catch"
+title: "Egret in the grass"
 date: 2020-01-01
 location: "India"
 species: "Cattle Egret (Bubulcus ibis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Cattle Egret (Bubulcus ibis), with a frog catch."
-description: "Cattle Egret with a frog catch. Cattle Egrets follow grazing animals and lawnmowers alike, snapping up the insects and frogs that are disturbed"
+description: "Cattle Egret: Egret in the grass. Cattle Egrets follow grazing animals and lawnmowers alike, snapping up the insects and frogs that are disturbed"
 categories: ["Birds"]
 animals: ["Cattle Egret"]
 places: ["India"]
@@ -23,6 +23,6 @@ Cattle Egrets follow grazing animals and lawnmowers alike, snapping up the insec
 
 Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

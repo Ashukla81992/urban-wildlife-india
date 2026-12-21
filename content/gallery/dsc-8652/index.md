@@ -1,5 +1,5 @@
 ---
-title: "Great Egret"
+title: "Egret walking like it's on a runway"
 date: 2023-12-02
 location: "India"
 species: "Great Egret (Ardea alba)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Great Egret (Ardea alba)."
-description: "Great Egret. The tallest of our white egrets, with a neck that bends into a sharp kink when it strikes"
+description: "Great Egret: Egret walking like it's on a runway. The tallest of our white egrets, with a neck that bends into a sharp kink when it strikes"
 categories: ["Birds"]
 animals: ["Great Egret"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Brahminy Kite"
+title: "Brahminy kite on a branch, looking regal"
 date: 2024-07-01
 location: "India"
 species: "Brahminy Kite (Haliastur indus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Brahminy Kite (Haliastur indus)."
-description: "Brahminy Kite. Chestnut wings and a snow-white head make the Brahminy Kite one of the most handsome raptors near water"
+description: "Brahminy Kite: Brahminy kite on a branch, looking regal. Chestnut wings and a snow-white head make the Brahminy Kite one of the most handsome raptors near wat"
 categories: ["Birds"]
 animals: ["Brahminy Kite"]
 places: ["India"]

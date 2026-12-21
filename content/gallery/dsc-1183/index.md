@@ -1,5 +1,5 @@
 ---
-title: "Asian Openbill in flight"
+title: "Openbill airways, now departing"
 date: 2025-02-18
 location: "India"
 species: "Asian Openbill (Anastomus oscitans)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Asian Openbill (Anastomus oscitans), in flight."
-description: "Asian Openbill in flight. The gap between the two halves of its bill is no accident: it is a tool for holding apple snails while the tip snips them out of the"
+description: "Asian Openbill: Openbill airways, now departing. The gap between the two halves of its bill is no accident: it is a tool for holding apple snails while the ti"
 categories: ["Birds"]
 animals: ["Asian Openbill"]
 places: ["India"]

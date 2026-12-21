@@ -1,5 +1,5 @@
 ---
-title: "Painted Stork beside a zoo pond"
+title: "Pink trousers, serious face"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Painted Stork (Mycteria leucocephala)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Painted Stork (Mycteria leucocephala), beside a zoo pond."
-description: "Painted Stork beside a zoo pond. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction of a sec"
+description: "Painted Stork: Pink trousers, serious face. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fracti"
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["Bengaluru"]

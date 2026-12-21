@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO100"
 caption: "Asiatic Lion (Panthera leo leo)."
-description: "Asiatic Lion. Asiatic lions survive in the wild only in and around Gir in Gujarat, which makes every lion in India special"
+description: "Asiatic Lion: Asiatic Lion. Asiatic lions survive in the wild only in and around Gir in Gujarat, which makes every lion in India special"
 categories: ["Mammals"]
 animals: ["Asiatic Lion"]
 places: ["India"]

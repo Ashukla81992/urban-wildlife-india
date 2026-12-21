@@ -1,5 +1,5 @@
 ---
-title: "Grey Heron on a snag"
+title: "Lord of the stump"
 date: 2024-11-13
 location: "Kannamangala Lake, Bengaluru"
 species: "Grey Heron (Ardea cinerea)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Grey Heron (Ardea cinerea), on a snag."
-description: "Grey Heron on a snag. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes before the lightning strike"
+description: "Grey Heron: Lord of the stump. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes before the lightning strik"
 categories: ["Birds"]
 animals: ["Grey Heron"]
 places: ["Bengaluru"]

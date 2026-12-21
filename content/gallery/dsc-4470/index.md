@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO280"
 caption: "Paper Wasp (Polistes sp.)."
-description: "Paper Wasp. Paper wasps chew wood fibre into paper to build their open-celled nests"
+description: "Paper Wasp: Paper Wasp. Paper wasps chew wood fibre into paper to build their open-celled nests"
 categories: ["Insects & Spiders"]
 animals: ["Paper Wasp"]
 places: ["India"]
 colours: ["orange", "brown", "black"]
 species_code: "WASP"
-draft: false
+curated: hidden
+draft: true
 ---
 This Paper Wasp let me watch for a few minutes from a respectful distance.
 

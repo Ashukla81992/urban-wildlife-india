@@ -1,5 +1,5 @@
 ---
-title: "Purple Heron on a branch"
+title: "Lurking with intent"
 date: 2024-10-07
 location: "Kannamangala Lake, Bengaluru"
 species: "Purple Heron (Ardea purpurea)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Purple Heron (Ardea purpurea), on a branch."
-description: "Purple Heron on a branch. Shyer and slimmer than its grey cousin, the Purple Heron hunts from deep inside reed beds where its striped neck melts into the stem"
+description: "Purple Heron: Lurking with intent. Shyer and slimmer than its grey cousin, the Purple Heron hunts from deep inside reed beds where its striped neck melts into"
 categories: ["Birds"]
 animals: ["Purple Heron"]
 places: ["Bengaluru"]

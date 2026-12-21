@@ -1,5 +1,5 @@
 ---
-title: "Bonnet Macaque"
+title: "Bonnet macaque, thinking very hard"
 date: 2020-01-01
 location: "India"
 species: "Bonnet Macaque (Macaca radiata)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Bonnet Macaque (Macaca radiata)."
-description: "Bonnet Macaque. Macaques have learned to live alongside people in temples and towns, but feeding them causes conflict for both sides"
+description: "Bonnet Macaque: Bonnet macaque, thinking very hard. Macaques have learned to live alongside people in temples and towns, but feeding them causes conflict for "
 categories: ["Mammals"]
 animals: ["Bonnet Macaque"]
 places: ["India"]
@@ -23,6 +23,6 @@ Macaques have learned to live alongside people in temples and towns, but feeding
 
 I try to photograph animals at their own eye level, which is often the only way to see the world the way they do.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

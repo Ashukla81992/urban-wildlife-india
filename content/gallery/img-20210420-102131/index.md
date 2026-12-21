@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog"
+title: "Sleeping on the job, and proud of it"
 date: 2021-04-20
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO100"
 caption: "Indian Pariah Dog (Canis lupus familiaris)."
-description: "Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside people"
+description: "Indian Pariah Dog: Sleeping on the job, and proud of it. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of li"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

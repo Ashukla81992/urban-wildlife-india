@@ -1,5 +1,5 @@
 ---
-title: "Barn Swallow"
+title: "Skimming the lake at full speed"
 date: 2025-02-22
 location: "India"
 species: "Barn Swallow (Hirundo rustica)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Barn Swallow (Hirundo rustica)."
-description: "Barn Swallow. Barn Swallows travel thousands of kilometres each year and gather on wires in long lines before moving on"
+description: "Barn Swallow: Skimming the lake at full speed. Barn Swallows travel thousands of kilometres each year and gather on wires in long lines before moving on"
 categories: ["Birds"]
 animals: ["Barn Swallow"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Bengal Tiger"
+title: "White tiger nap time"
 date: 2020-01-01
 location: "India"
 species: "Bengal Tiger (Panthera tigris tigris)"
@@ -9,12 +9,14 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Bengal Tiger (Panthera tigris tigris)."
-description: "Bengal Tiger. Every tiger I see stops my breath for a moment"
+description: "Bengal Tiger: White tiger nap time. Every tiger I see stops my breath for a moment"
 categories: ["Mammals"]
 animals: ["Bengal Tiger"]
 places: ["India"]
 colours: ["orange", "black", "white"]
 species_code: "TIGER"
+featured: true
+featured_order: 4
 draft: false
 ---
 I spent a while watching this Bengal Tiger before taking a single frame.
@@ -23,6 +25,6 @@ Every tiger I see stops my breath for a moment. India now holds most of the worl
 
 Mammals in the city live in the gaps we leave them: old trees, empty plots, lake edges and the kindness of neighbours.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I kept my distance, used a long lens and moved on before it showed any sign of stress.

@@ -1,5 +1,5 @@
 ---
-title: "Babbler, family on a vine"
+title: "Babbler in the branches, gossiping"
 date: 2020-10-09
 location: "India"
 species: "Babbler (Argya sp.)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1100"
 caption: "Babbler (Argya sp.), family on a vine."
-description: "Babbler, family on a vine. Babblers live in tight family groups, the 'seven sisters' of Indian folklore, and almost never travel alone"
+description: "Babbler: Babbler in the branches, gossiping. Babblers live in tight family groups, the 'seven sisters' of Indian folklore, and almost never travel alone"
 categories: ["Birds"]
 animals: ["Babbler"]
 places: ["India"]

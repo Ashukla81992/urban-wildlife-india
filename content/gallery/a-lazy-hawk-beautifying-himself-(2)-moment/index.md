@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Shikra (Accipiter badius)."
-description: "Shikra. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
+description: "Shikra: Shikra. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
 categories: ["Birds"]
 animals: ["Shikra"]
 places: ["India"]

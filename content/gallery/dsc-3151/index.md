@@ -1,5 +1,5 @@
 ---
-title: "House Sparrow"
+title: "The neighbourhood sparrow, posing on cue"
 date: 2020-05-12
 location: "India"
 species: "House Sparrow (Passer domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "House Sparrow (Passer domesticus)."
-description: "House Sparrow. Once everywhere, House Sparrows have declined in many Indian cities as old buildings with nooks have disappeared"
+description: "House Sparrow: The neighbourhood sparrow, posing on cue. Once everywhere, House Sparrows have declined in many Indian cities as old buildings with nooks have "
 categories: ["Birds"]
 animals: ["House Sparrow"]
 places: ["India"]

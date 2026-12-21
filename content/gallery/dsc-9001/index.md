@@ -1,5 +1,5 @@
 ---
-title: "Indian Robin"
+title: "Glossy black, sitting pretty"
 date: 2024-03-21
 location: "India"
 species: "Indian Robin (Copsychus fulicatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Robin (Copsychus fulicatus)."
-description: "Indian Robin. The male Indian Robin is glossy black with a rusty patch under the cocked tail"
+description: "Indian Robin: Glossy black, sitting pretty. The male Indian Robin is glossy black with a rusty patch under the cocked tail"
 categories: ["Birds"]
 animals: ["Indian Robin"]
 places: ["India"]

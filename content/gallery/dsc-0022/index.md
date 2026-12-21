@@ -1,5 +1,5 @@
 ---
-title: "Domestic Chicken"
+title: "Mother hen and her chaos department"
 date: 2024-08-16
 location: "India"
 species: "Domestic Chicken (Gallus gallus domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO900"
 caption: "Domestic Chicken (Gallus gallus domesticus)."
-description: "Domestic Chicken. Backyard hens forage under hedges much as their wild ancestor, the Red Junglefowl, still does in Indian forests."
+description: "Domestic Chicken: Mother hen and her chaos department. Backyard hens forage under hedges much as their wild ancestor, the Red Junglefowl, still does in Indian"
 categories: ["Birds"]
 animals: ["Domestic Chicken"]
 places: ["India"]

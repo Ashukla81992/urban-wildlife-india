@@ -1,5 +1,5 @@
 ---
-title: "Indian Peafowl in the canopy"
+title: "Peacock in the shade, feathers folded"
 date: 2020-09-01
 location: "India"
 species: "Indian Peafowl (Pavo cristatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1800"
 caption: "Indian Peafowl (Pavo cristatus), in the canopy."
-description: "Indian Peafowl in the canopy. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old"
+description: "Indian Peafowl: Peacock in the shade, feathers folded. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at "
 categories: ["Birds"]
 animals: ["Indian Peafowl"]
 places: ["India"]

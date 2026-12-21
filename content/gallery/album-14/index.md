@@ -1,5 +1,5 @@
 ---
-title: "Sloth Bear resting in a tree fork"
+title: "Professional tree hugger"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Sloth Bear (Melursus ursinus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Sloth Bear (Melursus ursinus), resting in a tree fork."
-description: "Sloth Bear resting in a tree fork. Sloth bears feed on termites and ants, sucking them out of mounds with a gap in their front teeth"
+description: "Sloth Bear: Professional tree hugger. Sloth bears feed on termites and ants, sucking them out of mounds with a gap in their front teeth"
 categories: ["Mammals"]
 animals: ["Sloth Bear"]
 places: ["Bengaluru"]

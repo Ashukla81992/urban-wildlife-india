@@ -1,5 +1,5 @@
 ---
-title: "Asian Koel, female on a branch"
+title: "Dressed in polka dots for the occasion"
 date: 2020-06-25
 location: "India"
 species: "Asian Koel (Eudynamys scolopaceus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Asian Koel (Eudynamys scolopaceus), female on a branch."
-description: "Asian Koel, female on a branch. The koel's rising call announces summer across India"
+description: "Asian Koel: Dressed in polka dots for the occasion. The koel's rising call announces summer across India"
 categories: ["Birds"]
 animals: ["Asian Koel"]
 places: ["India"]

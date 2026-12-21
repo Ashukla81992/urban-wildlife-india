@@ -1,5 +1,5 @@
 ---
-title: "Asian Elephant in morning mist"
+title: "Elephant in the room, but outdoors and foggy"
 date: 2023-12-14
 location: "India"
 species: "Asian Elephant (Elephas maximus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Asian Elephant (Elephas maximus), in morning mist."
-description: "Asian Elephant in morning mist. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farms"
+description: "Asian Elephant: Elephant in the room, but outdoors and foggy. Asian elephants are Endangered, and their migration corridors are under heavy pressure from road"
 categories: ["Mammals"]
 animals: ["Asian Elephant"]
 places: ["India"]

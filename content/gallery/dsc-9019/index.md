@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Common Myna (Acridotheres tristis), at a water bowl."
-description: "Common Myna at a water bowl. The yellow eye patch and white wing flashes of the Common Myna are a familiar part of Indian streets"
+description: "Common Myna: Common Myna at a water bowl. The yellow eye patch and white wing flashes of the Common Myna are a familiar part of Indian streets"
 categories: ["Birds"]
 animals: ["Common Myna"]
 places: ["India"]
 colours: ["brown", "yellow", "black"]
 species_code: "MYNA"
-draft: false
+curated: hidden
+draft: true
 ---
 A quiet moment with a Common Myna at a water bowl.
 

@@ -1,5 +1,5 @@
 ---
-title: "Red-vented Bulbul on a neem twig"
+title: "Red underpants, no regrets"
 date: 2020-05-12
 location: "India"
 species: "Red-vented Bulbul (Pycnonotus cafer)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Red-vented Bulbul (Pycnonotus cafer), on a neem twig."
-description: "Red-vented Bulbul on a neem twig. One of India's most common garden birds, with a crest, a scaly breast and a red patch under the tail"
+description: "Red-vented Bulbul: Red underpants, no regrets. One of India's most common garden birds, with a crest, a scaly breast and a red patch under the tail"
 categories: ["Birds"]
 animals: ["Red-vented Bulbul"]
 places: ["India"]

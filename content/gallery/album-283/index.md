@@ -1,5 +1,5 @@
 ---
-title: "Black-crowned Night Heron, juvenile in the canopy"
+title: "Hiding in the canopy like a secret"
 date: 2024-10-07
 location: "Kannamangala Lake, Bengaluru"
 species: "Black-crowned Night Heron (Nycticorax nycticorax)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Black-crowned Night Heron (Nycticorax nycticorax), juvenile in the canopy."
-description: "Black-crowned Night Heron, juvenile in the canopy. Night herons roost quietly in dense trees through the day and leave to feed at dusk, which is why so few pe"
+description: "Black-crowned Night Heron: Hiding in the canopy like a secret. Night herons roost quietly in dense trees through the day and leave to feed at dusk, which is w"
 categories: ["Birds"]
 animals: ["Black-crowned Night Heron"]
 places: ["Bengaluru"]

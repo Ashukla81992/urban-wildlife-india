@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant, roost with a Great Cormorant"
+title: "Five black suits, one has a white tie"
 date: 2024-11-13
 location: "Kannamangala Lake, Bengaluru"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Little Cormorant (Microcarbo niger), roost with a Great Cormorant."
-description: "Little Cormorant, roost with a Great Cormorant. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Five black suits, one has a white tie. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["Bengaluru"]

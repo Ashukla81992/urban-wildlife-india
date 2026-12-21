@@ -1,5 +1,5 @@
 ---
-title: "Painted Burrowing Frog"
+title: "Frog in camouflage, leaf-level"
 date: 2024-06-15
 location: "India"
 species: "Painted Burrowing Frog (Uperodon taprobanicus)"
@@ -9,12 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Painted Burrowing Frog (Uperodon taprobanicus)."
-description: "Painted Burrowing Frog. This frog spends most of the year underground and appears only with the first heavy monsoon rains"
+description: "Painted Burrowing Frog: Frog in camouflage, leaf-level. This frog spends most of the year underground and appears only with the first heavy monsoon rains"
 categories: ["Amphibians"]
 animals: ["Painted Burrowing Frog"]
 places: ["India"]
 colours: ["brown", "pink", "black"]
 species_code: "FROG"
+featured: true
+featured_order: 9
 draft: false
 ---
 I found this Painted Burrowing Frog going about its day, unbothered by the city around it.

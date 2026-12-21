@@ -1,5 +1,5 @@
 ---
-title: "Common Kingfisher in the reeds"
+title: "Kingfisher in the weeds, almost hidden"
 date: 2024-06-18
 location: "India"
 species: "Common Kingfisher (Alcedo atthis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Common Kingfisher (Alcedo atthis), in the reeds."
-description: "Common Kingfisher in the reeds. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Kingfisher in the weeds, almost hidden. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["India"]

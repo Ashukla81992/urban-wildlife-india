@@ -1,5 +1,5 @@
 ---
-title: "White Wagtail among river stones"
+title: "Wagtail on the rocks, tail on duty"
 date: 2021-03-12
 location: "Western Himalaya, India"
 species: "White Wagtail (Motacilla alba)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1600"
 caption: "White Wagtail (Motacilla alba), among river stones."
-description: "White Wagtail among river stones. A winter visitor that runs and wags along riverbanks and stony streams, picking insects off the rocks."
+description: "White Wagtail: Wagtail on the rocks, tail on duty. A winter visitor that runs and wags along riverbanks and stony streams, picking insects off the rocks."
 categories: ["Birds"]
 animals: ["White Wagtail"]
 places: ["India"]

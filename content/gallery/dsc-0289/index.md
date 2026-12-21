@@ -1,5 +1,5 @@
 ---
-title: "White-throated Kingfisher, silhouette on a wire"
+title: "Wire, me, and a dramatic silhouette"
 date: 2024-09-08
 location: "India"
 species: "White-throated Kingfisher (Halcyon smyrnensis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "White-throated Kingfisher (Halcyon smyrnensis), silhouette on a wire."
-description: "White-throated Kingfisher, silhouette on a wire. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and posts far from"
+description: "White-throated Kingfisher: Wire, me, and a dramatic silhouette. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and"
 categories: ["Birds"]
 animals: ["White-throated Kingfisher"]
 places: ["India"]

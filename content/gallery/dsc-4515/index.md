@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO360"
 caption: "Jumping Spider (Salticidae), on a marigold."
-description: "Jumping Spider on a marigold. Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats"
+description: "Jumping Spider: Jumping Spider on a marigold. Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats"
 categories: ["Insects & Spiders"]
 animals: ["Jumping Spider"]
 places: ["India"]
 colours: ["brown", "black", "white"]
 species_code: "JSPIDER"
-draft: false
+curated: hidden
+draft: true
 ---
 Sometimes the best encounters are the unplanned ones: a Jumping Spider on a marigold.
 

@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Keeled Grass Skink (Eutropis sp.), on a ledge."
-description: "Keeled Grass Skink on a ledge. Skinks are smooth, glossy lizards that bask on walls and kerbs before darting into cover"
+description: "Keeled Grass Skink: Keeled Grass Skink on a ledge. Skinks are smooth, glossy lizards that bask on walls and kerbs before darting into cover"
 categories: ["Reptiles"]
 animals: ["Keeled Grass Skink"]
 places: ["India"]
 colours: ["brown", "orange", "black"]
 species_code: "SKINK"
-draft: false
+curated: hidden
+draft: true
 ---
 I spent a while watching this Keeled Grass Skink on a ledge.
 

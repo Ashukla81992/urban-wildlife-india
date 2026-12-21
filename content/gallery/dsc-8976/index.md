@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Spotted Dove (Spilopelia chinensis)."
-description: "Spotted Dove. A soft-voiced dove with a chequered black-and-white collar, often nesting on balconies and window ledges."
+description: "Spotted Dove: Spotted Dove. A soft-voiced dove with a chequered black-and-white collar, often nesting on balconies and window ledges."
 categories: ["Birds"]
 animals: ["Spotted Dove"]
 places: ["India"]

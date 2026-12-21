@@ -1,5 +1,5 @@
 ---
-title: "Cattle Egret"
+title: "White egret, green grass, clean look"
 date: 2021-08-21
 location: "India"
 species: "Cattle Egret (Bubulcus ibis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO4000"
 caption: "Cattle Egret (Bubulcus ibis)."
-description: "Cattle Egret. Cattle Egrets follow grazing animals and lawnmowers alike, snapping up the insects and frogs that are disturbed"
+description: "Cattle Egret: White egret, green grass, clean look. Cattle Egrets follow grazing animals and lawnmowers alike, snapping up the insects and frogs that are dist"
 categories: ["Birds"]
 animals: ["Cattle Egret"]
 places: ["India"]

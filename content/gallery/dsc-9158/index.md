@@ -1,5 +1,5 @@
 ---
-title: "Indian Pond Heron hunting from a twig"
+title: "Pond heron, pretending to be a branch"
 date: 2024-05-23
 location: "India"
 species: "Indian Pond Heron (Ardeola grayii)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO500"
 caption: "Indian Pond Heron (Ardeola grayii), hunting from a twig."
-description: "Indian Pond Heron hunting from a twig. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stump"
+description: "Indian Pond Heron: Pond heron, pretending to be a branch. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stu"
 categories: ["Birds"]
 animals: ["Indian Pond Heron"]
 places: ["India"]

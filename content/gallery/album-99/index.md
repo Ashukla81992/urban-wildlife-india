@@ -1,5 +1,5 @@
 ---
-title: "Bengal Tiger on the prowl"
+title: "On patrol, tail low"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Bengal Tiger (Panthera tigris tigris)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Bengal Tiger (Panthera tigris tigris), on the prowl."
-description: "Bengal Tiger on the prowl. Every tiger I see stops my breath for a moment"
+description: "Bengal Tiger: On patrol, tail low. Every tiger I see stops my breath for a moment"
 categories: ["Mammals"]
 animals: ["Bengal Tiger"]
 places: ["Bengaluru"]

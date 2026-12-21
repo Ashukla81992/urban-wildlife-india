@@ -1,5 +1,5 @@
 ---
-title: "Indian Spot-billed Duck, mother with ducklings"
+title: "Duck family on the morning commute"
 date: 2023-06-17
 location: "India"
 species: "Indian Spot-billed Duck (Anas poecilorhyncha)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO450"
 caption: "Indian Spot-billed Duck (Anas poecilorhyncha), mother with ducklings."
-description: "Indian Spot-billed Duck, mother with ducklings. Our resident duck, recognisable by the yellow tip and red spot on its bill"
+description: "Indian Spot-billed Duck: Duck family on the morning commute. Our resident duck, recognisable by the yellow tip and red spot on its bill"
 categories: ["Birds"]
 animals: ["Indian Spot-billed Duck"]
 places: ["India"]

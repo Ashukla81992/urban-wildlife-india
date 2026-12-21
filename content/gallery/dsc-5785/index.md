@@ -1,5 +1,5 @@
 ---
-title: "Indian Peafowl"
+title: "Full fan display, peak show-off"
 date: 2021-09-05
 location: "India"
 species: "Indian Peafowl (Pavo cristatus)"
@@ -9,12 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO640"
 caption: "Indian Peafowl (Pavo cristatus)."
-description: "Indian Peafowl. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old"
+description: "Indian Peafowl: Full fan display, peak show-off. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, "
 categories: ["Birds"]
 animals: ["Indian Peafowl"]
 places: ["India"]
 colours: ["blue", "green", "brown"]
 species_code: "PEAFOWL"
+featured: true
+featured_order: 6
 draft: false
 ---
 A quiet moment with an Indian Peafowl.

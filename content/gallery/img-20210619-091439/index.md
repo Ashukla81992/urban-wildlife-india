@@ -1,5 +1,5 @@
 ---
-title: "Rose-ringed Parakeet"
+title: "Parakeet on the treetop, signal check"
 date: 2021-06-19
 location: "India"
 species: "Rose-ringed Parakeet (Psittacula krameri)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO100"
 caption: "Rose-ringed Parakeet (Psittacula krameri)."
-description: "Rose-ringed Parakeet. Noisy, bright and endlessly confident, Rose-ringed Parakeets are perfectly at home in Indian cities"
+description: "Rose-ringed Parakeet: Parakeet on the treetop, signal check. Noisy, bright and endlessly confident, Rose-ringed Parakeets are perfectly at home in Indian citi"
 categories: ["Birds"]
 animals: ["Rose-ringed Parakeet"]
 places: ["India"]

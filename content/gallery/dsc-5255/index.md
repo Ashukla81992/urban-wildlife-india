@@ -1,5 +1,5 @@
 ---
-title: "Common Kingfisher on a wire"
+title: "Tiny kingfisher, big view"
 date: 2021-07-03
 location: "India"
 species: "Common Kingfisher (Alcedo atthis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Common Kingfisher (Alcedo atthis), on a wire."
-description: "Common Kingfisher on a wire. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Tiny kingfisher, big view. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["India"]

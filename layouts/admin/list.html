@@ -1,0 +1,106 @@
+{{- /* Owner-only photo editor. Anyone can open this page, but saving needs a GitHub
+       token with write access to the repository, so only the owner can change anything. */ -}}
+{{- $items := slice -}}
+{{- range where .Site.RegularPages "Section" "in" (slice "gallery" "moments") -}}
+  {{- $thumb := "" -}}
+  {{- with .Resources.GetMatch "cover.*" }}{{ $thumb = (.Fit "900x900 webp q78").RelPermalink }}{{ end -}}
+  {{- $items = $items | append (dict "path" (printf "content/%s" .File.Path) "title" .Title "species" (.Params.common_name | default "") "thumb" $thumb "url" .RelPermalink "spotlight" (eq .Params.spotlight true)) -}}
+{{- end -}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Site editor | {{ .Site.Title }}</title>
+  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/admin.css" | relURL }}">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+</head>
+<body class="admin">
+  <header class="ad-head">
+    <a href="{{ .Site.Home.RelPermalink }}" class="site-logo"><span class="logo-mark">◈</span><span class="logo-text">{{ .Site.Title }}</span></a>
+    <span class="ad-badge">Editor</span>
+    <span class="ad-user" id="ad-user"></span>
+    <button class="ad-btn ghost" id="ad-signout" hidden>Sign out</button>
+  </header>
+
+  <section class="ad-login" id="ad-login">
+    <h1>Site editor</h1>
+    <p>Only the owner of this site can save changes. To sign in, paste a GitHub <strong>fine-grained personal access token</strong> that can write to <code>{{ .Site.Params.repo }}</code>.</p>
+    <ol>
+      <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Settings → Fine-grained tokens</a>.</li>
+      <li>Repository access: <em>Only select repositories</em> → <code>{{ .Site.Params.repo }}</code>.</li>
+      <li>Permissions: <em>Contents → Read and write</em>. Nothing else is needed.</li>
+    </ol>
+    <form id="ad-form-login">
+      <input type="password" id="ad-token" placeholder="github_pat_…" autocomplete="off" required>
+      <label class="ad-check"><input type="checkbox" id="ad-remember"> Remember on this device</label>
+      <button class="ad-btn" type="submit">Sign in</button>
+    </form>
+    <p class="ad-msg" id="ad-login-msg"></p>
+    <p class="ad-note">The token stays in this browser and is only sent to api.github.com. Each save is a commit to the site, and the live site updates a few minutes later.</p>
+  </section>
+
+  <section class="ad-app" id="ad-app" hidden>
+    <div class="ad-toolbar">
+      <input type="search" id="ad-q" placeholder="Search titles, species, file names…">
+      <select id="ad-show">
+        <option value="live">On the site</option>
+        <option value="hidden">Hidden</option>
+        <option value="all">Everything</option>
+      </select>
+      <span class="ad-count" id="ad-count"></span>
+    </div>
+    <div class="ad-grid" id="ad-grid"></div>
+  </section>
+
+  <div class="ad-modal" id="ad-modal" hidden>
+    <form class="ad-panel" id="ad-edit">
+      <div class="ad-panel-img" id="ad-img"></div>
+      <div class="ad-fields">
+        <p class="ad-path" id="ad-path"></p>
+        <label>Title <small>the witty one shown on the photo</small><input name="title" required></label>
+        <div class="ad-row">
+          <label>Species<input name="common_name"></label>
+          <label>Scientific name<input name="scientific_name"></label>
+        </div>
+        <div class="ad-row">
+          <label>Location<input name="location"></label>
+          <label>Place filter<input name="places" placeholder="Bengaluru"></label>
+        </div>
+        <div class="ad-row">
+          <label>Animal group
+            <select name="categories">
+              {{ range slice "Birds" "Mammals" "Reptiles" "Amphibians" "Insects & Spiders" "Fish" "Plants & Fungi" "Sky & Landscapes" }}<option>{{ . }}</option>{{ end }}
+            </select>
+          </label>
+          <label>Species filter<input name="animals" placeholder="Common Kingfisher"></label>
+        </div>
+        <fieldset class="ad-colours"><legend>Colours</legend>
+          {{ range slice "black" "white" "grey" "brown" "orange" "yellow" "green" "blue" "red" "pink" "purple" }}
+          <label class="ad-sw"><input type="checkbox" name="colours" value="{{ . }}"><i class="dot c-{{ . }}"></i>{{ . }}</label>
+          {{ end }}
+        </fieldset>
+        <label>Short caption<input name="caption"></label>
+        <label>Story <small>Markdown; blank line between paragraphs</small><textarea name="body" rows="10"></textarea></label>
+        <div class="ad-flags">
+          <label class="ad-check"><input type="checkbox" name="draft"> Hidden from the site</label>
+          <label class="ad-check"><input type="checkbox" name="featured"> In the home slideshow</label>
+          <label class="ad-check">Slideshow position <input type="number" name="featured_order" min="1" max="99" class="ad-num"></label>
+          <label class="ad-check"><input type="checkbox" name="spotlight"> Spotlight (main highlight)</label>
+        </div>
+        <p class="ad-msg" id="ad-edit-msg"></p>
+        <div class="ad-actions">
+          <button type="button" class="ad-btn ghost" id="ad-cancel">Cancel</button>
+          <button type="submit" class="ad-btn" id="ad-save">Save to site</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <script id="ad-data" type="application/json">{{ $items | jsonify | safeJS }}</script>
+  <script>window.AD_CONFIG = { repo: {{ .Site.Params.repo }}, branch: {{ .Site.Params.repoBranch | default "main" }}, base: {{ .Site.Home.RelPermalink }} };</script>
+  <script src="{{ "js/admin.js" | relURL }}" defer></script>
+</body>
+</html>

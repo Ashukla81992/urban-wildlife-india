@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog"
+title: "Dog on a chain, puppy-eyes level max"
 date: 2024-07-06
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO360"
 caption: "Indian Pariah Dog (Canis lupus familiaris)."
-description: "Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside people"
+description: "Indian Pariah Dog: Dog on a chain, puppy-eyes level max. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of li"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

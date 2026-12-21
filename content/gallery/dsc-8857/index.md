@@ -1,5 +1,5 @@
 ---
-title: "Gaur (Indian Bison)"
+title: "Behind bars, still the biggest guy here"
 date: 2023-12-16
 location: "India"
 species: "Gaur (Indian Bison) (Bos gaurus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1100"
 caption: "Gaur (Indian Bison) (Bos gaurus)."
-description: "Gaur (Indian Bison). The Gaur is the largest wild cattle species on earth, with white 'stockings' on its legs"
+description: "Gaur (Indian Bison): Behind bars, still the biggest guy here. The Gaur is the largest wild cattle species on earth, with white 'stockings' on its legs"
 categories: ["Mammals"]
 animals: ["Gaur"]
 places: ["India"]

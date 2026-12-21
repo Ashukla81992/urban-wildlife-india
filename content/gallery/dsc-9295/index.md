@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Painted Burrowing Frog (Uperodon taprobanicus)."
-description: "Painted Burrowing Frog. This frog spends most of the year underground and appears only with the first heavy monsoon rains"
+description: "Painted Burrowing Frog: Painted Burrowing Frog. This frog spends most of the year underground and appears only with the first heavy monsoon rains"
 categories: ["Amphibians"]
 animals: ["Painted Burrowing Frog"]
 places: ["India"]

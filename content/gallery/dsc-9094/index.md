@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO720"
 caption: "Babbler (Argya sp.)."
-description: "Babbler. Babblers live in tight family groups, the 'seven sisters' of Indian folklore, and almost never travel alone"
+description: "Babbler: Babbler. Babblers live in tight family groups, the 'seven sisters' of Indian folklore, and almost never travel alone"
 categories: ["Birds"]
 animals: ["Babbler"]
 places: ["India"]

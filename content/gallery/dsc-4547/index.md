@@ -1,5 +1,5 @@
 ---
-title: "Common Tailorbird (chick) at a bird feeder"
+title: "Tailorbird and the bird feeder"
 date: 2020-11-21
 location: "India"
 species: "Common Tailorbird (chick) (Orthotomus sutorius)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Common Tailorbird (chick) (Orthotomus sutorius), at a bird feeder."
-description: "Common Tailorbird (chick) at a bird feeder. Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their"
+description: "Common Tailorbird (chick): Tailorbird and the bird feeder. Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches bei"
 categories: ["Birds"]
 animals: ["Common Tailorbird"]
 places: ["India"]

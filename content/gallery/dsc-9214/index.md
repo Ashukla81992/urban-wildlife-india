@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant taking off"
+title: "Cormorant doing a fly-by"
 date: 2024-06-12
 location: "India"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Little Cormorant (Microcarbo niger), taking off."
-description: "Little Cormorant taking off. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Cormorant doing a fly-by. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["India"]

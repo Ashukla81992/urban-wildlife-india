@@ -9,13 +9,14 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Purple Sunbird (male) (Cinnyris asiaticus)."
-description: "Purple Sunbird (male). In breeding plumage the male Purple Sunbird is glossy purple-black and shines like oil in the sun"
+description: "Purple Sunbird (male): Purple Sunbird (male). In breeding plumage the male Purple Sunbird is glossy purple-black and shines like oil in the sun"
 categories: ["Birds"]
 animals: ["Purple Sunbird"]
 places: ["India"]
 colours: ["purple", "black", "blue"]
 species_code: "SUNBIRDM"
-draft: false
+curated: hidden
+draft: true
 ---
 I spent a while watching this Purple Sunbird (male) before taking a single frame.
 
@@ -23,6 +24,6 @@ In breeding plumage the male Purple Sunbird is glossy purple-black and shines li
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

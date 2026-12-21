@@ -1,5 +1,5 @@
 ---
-title: "House Sparrow"
+title: "Sparrow with a stick, the builder"
 date: 2025-09-25
 location: "India"
 species: "House Sparrow (Passer domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2800"
 caption: "House Sparrow (Passer domesticus)."
-description: "House Sparrow. Once everywhere, House Sparrows have declined in many Indian cities as old buildings with nooks have disappeared"
+description: "House Sparrow: Sparrow with a stick, the builder. Once everywhere, House Sparrows have declined in many Indian cities as old buildings with nooks have disappe"
 categories: ["Birds"]
 animals: ["House Sparrow"]
 places: ["India"]

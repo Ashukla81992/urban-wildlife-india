@@ -1,5 +1,5 @@
 ---
-title: "Spotted Deer (Chital), herd in a clearing"
+title: "Who let the photographer in?"
 date: 2023-12-14
 location: "India"
 species: "Spotted Deer (Chital) (Axis axis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO720"
 caption: "Spotted Deer (Chital) (Axis axis), herd in a clearing."
-description: "Spotted Deer (Chital), herd in a clearing. Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled light"
+description: "Spotted Deer (Chital): Who let the photographer in?. Chital are the most common deer of Indian forests, and their white spots break up their outline in dapple"
 categories: ["Mammals"]
 animals: ["Spotted Deer"]
 places: ["India"]

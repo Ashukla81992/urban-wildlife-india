@@ -1,5 +1,5 @@
 ---
-title: "Common Mormon"
+title: "Butterfly pair, double date"
 date: 2021-10-01
 location: "India"
 species: "Common Mormon (Papilio polytes)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO3200"
 caption: "Common Mormon (Papilio polytes)."
-description: "Common Mormon. Some female Common Mormons mimic the poisonous Common Rose so that birds leave them alone"
+description: "Common Mormon: Butterfly pair, double date. Some female Common Mormons mimic the poisonous Common Rose so that birds leave them alone"
 categories: ["Insects & Spiders"]
 animals: ["Common Mormon"]
 places: ["India"]

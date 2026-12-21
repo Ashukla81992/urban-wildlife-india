@@ -36,6 +36,7 @@ ALBUM_PLACES = {
     "Kannamangala Lake": ("Kannamangala Lake, Bengaluru", "Bengaluru"),
     "Animals and me": ("India", "India"),
     "Wildlife photography": ("India", "India"),
+    "Single shares": ("India", "India"),
 }
 HIMALAYAN = {"BLUETAIL", "MONAL", "YBB", "WHITEWAG", "MALLARD"}
 
@@ -182,15 +183,41 @@ def read_front(path):
     return fm, m.group(2)
 
 
+def _read_map(name):
+    f = CURATION / name
+    if not f.exists():
+        return {}
+    out = {}
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            k, _, v = line.partition("|")
+            out[k.strip()] = v.strip()
+    return out
+
+
+TITLES = _read_map("titles.txt")        # slug -> witty display title
+HIDDEN = set(_read_map("hidden.txt"))   # extra slugs to hide
+FEATURED = list(_read_map("featured.txt"))  # slideshow order; first = spotlight
+STORIES = CURATION / "stories"          # optional hand-written story: stories/<slug>.md
+
+
 def write_bundle(path, *, code, scene, slug, date, location, camera="", lens="", settings="", draft=False, extra=None, old_title=""):
     sp = S[code]
-    title = make_title(code, scene)
+    title = TITLES.get(slug) or make_title(code, scene)
+    draft = draft or slug in HIDDEN
+    if extra is None and slug in HIDDEN:
+        extra = {"curated": "hidden"}
+    if slug in FEATURED:
+        extra = dict(extra or {}, featured="true", featured_order=str(FEATURED.index(slug) + 1))
+        if FEATURED.index(slug) == 0:
+            extra["spotlight"] = "true"
     if not scene and old_title and old_title.lower() not in (sp["name"].lower(), "") and code == NAME_TO_CODE.get(old_title.split(" (")[0], code):
         title = old_title
     place = place_for(code, location)
     city = place.split(",")[-1].strip() if "," in place else place
-    body = story(code, scene, slug, place, date)
-    desc = re.sub(r"\s+", " ", f"{title}. {sp['about'].split('. ')[0] if sp['about'] else ''}").strip()[:158]
+    custom = STORIES / f"{slug}.md"
+    body = custom.read_text(encoding="utf-8").strip() if custom.exists() else story(code, scene, slug, place, date)
+    desc = re.sub(r"\s+", " ", f"{sp['name']}: {title}. {sp['about'].split('. ')[0] if sp['about'] else ''}").strip()[:158]
     fm = [
         "---",
         f"title: {yaml_str(title)}",
@@ -284,13 +311,15 @@ def curate_albums():
             d = MOMENTS / f"moment-{aid[1:]}"
             if not (d / "cover.webp").exists():
                 continue
-            title = "Me " + scene if scene else "Animals and me"
+            plain = "Me " + scene if scene else "Animals and me"
+            plain = plain[0].upper() + plain[1:]
+            title = TITLES.get(d.name, plain)
             (d / "index.md").write_text(
                 "---\n"
-                f"title: {yaml_str(title[0].upper() + title[1:])}\n"
+                f"title: {yaml_str(title)}\n"
                 f"date: {date.strftime('%Y-%m-%d') if date else '2020-01-01'}\n"
-                f"caption: {yaml_str(title[0].upper() + title[1:] + '.')}\n"
-                "draft: false\n---\n", encoding="utf-8")
+                f"caption: {yaml_str(plain + '.')}\n"
+                f"draft: {'true' if d.name in HIDDEN else 'false'}\n---\n", encoding="utf-8")
             n += 1
             continue
         slug = f"album-{aid[1:]}"

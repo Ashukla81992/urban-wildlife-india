@@ -1,5 +1,5 @@
 ---
-title: "Antlion"
+title: "Antlion with lace wings, dressed for a ball"
 date: 2021-10-16
 location: "India"
 species: "Antlion (Myrmeleontidae)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO320"
 caption: "Antlion (Myrmeleontidae)."
-description: "Antlion. Antlion larvae dig funnel traps in sand; the adults are delicate, lacy fliers that look like damselflies."
+description: "Antlion: Antlion with lace wings, dressed for a ball. Antlion larvae dig funnel traps in sand; the adults are delicate, lacy fliers that look like damselflies"
 categories: ["Insects & Spiders"]
 animals: ["Antlion"]
 places: ["India"]

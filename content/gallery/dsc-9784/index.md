@@ -1,5 +1,5 @@
 ---
-title: "Pipit"
+title: "Pipit on the leaves, small but bold"
 date: 2024-07-14
 location: "India"
 species: "Pipit (Anthus sp.)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO5000"
 caption: "Pipit (Anthus sp.)."
-description: "Pipit. Pipits are streaky, ground-loving birds that are easy to overlook and hard to identify, which is exactly why I enjoy them."
+description: "Pipit: Pipit on the leaves, small but bold. Pipits are streaky, ground-loving birds that are easy to overlook and hard to identify, which is exactly why I enj"
 categories: ["Birds"]
 animals: ["Pipit"]
 places: ["India"]

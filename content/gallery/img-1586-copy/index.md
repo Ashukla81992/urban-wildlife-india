@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO360"
 caption: "Great Cormorant (Phalacrocorax carbo)."
-description: "Great Cormorant. The largest of our cormorants, with a white cheek patch and a yellow throat"
+description: "Great Cormorant: Great Cormorant. The largest of our cormorants, with a white cheek patch and a yellow throat"
 categories: ["Birds"]
 animals: ["Great Cormorant"]
 places: ["India"]

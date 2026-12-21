@@ -1,5 +1,5 @@
 ---
-title: "Purple Sunbird (female), close-up"
+title: "Close-up, please get my good side"
 date: 2020-01-01
 location: "India"
 species: "Purple Sunbird (female) (Cinnyris asiaticus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Purple Sunbird (female) (Cinnyris asiaticus), close-up."
-description: "Purple Sunbird (female), close-up. The female sunbird is olive above and pale yellow below"
+description: "Purple Sunbird (female): Close-up, please get my good side. The female sunbird is olive above and pale yellow below"
 categories: ["Birds"]
 animals: ["Purple Sunbird"]
 places: ["India"]
@@ -23,6 +23,6 @@ The female sunbird is olive above and pale yellow below. She builds a hanging pu
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

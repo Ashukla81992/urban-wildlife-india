@@ -1,5 +1,5 @@
 ---
-title: "Indian Palm Squirrel among yellow blossoms"
+title: "Spot the squirrel, beat your high score"
 date: 2024-03-21
 location: "India"
 species: "Indian Palm Squirrel (Funambulus palmarum)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Palm Squirrel (Funambulus palmarum), among yellow blossoms."
-description: "Indian Palm Squirrel among yellow blossoms. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
+description: "Indian Palm Squirrel: Spot the squirrel, beat your high score. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
 categories: ["Mammals"]
 animals: ["Indian Palm Squirrel"]
 places: ["India"]

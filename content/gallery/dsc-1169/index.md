@@ -1,5 +1,5 @@
 ---
-title: "Asian Openbill preening"
+title: "Grey feathers, old soul"
 date: 2025-02-18
 location: "India"
 species: "Asian Openbill (Anastomus oscitans)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Asian Openbill (Anastomus oscitans), preening."
-description: "Asian Openbill preening. The gap between the two halves of its bill is no accident: it is a tool for holding apple snails while the tip snips them out of the "
+description: "Asian Openbill: Grey feathers, old soul. The gap between the two halves of its bill is no accident: it is a tool for holding apple snails while the tip snips "
 categories: ["Birds"]
 animals: ["Asian Openbill"]
 places: ["India"]

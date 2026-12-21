@@ -1,5 +1,5 @@
 ---
-title: "Little Grebe, juvenile"
+title: "Little ducky? Excuse me, I'm a grebe"
 date: 2024-11-20
 location: "Kannamangala Lake, Bengaluru"
 species: "Little Grebe (Tachybaptus ruficollis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Little Grebe (Tachybaptus ruficollis), juvenile."
-description: "Little Grebe, juvenile. The Little Grebe, or dabchick, is a tiny diving bird that bobs like a cork and disappears the instant it feels watched"
+description: "Little Grebe: Little ducky? Excuse me, I'm a grebe. The Little Grebe, or dabchick, is a tiny diving bird that bobs like a cork and disappears the instant it f"
 categories: ["Birds"]
 animals: ["Little Grebe"]
 places: ["Bengaluru"]

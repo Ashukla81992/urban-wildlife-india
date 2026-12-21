@@ -1,5 +1,5 @@
 ---
-title: "Black Kite, chased by a House Crow"
+title: "Mid-air argument over a snack"
 date: 2024-09-26
 location: "Kannamangala Lake, Bengaluru"
 species: "Black Kite (Milvus migrans)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Black Kite (Milvus migrans), chased by a House Crow."
-description: "Black Kite, chased by a House Crow. Black Kites are the great scavengers of Indian cities, circling over markets and rubbish dumps in the hundreds"
+description: "Black Kite: Mid-air argument over a snack. Black Kites are the great scavengers of Indian cities, circling over markets and rubbish dumps in the hundreds"
 categories: ["Birds"]
 animals: ["Black Kite"]
 places: ["Bengaluru"]

@@ -1,5 +1,5 @@
 ---
-title: "Red-whiskered Bulbul, close-up"
+title: "Punk rocker with red cheeks"
 date: 2024-05-18
 location: "India"
 species: "Red-whiskered Bulbul (Pycnonotus jocosus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Red-whiskered Bulbul (Pycnonotus jocosus), close-up."
-description: "Red-whiskered Bulbul, close-up. The tall black crest and red 'whisker' patch make this bulbul unmistakable"
+description: "Red-whiskered Bulbul: Punk rocker with red cheeks. The tall black crest and red 'whisker' patch make this bulbul unmistakable"
 categories: ["Birds"]
 animals: ["Red-whiskered Bulbul"]
 places: ["India"]

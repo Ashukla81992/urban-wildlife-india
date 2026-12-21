@@ -1,5 +1,5 @@
 ---
-title: "Indian Pond Heron preening on a stump"
+title: "Hunched like I'm doing my taxes"
 date: 2024-11-20
 location: "Kannamangala Lake, Bengaluru"
 species: "Indian Pond Heron (Ardeola grayii)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Pond Heron (Ardeola grayii), preening on a stump."
-description: "Indian Pond Heron preening on a stump. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stump"
+description: "Indian Pond Heron: Hunched like I'm doing my taxes. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stump"
 categories: ["Birds"]
 animals: ["Indian Pond Heron"]
 places: ["Bengaluru"]

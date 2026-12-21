@@ -1,5 +1,5 @@
 ---
-title: "Domestic Cat"
+title: "Kitten under the cart, plotting"
 date: 2023-12-15
 location: "India"
 species: "Domestic Cat (Felis catus)"
@@ -9,7 +9,7 @@ camera: "OnePlus 11R 5G"
 lens: ""
 settings: "ISO250"
 caption: "Domestic Cat (Felis catus)."
-description: "Domestic Cat. Community cats live on the edge of our homes, half wild and half dependent on us"
+description: "Domestic Cat: Kitten under the cart, plotting. Community cats live on the edge of our homes, half wild and half dependent on us"
 categories: ["Mammals"]
 animals: ["Domestic Cat"]
 places: ["India"]

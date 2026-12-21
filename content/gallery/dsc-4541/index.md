@@ -1,5 +1,5 @@
 ---
-title: "Common Tailorbird (chick) on the ground"
+title: "Baby tailorbird, lost on the tiles"
 date: 2020-11-21
 location: "India"
 species: "Common Tailorbird (chick) (Orthotomus sutorius)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO6400"
 caption: "Common Tailorbird (chick) (Orthotomus sutorius), on the ground."
-description: "Common Tailorbird (chick) on the ground. Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their pa"
+description: "Common Tailorbird (chick): Baby tailorbird, lost on the tiles. Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches"
 categories: ["Birds"]
 animals: ["Common Tailorbird"]
 places: ["India"]

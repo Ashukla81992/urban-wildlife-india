@@ -1,5 +1,5 @@
 ---
-title: "Indian Peafowl (female)"
+title: "Peahen, unbothered by the peacock drama"
 date: 2024-03-22
 location: "India"
 species: "Indian Peafowl (female) (Pavo cristatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Peafowl (female) (Pavo cristatus)."
-description: "Indian Peafowl (female). The peahen is quieter in colour but does all the work of raising the chicks"
+description: "Indian Peafowl (female): Peahen, unbothered by the peacock drama. The peahen is quieter in colour but does all the work of raising the chicks"
 categories: ["Birds"]
 animals: ["Indian Peafowl"]
 places: ["India"]

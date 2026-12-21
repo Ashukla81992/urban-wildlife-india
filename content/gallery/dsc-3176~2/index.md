@@ -1,5 +1,5 @@
 ---
-title: "Oriental Garden Lizard"
+title: "Lizard on a tree, blending in at 80 percent"
 date: 2020-01-01
 location: "India"
 species: "Oriental Garden Lizard (Calotes versicolor)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Oriental Garden Lizard (Calotes versicolor)."
-description: "Oriental Garden Lizard. The 'bloodsucker' does not suck blood at all; the red throat of a breeding male is simply a display"
+description: "Oriental Garden Lizard: Lizard on a tree, blending in at 80 percent. The 'bloodsucker' does not suck blood at all; the red throat of a breeding male is simply"
 categories: ["Reptiles"]
 animals: ["Oriental Garden Lizard"]
 places: ["India"]
@@ -23,6 +23,6 @@ The 'bloodsucker' does not suck blood at all; the red throat of a breeding male 
 
 Reptiles need the sun to warm up, so sunny walls, kerbs and logs are the best places to look for them.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

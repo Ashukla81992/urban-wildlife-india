@@ -1,5 +1,5 @@
 ---
-title: "Wandering Glider"
+title: "Dragonfly on a stem, glass wings out"
 date: 2020-08-16
 location: "India"
 species: "Wandering Glider (Pantala flavescens)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Wandering Glider (Pantala flavescens)."
-description: "Wandering Glider. This small dragonfly makes one of the longest insect migrations on earth, crossing the Indian Ocean between India and Africa over several ge"
+description: "Wandering Glider: Dragonfly on a stem, glass wings out. This small dragonfly makes one of the longest insect migrations on earth, crossing the Indian Ocean be"
 categories: ["Insects & Spiders"]
 animals: ["Wandering Glider"]
 places: ["India"]

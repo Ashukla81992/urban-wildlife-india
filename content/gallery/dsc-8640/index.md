@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Domestic Cat (Felis catus)."
-description: "Domestic Cat. Community cats live on the edge of our homes, half wild and half dependent on us"
+description: "Domestic Cat: Domestic Cat. Community cats live on the edge of our homes, half wild and half dependent on us"
 categories: ["Mammals"]
 animals: ["Domestic Cat"]
 places: ["India"]
 colours: ["orange", "white", "black"]
 species_code: "CAT"
-draft: false
+curated: hidden
+draft: true
 ---
 A quiet moment with a Domestic Cat.
 

@@ -1,5 +1,5 @@
 ---
-title: "Spider"
+title: "Spider in the dark, glowing"
 date: 2020-01-01
 location: "India"
 species: "Spider (Araneae)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Spider (Araneae)."
-description: "Spider. Spiders are everywhere once you start looking, and almost all of them are harmless and helpful."
+description: "Spider: Spider in the dark, glowing. Spiders are everywhere once you start looking, and almost all of them are harmless and helpful."
 categories: ["Insects & Spiders"]
 animals: ["Spider"]
 places: ["India"]
@@ -23,6 +23,6 @@ Spiders are everywhere once you start looking, and almost all of them are harmle
 
 Small creatures run the world: they pollinate our food, recycle waste and feed almost every bird you see.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

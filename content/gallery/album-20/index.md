@@ -1,5 +1,5 @@
 ---
-title: "Asiatic Lion in a bamboo grove"
+title: "The king is not taking appointments"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Asiatic Lion (Panthera leo leo)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Asiatic Lion (Panthera leo leo), in a bamboo grove."
-description: "Asiatic Lion in a bamboo grove. Asiatic lions survive in the wild only in and around Gir in Gujarat, which makes every lion in India special"
+description: "Asiatic Lion: The king is not taking appointments. Asiatic lions survive in the wild only in and around Gir in Gujarat, which makes every lion in India specia"
 categories: ["Mammals"]
 animals: ["Asiatic Lion"]
 places: ["Bengaluru"]

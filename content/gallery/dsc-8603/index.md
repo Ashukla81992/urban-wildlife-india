@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO3200"
 caption: "Shikra (Accipiter badius), against festival lights."
-description: "Shikra against festival lights. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
+description: "Shikra: Shikra against festival lights. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
 categories: ["Birds"]
 animals: ["Shikra"]
 places: ["India"]
 colours: ["grey", "white", "orange"]
 species_code: "SHIKRA"
-draft: false
+curated: hidden
+draft: true
 ---
 I spent a while watching this Shikra against festival lights.
 

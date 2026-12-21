@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog"
+title: "Dog on the wall, keeping guard"
 date: 2024-06-30
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Indian Pariah Dog (Canis lupus familiaris)."
-description: "Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside people"
+description: "Indian Pariah Dog: Dog on the wall, keeping guard. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living a"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

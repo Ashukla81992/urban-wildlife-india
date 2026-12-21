@@ -1,5 +1,5 @@
 ---
-title: "Nilgai, bull with a female"
+title: "Grey bull, brown calf, one long day"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Nilgai (Boselaphus tragocamelus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Nilgai (Boselaphus tragocamelus), bull with a female."
-description: "Nilgai, bull with a female. Asia's largest antelope"
+description: "Nilgai: Grey bull, brown calf, one long day. Asia's largest antelope"
 categories: ["Mammals"]
 animals: ["Nilgai"]
 places: ["Bengaluru"]

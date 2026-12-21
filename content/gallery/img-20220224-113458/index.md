@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO400"
 caption: "Indian Pariah Dog (puppy) (Canis lupus familiaris)."
-description: "Indian Pariah Dog (puppy). Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
+description: "Indian Pariah Dog (puppy): Indian Pariah Dog (puppy). Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

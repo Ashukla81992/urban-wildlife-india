@@ -1,5 +1,5 @@
 ---
-title: "Common Mormon (female) on pentas flowers"
+title: "Flower hopping on a strict schedule"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Common Mormon (female) (Papilio polytes)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Mormon (female) (Papilio polytes), on pentas flowers."
-description: "Common Mormon (female) on pentas flowers. This female wears the red-spotted 'Common Rose' disguise, borrowing the warning colours of a toxic butterfly."
+description: "Common Mormon (female): Flower hopping on a strict schedule. This female wears the red-spotted 'Common Rose' disguise, borrowing the warning colours of a toxi"
 categories: ["Insects & Spiders"]
 animals: ["Common Mormon"]
 places: ["Bengaluru"]

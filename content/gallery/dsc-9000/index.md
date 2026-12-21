@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Robin (Copsychus fulicatus)."
-description: "Indian Robin. The male Indian Robin is glossy black with a rusty patch under the cocked tail"
+description: "Indian Robin: Indian Robin. The male Indian Robin is glossy black with a rusty patch under the cocked tail"
 categories: ["Birds"]
 animals: ["Indian Robin"]
 places: ["India"]

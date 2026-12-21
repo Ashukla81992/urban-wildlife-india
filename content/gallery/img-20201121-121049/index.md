@@ -1,5 +1,5 @@
 ---
-title: "Common Tailorbird resting in a rescuer's hand"
+title: "Tailorbird on the balcony, uninvited guest"
 date: 2020-11-21
 location: "India"
 species: "Common Tailorbird (Orthotomus sutorius)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO100"
 caption: "Common Tailorbird (Orthotomus sutorius), resting in a rescuer's hand."
-description: "Common Tailorbird resting in a rescuer's hand. The tailorbird literally stitches leaves together with spider silk and plant fibre to make its nest"
+description: "Common Tailorbird: Tailorbird on the balcony, uninvited guest. The tailorbird literally stitches leaves together with spider silk and plant fibre to make its "
 categories: ["Birds"]
 animals: ["Common Tailorbird"]
 places: ["India"]

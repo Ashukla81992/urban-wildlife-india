@@ -1,5 +1,5 @@
 ---
-title: "Babbler on a terrace"
+title: "Babbler in front of a green screen"
 date: 2020-10-01
 location: "India"
 species: "Babbler (Argya sp.)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Babbler (Argya sp.), on a terrace."
-description: "Babbler on a terrace. Babblers live in tight family groups, the 'seven sisters' of Indian folklore, and almost never travel alone"
+description: "Babbler: Babbler in front of a green screen. Babblers live in tight family groups, the 'seven sisters' of Indian folklore, and almost never travel alone"
 categories: ["Birds"]
 animals: ["Babbler"]
 places: ["India"]

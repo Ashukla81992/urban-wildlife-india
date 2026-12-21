@@ -1,5 +1,5 @@
 ---
-title: "Domestic Cat"
+title: "Kitten buffet, no table manners"
 date: 2023-11-24
 location: "India"
 species: "Domestic Cat (Felis catus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "Domestic Cat (Felis catus)."
-description: "Domestic Cat. Community cats live on the edge of our homes, half wild and half dependent on us"
+description: "Domestic Cat: Kitten buffet, no table manners. Community cats live on the edge of our homes, half wild and half dependent on us"
 categories: ["Mammals"]
 animals: ["Domestic Cat"]
 places: ["India"]

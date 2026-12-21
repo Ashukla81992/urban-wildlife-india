@@ -1,5 +1,5 @@
 ---
-title: "Great Cormorant drying wings on rocks"
+title: "Cormorant drying club"
 date: 2025-02-18
 location: "India"
 species: "Great Cormorant (Phalacrocorax carbo)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Great Cormorant (Phalacrocorax carbo), drying wings on rocks."
-description: "Great Cormorant drying wings on rocks. The largest of our cormorants, with a white cheek patch and a yellow throat"
+description: "Great Cormorant: Cormorant drying club. The largest of our cormorants, with a white cheek patch and a yellow throat"
 categories: ["Birds"]
 animals: ["Great Cormorant"]
 places: ["India"]

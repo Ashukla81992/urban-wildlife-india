@@ -1,5 +1,5 @@
 ---
-title: "Purple Sunbird (male)"
+title: "Sunbird on a wire, shining in purple"
 date: 2020-08-17
 location: "India"
 species: "Purple Sunbird (male) (Cinnyris asiaticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Purple Sunbird (male) (Cinnyris asiaticus)."
-description: "Purple Sunbird (male). In breeding plumage the male Purple Sunbird is glossy purple-black and shines like oil in the sun"
+description: "Purple Sunbird (male): Sunbird on a wire, shining in purple. In breeding plumage the male Purple Sunbird is glossy purple-black and shines like oil in the sun"
 categories: ["Birds"]
 animals: ["Purple Sunbird"]
 places: ["India"]

@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Brown-headed Barbet (Psilopogon zeylanicus)."
-description: "Brown-headed Barbet. The 'kutroo' call of this barbet is the soundtrack of summer in South Indian cities"
+description: "Brown-headed Barbet: Brown-headed Barbet. The 'kutroo' call of this barbet is the soundtrack of summer in South Indian cities"
 categories: ["Birds"]
 animals: ["Brown-headed Barbet"]
 places: ["India"]

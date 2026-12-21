@@ -1,5 +1,5 @@
 ---
-title: "Himalayan Bulbul"
+title: "Bulbul on a twig in the fog"
 date: 2021-03-13
 location: "Western Himalaya, India"
 species: "Himalayan Bulbul (Pycnonotus leucogenys)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Himalayan Bulbul (Pycnonotus leucogenys)."
-description: "Himalayan Bulbul. A crested bulbul of the Himalayan foothills with white cheeks and a yellow vent."
+description: "Himalayan Bulbul: Bulbul on a twig in the fog. A crested bulbul of the Himalayan foothills with white cheeks and a yellow vent."
 categories: ["Birds"]
 animals: ["Himalayan Bulbul"]
 places: ["India"]

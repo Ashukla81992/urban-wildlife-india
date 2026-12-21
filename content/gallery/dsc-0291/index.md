@@ -1,5 +1,5 @@
 ---
-title: "Oriental Garden Lizard"
+title: "Peeking from the leaves like a spy"
 date: 2024-09-08
 location: "India"
 species: "Oriental Garden Lizard (Calotes versicolor)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Oriental Garden Lizard (Calotes versicolor)."
-description: "Oriental Garden Lizard. The 'bloodsucker' does not suck blood at all; the red throat of a breeding male is simply a display"
+description: "Oriental Garden Lizard: Peeking from the leaves like a spy. The 'bloodsucker' does not suck blood at all; the red throat of a breeding male is simply a displa"
 categories: ["Reptiles"]
 animals: ["Oriental Garden Lizard"]
 places: ["India"]

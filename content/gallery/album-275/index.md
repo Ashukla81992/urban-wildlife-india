@@ -9,14 +9,14 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Kingfisher (Alcedo atthis), in soft lake light."
-description: "Common Kingfisher in soft lake light. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Common Kingfisher in soft lake light. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["Bengaluru"]
 colours: ["blue", "orange"]
 species_code: "CK"
 source_album: "Kannamangala Lake"
-draft: false
+draft: true
 ---
 This Common Kingfisher was in soft lake light when I raised the camera.
 

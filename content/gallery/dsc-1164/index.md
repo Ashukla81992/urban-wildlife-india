@@ -1,5 +1,5 @@
 ---
-title: "Grey Heron in flight over the lake"
+title: "Low and slow across the lake"
 date: 2025-02-18
 location: "India"
 species: "Grey Heron (Ardea cinerea)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Grey Heron (Ardea cinerea), in flight over the lake."
-description: "Grey Heron in flight over the lake. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes before the lightning "
+description: "Grey Heron: Low and slow across the lake. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes before the ligh"
 categories: ["Birds"]
 animals: ["Grey Heron"]
 places: ["India"]

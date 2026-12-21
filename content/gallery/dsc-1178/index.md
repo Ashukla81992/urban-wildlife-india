@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Painted Stork (Mycteria leucocephala), pair feeding."
-description: "Painted Stork, pair feeding. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction of a second"
+description: "Painted Stork: Painted Stork, pair feeding. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fracti"
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["India"]
 colours: ["white", "pink", "black"]
 species_code: "PS"
-draft: false
+curated: hidden
+draft: true
 ---
 Pair feeding: a Painted Stork, photographed as I found it.
 

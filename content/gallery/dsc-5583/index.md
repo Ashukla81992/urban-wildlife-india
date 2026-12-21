@@ -1,5 +1,5 @@
 ---
-title: "Indian Peafowl on a rooftop wall"
+title: "Peacock on the rooftop, ruling the neighbourhood"
 date: 2021-08-08
 location: "India"
 species: "Indian Peafowl (Pavo cristatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2200"
 caption: "Indian Peafowl (Pavo cristatus), on a rooftop wall."
-description: "Indian Peafowl on a rooftop wall. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old"
+description: "Indian Peafowl: Peacock on the rooftop, ruling the neighbourhood. India's national bird needs no introduction, but watching a peacock in the wild, rattling it"
 categories: ["Birds"]
 animals: ["Indian Peafowl"]
 places: ["India"]

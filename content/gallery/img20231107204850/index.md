@@ -9,7 +9,7 @@ camera: "OnePlus 11R 5G"
 lens: ""
 settings: "ISO640"
 caption: "Atlas Moth (Attacus atlas)."
-description: "Atlas Moth. One of the largest moths in the world, with wingtips that look like snake heads."
+description: "Atlas Moth: Atlas Moth. One of the largest moths in the world, with wingtips that look like snake heads."
 categories: ["Insects & Spiders"]
 animals: ["Atlas Moth"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Caterpillar"
+title: "Caterpillar commute"
 date: 2021-04-30
 location: "India"
 species: "Caterpillar (Lepidoptera)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2500"
 caption: "Caterpillar (Lepidoptera)."
-description: "Caterpillar. Every caterpillar is a butterfly or moth in progress, and many birds depend on them to feed their chicks."
+description: "Caterpillar: Caterpillar commute. Every caterpillar is a butterfly or moth in progress, and many birds depend on them to feed their chicks."
 categories: ["Insects & Spiders"]
 animals: ["Caterpillar"]
 places: ["India"]

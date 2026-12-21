@@ -1,5 +1,5 @@
 ---
-title: "Emu, portrait"
+title: "Emu says hello"
 date: 2023-08-12
 location: "India"
 species: "Emu (Dromaius novaehollandiae)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1100"
 caption: "Emu (Dromaius novaehollandiae), portrait."
-description: "Emu, portrait. The Emu is an Australian bird kept on farms and in parks in India"
+description: "Emu: Emu says hello. The Emu is an Australian bird kept on farms and in parks in India"
 categories: ["Birds"]
 animals: ["Emu"]
 places: ["India"]

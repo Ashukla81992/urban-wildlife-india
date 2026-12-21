@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO360"
 caption: "Great Cormorant (Phalacrocorax carbo), on driftwood."
-description: "Great Cormorant on driftwood. The largest of our cormorants, with a white cheek patch and a yellow throat"
+description: "Great Cormorant: Great Cormorant on driftwood. The largest of our cormorants, with a white cheek patch and a yellow throat"
 categories: ["Birds"]
 animals: ["Great Cormorant"]
 places: ["India"]
 colours: ["black", "white", "yellow"]
 species_code: "GC"
-draft: false
+curated: hidden
+draft: true
 ---
 I found this Great Cormorant on driftwood.
 

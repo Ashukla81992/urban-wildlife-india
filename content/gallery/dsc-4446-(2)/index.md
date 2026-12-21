@@ -1,5 +1,5 @@
 ---
-title: "Treehopper"
+title: "Treehopper with a thorn hat"
 date: 2020-01-01
 location: "India"
 species: "Treehopper (Membracidae)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Treehopper (Membracidae)."
-description: "Treehopper. Treehoppers wear strange thorn-shaped shields on their backs, perfect camouflage on a stem."
+description: "Treehopper: Treehopper with a thorn hat. Treehoppers wear strange thorn-shaped shields on their backs, perfect camouflage on a stem."
 categories: ["Insects & Spiders"]
 animals: ["Treehopper"]
 places: ["India"]
@@ -23,6 +23,6 @@ Treehoppers wear strange thorn-shaped shields on their backs, perfect camouflage
 
 Small creatures run the world: they pollinate our food, recycle waste and feed almost every bird you see.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I kept my distance, used a long lens and moved on before it showed any sign of stress.

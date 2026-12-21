@@ -1,5 +1,5 @@
 ---
-title: "Barn Swallow"
+title: "Swallows on the wire, like music notes"
 date: 2021-08-21
 location: "India"
 species: "Barn Swallow (Hirundo rustica)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1400"
 caption: "Barn Swallow (Hirundo rustica)."
-description: "Barn Swallow. Barn Swallows travel thousands of kilometres each year and gather on wires in long lines before moving on"
+description: "Barn Swallow: Swallows on the wire, like music notes. Barn Swallows travel thousands of kilometres each year and gather on wires in long lines before moving o"
 categories: ["Birds"]
 animals: ["Barn Swallow"]
 places: ["India"]

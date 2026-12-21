@@ -1,5 +1,5 @@
 ---
-title: "Shikra"
+title: "Hiding in plain sight, badly"
 date: 2020-01-01
 location: "India"
 species: "Shikra (Accipiter badius)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Shikra (Accipiter badius)."
-description: "Shikra. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
+description: "Shikra: Hiding in plain sight, badly. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
 categories: ["Birds"]
 animals: ["Shikra"]
 places: ["India"]
@@ -23,6 +23,6 @@ The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dra
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I kept my distance, used a long lens and moved on before it showed any sign of stress.

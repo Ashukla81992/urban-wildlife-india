@@ -1,5 +1,5 @@
 ---
-title: "White-throated Kingfisher"
+title: "Hanging out on the high wire"
 date: 2024-08-16
 location: "India"
 species: "White-throated Kingfisher (Halcyon smyrnensis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "White-throated Kingfisher (Halcyon smyrnensis)."
-description: "White-throated Kingfisher. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and posts far from any lake"
+description: "White-throated Kingfisher: Hanging out on the high wire. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and posts "
 categories: ["Birds"]
 animals: ["White-throated Kingfisher"]
 places: ["India"]

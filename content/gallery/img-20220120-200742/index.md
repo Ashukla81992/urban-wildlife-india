@@ -1,5 +1,5 @@
 ---
-title: "Praying Mantis on a night road"
+title: "Mantis on the rock, ready to fight"
 date: 2022-01-20
 location: "India"
 species: "Praying Mantis (Mantodea)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO400"
 caption: "Praying Mantis (Mantodea), on a night road."
-description: "Praying Mantis on a night road. A mantis can turn its head almost all the way round, and it watches the photographer as closely as the photographer watches it"
+description: "Praying Mantis: Mantis on the rock, ready to fight. A mantis can turn its head almost all the way round, and it watches the photographer as closely as the pho"
 categories: ["Insects & Spiders"]
 animals: ["Praying Mantis"]
 places: ["India"]

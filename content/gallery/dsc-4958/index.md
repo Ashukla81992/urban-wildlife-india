@@ -1,5 +1,5 @@
 ---
-title: "Himalayan Monal"
+title: "Rainbow in a bird suit"
 date: 2021-03-13
 location: "Western Himalaya, India"
 species: "Himalayan Monal (Lophophorus impejanus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1250"
 caption: "Himalayan Monal (Lophophorus impejanus)."
-description: "Himalayan Monal. The state bird of Uttarakhand, the male monal glitters in metallic blue, green and copper"
+description: "Himalayan Monal: Rainbow in a bird suit. The state bird of Uttarakhand, the male monal glitters in metallic blue, green and copper"
 categories: ["Birds"]
 animals: ["Himalayan Monal"]
 places: ["India"]

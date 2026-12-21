@@ -1,5 +1,5 @@
 ---
-title: "Gaur (Indian Bison) resting in the shade"
+title: "The heavyweight of the scrub"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Gaur (Indian Bison) (Bos gaurus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Gaur (Indian Bison) (Bos gaurus), resting in the shade."
-description: "Gaur (Indian Bison) resting in the shade. The Gaur is the largest wild cattle species on earth, with white 'stockings' on its legs"
+description: "Gaur (Indian Bison): The heavyweight of the scrub. The Gaur is the largest wild cattle species on earth, with white 'stockings' on its legs"
 categories: ["Mammals"]
 animals: ["Gaur"]
 places: ["Bengaluru"]

@@ -30,7 +30,7 @@
     <span class="img-shield" aria-hidden="true"></span>
     <span class="tile-meta">
       <span class="tile-name">{{ $p.Title }}</span>
-      {{ with $p.Params.scientific_name }}<em class="tile-sci">{{ . }}</em>{{ end }}
+      {{ with $p.Params.common_name }}<em class="tile-sci">{{ . }}</em>{{ end }}
       <span class="tile-dots">{{ range $p.Params.colours }}<i class="dot c-{{ . }}"></i>{{ end }}</span>
     </span>
   </a>

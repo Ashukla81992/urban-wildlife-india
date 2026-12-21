@@ -1,5 +1,5 @@
 ---
-title: "Indian Golden Oriole"
+title: "Golden boy in the bare branches"
 date: 2025-02-22
 location: "India"
 species: "Indian Golden Oriole (Oriolus kundoo)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Indian Golden Oriole (Oriolus kundoo)."
-description: "Indian Golden Oriole. A brilliant yellow bird with a fluting whistle, usually heard long before it is seen high in a leafy tree."
+description: "Indian Golden Oriole: Golden boy in the bare branches. A brilliant yellow bird with a fluting whistle, usually heard long before it is seen high in a leafy tr"
 categories: ["Birds"]
 animals: ["Indian Golden Oriole"]
 places: ["India"]

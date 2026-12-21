@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO320"
 caption: "Antlion (Myrmeleontidae)."
-description: "Antlion. Antlion larvae dig funnel traps in sand; the adults are delicate, lacy fliers that look like damselflies."
+description: "Antlion: Antlion. Antlion larvae dig funnel traps in sand; the adults are delicate, lacy fliers that look like damselflies."
 categories: ["Insects & Spiders"]
 animals: ["Antlion"]
 places: ["India"]

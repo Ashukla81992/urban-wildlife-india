@@ -1,5 +1,5 @@
 ---
-title: "Brahminy Kite"
+title: "Brahminy kite posing for the paparazzi"
 date: 2020-01-01
 location: "India"
 species: "Brahminy Kite (Haliastur indus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Brahminy Kite (Haliastur indus)."
-description: "Brahminy Kite. Chestnut wings and a snow-white head make the Brahminy Kite one of the most handsome raptors near water"
+description: "Brahminy Kite: Brahminy kite posing for the paparazzi. Chestnut wings and a snow-white head make the Brahminy Kite one of the most handsome raptors near water"
 categories: ["Birds"]
 animals: ["Brahminy Kite"]
 places: ["India"]
@@ -23,6 +23,6 @@ Chestnut wings and a snow-white head make the Brahminy Kite one of the most hand
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

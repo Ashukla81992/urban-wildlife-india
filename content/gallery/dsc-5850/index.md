@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO5000"
 caption: "Bengal Tiger (Panthera tigris tigris)."
-description: "Bengal Tiger. Every tiger I see stops my breath for a moment"
+description: "Bengal Tiger: Bengal Tiger. Every tiger I see stops my breath for a moment"
 categories: ["Mammals"]
 animals: ["Bengal Tiger"]
 places: ["India"]

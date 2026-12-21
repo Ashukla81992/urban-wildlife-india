@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1600"
 caption: "Frog (Anura)."
-description: "Frog. Frogs are the night choir of the monsoon and a sensitive measure of how clean our water is."
+description: "Frog: Frog. Frogs are the night choir of the monsoon and a sensitive measure of how clean our water is."
 categories: ["Amphibians"]
 animals: ["Frog"]
 places: ["India"]
 colours: ["brown", "green"]
 species_code: "FROGX"
-draft: false
+curated: hidden
+draft: true
 ---
 I found this Frog going about its day, unbothered by the city around it.
 

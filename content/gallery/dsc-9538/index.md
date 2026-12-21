@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Pied Kingfisher (Ceryle rudis)."
-description: "Pied Kingfisher. A black-and-white kingfisher that hovers over open water before plunging, something few kingfishers can do."
+description: "Pied Kingfisher: Pied Kingfisher. A black-and-white kingfisher that hovers over open water before plunging, something few kingfishers can do."
 categories: ["Birds"]
 animals: ["Pied Kingfisher"]
 places: ["India"]

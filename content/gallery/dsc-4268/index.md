@@ -1,5 +1,5 @@
 ---
-title: "Rufous Treepie"
+title: "Treepie portrait, serious face"
 date: 2024-06-28
 location: "India"
 species: "Rufous Treepie (Dendrocitta vagabunda)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Rufous Treepie (Dendrocitta vagabunda)."
-description: "Rufous Treepie. A long-tailed member of the crow family with a musical call, often raiding fruiting trees in gardens."
+description: "Rufous Treepie: Treepie portrait, serious face. A long-tailed member of the crow family with a musical call, often raiding fruiting trees in gardens."
 categories: ["Birds"]
 animals: ["Rufous Treepie"]
 places: ["India"]

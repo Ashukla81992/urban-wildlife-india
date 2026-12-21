@@ -1,5 +1,5 @@
 ---
-title: "Indian Cattle (Zebu)"
+title: "Two zebu, zero hurry"
 date: 2024-05-23
 location: "India"
 species: "Indian Cattle (Zebu) (Bos indicus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Indian Cattle (Zebu) (Bos indicus)."
-description: "Indian Cattle (Zebu). Free-roaming cattle are a familiar part of Indian streets and fields."
+description: "Indian Cattle (Zebu): Two zebu, zero hurry. Free-roaming cattle are a familiar part of Indian streets and fields."
 categories: ["Mammals"]
 animals: ["Indian Cattle"]
 places: ["India"]

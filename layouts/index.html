@@ -1,12 +1,11 @@
 {{ define "main" }}
 {{ $gallery := where .Site.RegularPages "Section" "gallery" }}
+{{ $featured := sort (where $gallery "Params.featured" true) "Params.featured_order" }}
 <section class="hero-slides" aria-label="Featured photographs">
-  {{ range $i, $slug := .Site.Params.featured }}
-    {{ with $.Site.GetPage (printf "/gallery/%s" $slug) }}
-      {{ with .Resources.GetMatch "cover.*" }}
-        {{ $img := .Fit "2000x1400 webp q80" }}
-        <div class="slide{{ if eq $i 0 }} active{{ end }}" style="background-image:url('{{ $img.RelPermalink }}')"></div>
-      {{ end }}
+  {{ range $i, $p := $featured }}
+    {{ with $p.Resources.GetMatch "cover.*" }}
+      {{ $img := .Fit "2000x1400 webp q80" }}
+      <div class="slide{{ if eq $i 0 }} active{{ end }}" style="background-image:url('{{ $img.RelPermalink }}')"></div>
     {{ end }}
   {{ end }}
   <div class="img-shield" aria-hidden="true"></div>
@@ -20,10 +19,30 @@
     </div>
   </div>
   <div class="slide-caption" id="slide-caption">
-    {{ range $i, $slug := .Site.Params.featured }}{{ with $.Site.GetPage (printf "/gallery/%s" $slug) }}<a href="{{ .RelPermalink }}" class="sc{{ if eq $i 0 }} active{{ end }}">{{ .Title }}{{ with .Params.location }}<span> · {{ . }}</span>{{ end }}</a>{{ end }}{{ end }}
+    {{ range $i, $p := $featured }}<a href="{{ $p.RelPermalink }}" class="sc{{ if eq $i 0 }} active{{ end }}">{{ $p.Title }}<span> · {{ $p.Params.common_name }}</span></a>{{ end }}
   </div>
   <div class="slide-dots" aria-hidden="true"></div>
 </section>
+
+{{ with index (where $gallery "Params.spotlight" true) 0 }}
+{{ $sp := . }}
+{{ with .Resources.GetMatch "cover.*" }}
+{{ $big := .Fit "1800x1400 webp q84" }}
+<section class="spotlight" aria-label="Spotlight photograph">
+  <div class="spot-stage" style="background-image:url('{{ $big.RelPermalink }}'); --ar: {{ div (float .Width) .Height }}">
+    <div class="img-shield" aria-hidden="true"></div>
+    <div class="lb-watermark" aria-hidden="true"></div>
+  </div>
+  <div class="spot-copy">
+    <p class="eyebrow">★ Spotlight · my favourite frame</p>
+    <h2 class="spot-title">{{ $sp.Title }}</h2>
+    <p class="spot-species">{{ $sp.Params.common_name }}{{ with $sp.Params.location }} · {{ . }}{{ end }}</p>
+    <div class="spot-story">{{ $sp.Content | truncate 700 }}</div>
+    <a class="btn-solid" href="{{ $sp.RelPermalink }}">Read the whole story</a>
+  </div>
+</section>
+{{ end }}
+{{ end }}
 
 <section class="stats">
   <div><strong>{{ len $gallery }}</strong><span>photographs</span></div>

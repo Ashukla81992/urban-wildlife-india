@@ -1,5 +1,5 @@
 ---
-title: "Crimson Marsh Glider"
+title: "Glider on a leaf, crimson and proud"
 date: 2024-06-15
 location: "India"
 species: "Crimson Marsh Glider (Trithemis aurora)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Crimson Marsh Glider (Trithemis aurora)."
-description: "Crimson Marsh Glider. The male is a glowing magenta-crimson, one of the most beautiful dragonflies of Indian wetlands."
+description: "Crimson Marsh Glider: Glider on a leaf, crimson and proud. The male is a glowing magenta-crimson, one of the most beautiful dragonflies of Indian wetlands."
 categories: ["Insects & Spiders"]
 animals: ["Crimson Marsh Glider"]
 places: ["India"]

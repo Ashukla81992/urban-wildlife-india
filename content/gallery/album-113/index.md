@@ -1,5 +1,5 @@
 ---
-title: "Golden Jackal"
+title: "Late for something very important"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Golden Jackal (Canis aureus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Golden Jackal (Canis aureus)."
-description: "Golden Jackal. Golden Jackals still slip through the edges of Indian towns at dusk, surviving where few other wild carnivores can."
+description: "Golden Jackal: Late for something very important. Golden Jackals still slip through the edges of Indian towns at dusk, surviving where few other wild carnivor"
 categories: ["Mammals"]
 animals: ["Golden Jackal"]
 places: ["Bengaluru"]

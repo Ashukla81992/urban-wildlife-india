@@ -1,5 +1,5 @@
 ---
-title: "Little Egret"
+title: "White suit, yellow socks"
 date: 2024-09-19
 location: "India"
 species: "Little Egret (Egretta garzetta)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Little Egret (Egretta garzetta)."
-description: "Little Egret. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
+description: "Little Egret: White suit, yellow socks. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
 categories: ["Birds"]
 animals: ["Little Egret"]
 places: ["India"]

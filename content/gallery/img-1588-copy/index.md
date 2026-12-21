@@ -1,5 +1,5 @@
 ---
-title: "Common Clubtail"
+title: "Clubtail on the stalk, very green"
 date: 2023-06-17
 location: "India"
 species: "Common Clubtail (Ictinogomphus rapax)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Common Clubtail (Ictinogomphus rapax)."
-description: "Common Clubtail. A big yellow-and-black dragonfly that perches on reed tips over ponds, swollen 'club' at the end of its tail."
+description: "Common Clubtail: Clubtail on the stalk, very green. A big yellow-and-black dragonfly that perches on reed tips over ponds, swollen 'club' at the end of its ta"
 categories: ["Insects & Spiders"]
 animals: ["Common Clubtail"]
 places: ["India"]

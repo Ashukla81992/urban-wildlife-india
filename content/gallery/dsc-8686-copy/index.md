@@ -1,5 +1,5 @@
 ---
-title: "Asian Elephant at the forest edge"
+title: "Walking in like the main character"
 date: 2023-12-14
 location: "India"
 species: "Asian Elephant (Elephas maximus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Asian Elephant (Elephas maximus), at the forest edge."
-description: "Asian Elephant at the forest edge. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farms"
+description: "Asian Elephant: Walking in like the main character. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farm"
 categories: ["Mammals"]
 animals: ["Asian Elephant"]
 places: ["India"]

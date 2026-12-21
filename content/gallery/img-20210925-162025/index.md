@@ -1,5 +1,5 @@
 ---
-title: "Dove chick"
+title: "Dove chick, first day in the plant pot"
 date: 2021-09-25
 location: "India"
 species: "Dove chick (Columbidae)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO400"
 caption: "Dove chick (Columbidae)."
-description: "Dove chick. Doves build flimsy stick nests in surprising places, and the chicks grow fast on 'crop milk' from both parents."
+description: "Dove chick: Dove chick, first day in the plant pot. Doves build flimsy stick nests in surprising places, and the chicks grow fast on 'crop milk' from both par"
 categories: ["Birds"]
 animals: ["Dove chick"]
 places: ["India"]

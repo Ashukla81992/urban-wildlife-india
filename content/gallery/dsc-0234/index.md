@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "House Sparrow (Passer domesticus)."
-description: "House Sparrow. Once everywhere, House Sparrows have declined in many Indian cities as old buildings with nooks have disappeared"
+description: "House Sparrow: House Sparrow. Once everywhere, House Sparrows have declined in many Indian cities as old buildings with nooks have disappeared"
 categories: ["Birds"]
 animals: ["House Sparrow"]
 places: ["India"]

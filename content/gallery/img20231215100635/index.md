@@ -9,7 +9,7 @@ camera: "OnePlus 11R 5G"
 lens: ""
 settings: "ISO1000"
 caption: "Oriental Garden Lizard (Calotes versicolor)."
-description: "Oriental Garden Lizard. The 'bloodsucker' does not suck blood at all; the red throat of a breeding male is simply a display"
+description: "Oriental Garden Lizard: Oriental Garden Lizard. The 'bloodsucker' does not suck blood at all; the red throat of a breeding male is simply a display"
 categories: ["Reptiles"]
 animals: ["Oriental Garden Lizard"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Rose-ringed Parakeet at a feeder"
+title: "Green on green, good luck finding me"
 date: 2024-03-21
 location: "India"
 species: "Rose-ringed Parakeet (Psittacula krameri)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Rose-ringed Parakeet (Psittacula krameri), at a feeder."
-description: "Rose-ringed Parakeet at a feeder. Noisy, bright and endlessly confident, Rose-ringed Parakeets are perfectly at home in Indian cities"
+description: "Rose-ringed Parakeet: Green on green, good luck finding me. Noisy, bright and endlessly confident, Rose-ringed Parakeets are perfectly at home in Indian citie"
 categories: ["Birds"]
 animals: ["Rose-ringed Parakeet"]
 places: ["India"]

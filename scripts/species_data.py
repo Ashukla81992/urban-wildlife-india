@@ -500,5 +500,9 @@ sp("PRINIA", "Ashy Prinia", "Prinia socialis", "Birds", ["grey", "orange"],
    "A small, long-tailed warbler with a loud song, common in gardens and scrub.")
 sp("GLASSY", "Glassy Tiger", "Parantica aglea", "Insects & Spiders", ["white", "black", "blue"],
    "A milkweed butterfly with pale, glass-like wing panels. Its body stores plant toxins, so birds learn to leave it alone.")
+sp("RNIBIS", "Red-naped Ibis", "Pseudibis papillosa", "Birds", ["black", "red"],
+   "A dark ibis with a red patch on the back of its head, often seen in pairs on fields, lake edges and, in cities, on lamp posts and pylons.")
+sp("TURTLES", "Freshwater Turtles", "", "Reptiles", ["brown", "grey", "green"],
+   "Turtles haul out on logs to bask: the sun warms them, helps them digest and dries off algae and parasites from their shells.")
 sp("RNI", "Rhinoceros Beetle", "Oryctes rhinoceros", "Insects & Spiders", ["black", "brown"],
    "A heavy, armoured beetle drawn to street lights at night. The horn is used by males to wrestle rivals.")

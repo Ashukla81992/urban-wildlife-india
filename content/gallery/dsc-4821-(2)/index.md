@@ -1,5 +1,5 @@
 ---
-title: "Mallard resting on a Himalayan pond"
+title: "Mallard in the muck"
 date: 2020-01-01
 location: "Western Himalaya, India"
 species: "Mallard (Anas platyrhynchos)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Mallard (Anas platyrhynchos), resting on a Himalayan pond."
-description: "Mallard resting on a Himalayan pond. The wild ancestor of most farmyard ducks"
+description: "Mallard: Mallard in the muck. The wild ancestor of most farmyard ducks"
 categories: ["Birds"]
 animals: ["Mallard"]
 places: ["India"]
@@ -23,6 +23,6 @@ The wild ancestor of most farmyard ducks. In India it is mainly a winter visitor
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in Western Himalaya, India.
+Photographed in Western Himalaya, India, January 2020.
 
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

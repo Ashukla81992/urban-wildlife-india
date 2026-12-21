@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "White-throated Kingfisher (Halcyon smyrnensis), silhouette on a wire."
-description: "White-throated Kingfisher, silhouette on a wire. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and posts far from"
+description: "White-throated Kingfisher: White-throated Kingfisher, silhouette on a wire. This kingfisher does not need water at all: it hunts lizards, frogs and insects fr"
 categories: ["Birds"]
 animals: ["White-throated Kingfisher"]
 places: ["India"]
 colours: ["blue", "brown", "white", "red"]
 species_code: "WTK"
-draft: false
+curated: hidden
+draft: true
 ---
 Silhouette on a wire: a White-throated Kingfisher, photographed as I found it.
 

@@ -1,5 +1,5 @@
 ---
-title: "Grey-headed Swamphen"
+title: "Purple, plump and proud"
 date: 2025-02-18
 location: "India"
 species: "Grey-headed Swamphen (Porphyrio poliocephalus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Grey-headed Swamphen (Porphyrio poliocephalus)."
-description: "Grey-headed Swamphen. A big purple-blue rail with a bright red bill and shield, the swamphen strides over water hyacinth on enormous toes"
+description: "Grey-headed Swamphen: Purple, plump and proud. A big purple-blue rail with a bright red bill and shield, the swamphen strides over water hyacinth on enormous "
 categories: ["Birds"]
 animals: ["Grey-headed Swamphen"]
 places: ["India"]

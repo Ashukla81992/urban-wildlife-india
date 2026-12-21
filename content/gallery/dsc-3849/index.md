@@ -1,5 +1,5 @@
 ---
-title: "Shikra in a neem tree"
+title: "Shikra in the leaves, very sus"
 date: 2020-08-19
 location: "India"
 species: "Shikra (Accipiter badius)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Shikra (Accipiter badius), in a neem tree."
-description: "Shikra in a neem tree. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
+description: "Shikra: Shikra in the leaves, very sus. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
 categories: ["Birds"]
 animals: ["Shikra"]
 places: ["India"]

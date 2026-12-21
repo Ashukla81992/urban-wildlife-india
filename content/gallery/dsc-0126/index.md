@@ -1,5 +1,5 @@
 ---
-title: "Green Bee-eater"
+title: "Little green arrow on a line"
 date: 2024-09-01
 location: "India"
 species: "Green Bee-eater (Merops orientalis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Green Bee-eater (Merops orientalis)."
-description: "Green Bee-eater. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees and dragonflies"
+description: "Green Bee-eater: Little green arrow on a line. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees and dragonflie"
 categories: ["Birds"]
 animals: ["Green Bee-eater"]
 places: ["India"]

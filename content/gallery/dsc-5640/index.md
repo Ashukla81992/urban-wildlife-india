@@ -1,5 +1,5 @@
 ---
-title: "Green Bee-eater"
+title: "Bee-eaters on the rope, sharing the view"
 date: 2021-08-21
 location: "India"
 species: "Green Bee-eater (Merops orientalis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO5000"
 caption: "Green Bee-eater (Merops orientalis)."
-description: "Green Bee-eater. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees and dragonflies"
+description: "Green Bee-eater: Bee-eaters on the rope, sharing the view. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees an"
 categories: ["Birds"]
 animals: ["Green Bee-eater"]
 places: ["India"]

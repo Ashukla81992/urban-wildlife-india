@@ -1,5 +1,5 @@
 ---
-title: "Indian Peafowl, pair in scrub forest"
+title: "Peacock and peahen, playing it cool"
 date: 2024-03-22
 location: "India"
 species: "Indian Peafowl (Pavo cristatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Peafowl (Pavo cristatus), pair in scrub forest."
-description: "Indian Peafowl, pair in scrub forest. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets "
+description: "Indian Peafowl: Peacock and peahen, playing it cool. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at da"
 categories: ["Birds"]
 animals: ["Indian Peafowl"]
 places: ["India"]

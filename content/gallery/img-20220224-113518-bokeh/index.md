@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog (puppy), asleep on a doormat"
+title: "Puppy asleep on the rug, too cute to move"
 date: 2022-02-24
 location: "India"
 species: "Indian Pariah Dog (puppy) (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO400"
 caption: "Indian Pariah Dog (puppy) (Canis lupus familiaris), asleep on a doormat."
-description: "Indian Pariah Dog (puppy), asleep on a doormat. Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
+description: "Indian Pariah Dog (puppy): Puppy asleep on the rug, too cute to move. Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Black-winged Stilt"
+title: "Stilt in the shallows, all legs"
 date: 2021-04-03
 location: "India"
 species: "Black-winged Stilt (Himantopus himantopus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO280"
 caption: "Black-winged Stilt (Himantopus himantopus)."
-description: "Black-winged Stilt. Proportionally, the stilt has some of the longest legs of any bird, bright pink and almost unreal"
+description: "Black-winged Stilt: Stilt in the shallows, all legs. Proportionally, the stilt has some of the longest legs of any bird, bright pink and almost unreal"
 categories: ["Birds"]
 animals: ["Black-winged Stilt"]
 places: ["India"]

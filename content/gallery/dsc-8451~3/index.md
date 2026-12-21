@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Spotted Deer (Chital) (Axis axis)."
-description: "Spotted Deer (Chital). Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled light"
+description: "Spotted Deer (Chital): Spotted Deer (Chital). Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled light"
 categories: ["Mammals"]
 animals: ["Spotted Deer"]
 places: ["India"]
@@ -24,6 +24,6 @@ Chital are the most common deer of Indian forests, and their white spots break u
 
 I try to photograph animals at their own eye level, which is often the only way to see the world the way they do.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

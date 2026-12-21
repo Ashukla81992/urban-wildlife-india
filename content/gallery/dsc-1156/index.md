@@ -1,5 +1,5 @@
 ---
-title: "Painted Stork"
+title: "Dance-off on the water"
 date: 2025-02-18
 location: "India"
 species: "Painted Stork (Mycteria leucocephala)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Painted Stork (Mycteria leucocephala)."
-description: "Painted Stork. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction of a second"
+description: "Painted Stork: Dance-off on the water. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction of"
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Land Snail"
+title: "Snails on a slow date"
 date: 2020-08-11
 location: "India"
 species: "Land Snail (Gastropoda)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO6400"
 caption: "Land Snail (Gastropoda)."
-description: "Land Snail. After rain, snails come out to graze on algae and soft leaves, slow and careful in a fast city."
+description: "Land Snail: Snails on a slow date. After rain, snails come out to graze on algae and soft leaves, slow and careful in a fast city."
 categories: ["Insects & Spiders"]
 animals: ["Land Snail"]
 places: ["India"]

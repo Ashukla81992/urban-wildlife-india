@@ -1,5 +1,5 @@
 ---
-title: "Green Bee-eater on a bare twig"
+title: "Bee-eater on top of the world, well, the twig"
 date: 2024-03-22
 location: "India"
 species: "Green Bee-eater (Merops orientalis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Green Bee-eater (Merops orientalis), on a bare twig."
-description: "Green Bee-eater on a bare twig. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees and dragonflies"
+description: "Green Bee-eater: Bee-eater on top of the world, well, the twig. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch be"
 categories: ["Birds"]
 animals: ["Green Bee-eater"]
 places: ["India"]
