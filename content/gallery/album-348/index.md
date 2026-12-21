@@ -1,5 +1,5 @@
 ---
-title: "Oriental Garden Lizard (breeding male), breeding colours"
+title: "Orange is my power colour"
 date: 2020-05-31
 location: "India"
 species: "Oriental Garden Lizard (breeding male) (Calotes versicolor)"
@@ -9,13 +9,15 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Oriental Garden Lizard (breeding male) (Calotes versicolor), breeding colours."
-description: "Oriental Garden Lizard (breeding male), breeding colours. In the breeding season the male garden lizard flushes orange-red with black throat patches and bobs "
+description: "Oriental Garden Lizard (breeding male): Orange is my power colour. In the breeding season the male garden lizard flushes orange-red with black throat patches "
 categories: ["Reptiles"]
 animals: ["Oriental Garden Lizard"]
 places: ["India"]
 colours: ["orange", "red", "black"]
 species_code: "AGAMA"
 source_album: "Wildlife photography"
+featured: true
+featured_order: 10
 draft: false
 ---
 Breeding colours: an Oriental Garden Lizard (breeding male), photographed as I found it.

@@ -12,11 +12,14 @@ enableRobotsTXT = true
   openseaURL = ""
   author = "@urbanwildlifeindia"
   watermark = "@urbanwildlifeindia"
-  # Photos shown in the home page slideshow (gallery folder names)
-  featured = ["album-271", "dsc-5294(1)", "dsc-5848~2", "dsc-8820", "dsc-5785", "album-301", "dsc-5876", "dsc-9289", "album-348", "dsc-4518(1)", "dsc-5458~2", "album-101"]
+  # Slideshow and Spotlight photos are chosen in each photo's front matter
+  # (featured: true, featured_order: N, spotlight: true) or in the site editor at /admin/.
   # Optional: Search Console → HTML *tag* method only — paste the exact `content="..."` value
   # Google gives you (not the same as the HTML *file* body). Leave empty to omit the meta tag.
   googleSiteVerification = ""
+  # Repository the site editor (/admin/) saves to
+  repo = "Ashukla81992/urban-wildlife-india"
+  repoBranch = "main"
 
 [taxonomies]
   category = "categories"

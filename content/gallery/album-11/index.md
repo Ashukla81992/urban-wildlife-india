@@ -1,5 +1,5 @@
 ---
-title: "Asian Elephant cooling off in a pond"
+title: "Spa day, trunk optional"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Asian Elephant (Elephas maximus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Asian Elephant (Elephas maximus), cooling off in a pond."
-description: "Asian Elephant cooling off in a pond. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farms"
+description: "Asian Elephant: Spa day, trunk optional. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farms"
 categories: ["Mammals"]
 animals: ["Asian Elephant"]
 places: ["Bengaluru"]

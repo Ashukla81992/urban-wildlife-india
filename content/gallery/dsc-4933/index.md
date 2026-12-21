@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog"
+title: "Puppy pile, do not disturb"
 date: 2021-03-13
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Indian Pariah Dog (Canis lupus familiaris)."
-description: "Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside people"
+description: "Indian Pariah Dog: Puppy pile, do not disturb. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living along"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

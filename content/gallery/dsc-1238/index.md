@@ -1,5 +1,5 @@
 ---
-title: "Painted Stork as a stilt takes off"
+title: "Stilt, stork and the art of ignoring each other"
 date: 2025-02-18
 location: "India"
 species: "Painted Stork (Mycteria leucocephala)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Painted Stork (Mycteria leucocephala), as a stilt takes off."
-description: "Painted Stork as a stilt takes off. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction of a "
+description: "Painted Stork: Stilt, stork and the art of ignoring each other. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut"
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Purple Heron"
+title: "The tall, slim, suspicious type"
 date: 2024-09-19
 location: "India"
 species: "Purple Heron (Ardea purpurea)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Purple Heron (Ardea purpurea)."
-description: "Purple Heron. Shyer and slimmer than its grey cousin, the Purple Heron hunts from deep inside reed beds where its striped neck melts into the stems"
+description: "Purple Heron: The tall, slim, suspicious type. Shyer and slimmer than its grey cousin, the Purple Heron hunts from deep inside reed beds where its striped nec"
 categories: ["Birds"]
 animals: ["Purple Heron"]
 places: ["India"]

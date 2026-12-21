@@ -1,5 +1,5 @@
 ---
-title: "Frog"
+title: "Frog with a bad attitude"
 date: 2024-06-15
 location: "India"
 species: "Frog (Anura)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Frog (Anura)."
-description: "Frog. Frogs are the night choir of the monsoon and a sensitive measure of how clean our water is."
+description: "Frog: Frog with a bad attitude. Frogs are the night choir of the monsoon and a sensitive measure of how clean our water is."
 categories: ["Amphibians"]
 animals: ["Frog"]
 places: ["India"]

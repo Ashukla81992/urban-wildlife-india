@@ -1,5 +1,5 @@
 ---
-title: "Lime"
+title: "Butterfly, playing hide-and-seek in the grass"
 date: 2024-06-13
 location: "India"
 species: "Lime (Citrus aurantiifolia)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "Lime (Citrus aurantiifolia)."
-description: "Lime. Citrus leaves are the nursery of several swallowtail butterflies."
+description: "Lime: Butterfly, playing hide-and-seek in the grass. Citrus leaves are the nursery of several swallowtail butterflies."
 categories: ["Plants & Fungi"]
 animals: ["Lime"]
 places: ["India"]

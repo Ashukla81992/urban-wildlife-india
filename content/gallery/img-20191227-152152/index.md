@@ -1,5 +1,5 @@
 ---
-title: "Asiatic Lion"
+title: "Lion on the rock, watching the kingdom"
 date: 2019-12-27
 location: "India"
 species: "Asiatic Lion (Panthera leo leo)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO100"
 caption: "Asiatic Lion (Panthera leo leo)."
-description: "Asiatic Lion. Asiatic lions survive in the wild only in and around Gir in Gujarat, which makes every lion in India special"
+description: "Asiatic Lion: Lion on the rock, watching the kingdom. Asiatic lions survive in the wild only in and around Gir in Gujarat, which makes every lion in India spe"
 categories: ["Mammals"]
 animals: ["Asiatic Lion"]
 places: ["India"]

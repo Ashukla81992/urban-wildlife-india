@@ -1,5 +1,5 @@
 ---
-title: "White Pekin Duck resting"
+title: "Duck nap time, in a row"
 date: 2024-07-16
 location: "India"
 species: "White Pekin Duck (Anas platyrhynchos domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "White Pekin Duck (Anas platyrhynchos domesticus), resting."
-description: "White Pekin Duck resting. Snow-white Pekin ducks are domestic birds, but they share our lakes with wild species"
+description: "White Pekin Duck: Duck nap time, in a row. Snow-white Pekin ducks are domestic birds, but they share our lakes with wild species"
 categories: ["Birds"]
 animals: ["White Pekin Duck"]
 places: ["India"]

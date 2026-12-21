@@ -1,5 +1,5 @@
 ---
-title: "Spider"
+title: "Spider on a leaf, waiting for a mistake"
 date: 2020-08-19
 location: "India"
 species: "Spider (Araneae)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Spider (Araneae)."
-description: "Spider. Spiders are everywhere once you start looking, and almost all of them are harmless and helpful."
+description: "Spider: Spider on a leaf, waiting for a mistake. Spiders are everywhere once you start looking, and almost all of them are harmless and helpful."
 categories: ["Insects & Spiders"]
 animals: ["Spider"]
 places: ["India"]

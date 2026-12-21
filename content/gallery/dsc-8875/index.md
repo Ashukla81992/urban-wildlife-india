@@ -1,5 +1,5 @@
 ---
-title: "Glossy Ibis"
+title: "Glossy ibis with a bronze shine"
 date: 2023-12-30
 location: "India"
 species: "Glossy Ibis (Plegadis falcinellus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO640"
 caption: "Glossy Ibis (Plegadis falcinellus)."
-description: "Glossy Ibis. From a distance a Glossy Ibis looks black, but in good light its plumage turns metallic bronze, green and purple"
+description: "Glossy Ibis: Glossy ibis with a bronze shine. From a distance a Glossy Ibis looks black, but in good light its plumage turns metallic bronze, green and purple"
 categories: ["Birds"]
 animals: ["Glossy Ibis"]
 places: ["India"]

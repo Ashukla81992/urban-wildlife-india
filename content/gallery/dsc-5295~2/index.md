@@ -1,5 +1,5 @@
 ---
-title: "Indian Roller on a wire"
+title: "Blue blazer on the power line"
 date: 2020-01-01
 location: "India"
 species: "Indian Roller (Coracias benghalensis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Roller (Coracias benghalensis), on a wire."
-description: "Indian Roller on a wire. The Indian Roller looks dull on a wire until it opens its wings and turns into a burst of two blues"
+description: "Indian Roller: Blue blazer on the power line. The Indian Roller looks dull on a wire until it opens its wings and turns into a burst of two blues"
 categories: ["Birds"]
 animals: ["Indian Roller"]
 places: ["India"]
@@ -23,6 +23,6 @@ The Indian Roller looks dull on a wire until it opens its wings and turns into a
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

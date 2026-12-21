@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1000"
 caption: "Indian Palm Squirrel (Funambulus palmarum)."
-description: "Indian Palm Squirrel. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
+description: "Indian Palm Squirrel: Indian Palm Squirrel. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
 categories: ["Mammals"]
 animals: ["Indian Palm Squirrel"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Emu"
+title: "Emu close-up, a face only mum could love"
 date: 2023-08-12
 location: "India"
 species: "Emu (Dromaius novaehollandiae)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Emu (Dromaius novaehollandiae)."
-description: "Emu. The Emu is an Australian bird kept on farms and in parks in India"
+description: "Emu: Emu close-up, a face only mum could love. The Emu is an Australian bird kept on farms and in parks in India"
 categories: ["Birds"]
 animals: ["Emu"]
 places: ["India"]

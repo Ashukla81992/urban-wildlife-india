@@ -1,5 +1,5 @@
 ---
-title: "Spotted Deer (Chital), stag grazing"
+title: "Chital munching like nobody is watching"
 date: 2023-12-14
 location: "India"
 species: "Spotted Deer (Chital) (Axis axis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO500"
 caption: "Spotted Deer (Chital) (Axis axis), stag grazing."
-description: "Spotted Deer (Chital), stag grazing. Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled light"
+description: "Spotted Deer (Chital): Chital munching like nobody is watching. Chital are the most common deer of Indian forests, and their white spots break up their outlin"
 categories: ["Mammals"]
 animals: ["Spotted Deer"]
 places: ["India"]

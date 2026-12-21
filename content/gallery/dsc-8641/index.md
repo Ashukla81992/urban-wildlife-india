@@ -1,5 +1,5 @@
 ---
-title: "Fulvous Forest Skimmer"
+title: "Red alert in the grass"
 date: 2023-12-02
 location: "India"
 species: "Fulvous Forest Skimmer (Neurothemis fulvia)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Fulvous Forest Skimmer (Neurothemis fulvia)."
-description: "Fulvous Forest Skimmer. A rust-red dragonfly with amber wings that perches on low twigs near forest streams."
+description: "Fulvous Forest Skimmer: Red alert in the grass. A rust-red dragonfly with amber wings that perches on low twigs near forest streams."
 categories: ["Insects & Spiders"]
 animals: ["Fulvous Forest Skimmer"]
 places: ["India"]

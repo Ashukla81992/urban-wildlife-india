@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Cinereous Tit (Parus cinereus), on a feeder."
-description: "Cinereous Tit on a feeder. A busy little bird with a black cap and a white cheek patch, always exploring bark and twigs for insects"
+description: "Cinereous Tit: Cinereous Tit on a feeder. A busy little bird with a black cap and a white cheek patch, always exploring bark and twigs for insects"
 categories: ["Birds"]
 animals: ["Cinereous Tit"]
 places: ["India"]

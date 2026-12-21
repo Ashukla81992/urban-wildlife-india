@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog (puppy), alone by a sand pile"
+title: "First day out, already unimpressed"
 date: 2024-11-13
 location: "Kannamangala Lake, Bengaluru"
 species: "Indian Pariah Dog (puppy) (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Pariah Dog (puppy) (Canis lupus familiaris), alone by a sand pile."
-description: "Indian Pariah Dog (puppy), alone by a sand pile. Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
+description: "Indian Pariah Dog (puppy): First day out, already unimpressed. Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["Bengaluru"]

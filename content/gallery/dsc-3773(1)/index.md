@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Grey Hornbill (Ocyceros birostris)."
-description: "Indian Grey Hornbill. Hornbills are fig specialists and important seed dispersers"
+description: "Indian Grey Hornbill: Indian Grey Hornbill. Hornbills are fig specialists and important seed dispersers"
 categories: ["Birds"]
 animals: ["Indian Grey Hornbill"]
 places: ["India"]
@@ -24,6 +24,6 @@ Hornbills are fig specialists and important seed dispersers. The Indian Grey Hor
 
 Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I kept my distance, used a long lens and moved on before it showed any sign of stress.

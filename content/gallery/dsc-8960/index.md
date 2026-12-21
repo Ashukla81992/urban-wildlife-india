@@ -1,5 +1,5 @@
 ---
-title: "Black-winged Kite on a treetop"
+title: "Looking regal on a skinny twig"
 date: 2024-03-21
 location: "India"
 species: "Black-winged Kite (Elanus caeruleus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO220"
 caption: "Black-winged Kite (Elanus caeruleus), on a treetop."
-description: "Black-winged Kite on a treetop. Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel over open ground"
+description: "Black-winged Kite: Looking regal on a skinny twig. Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel"
 categories: ["Birds"]
 animals: ["Black-winged Kite"]
 places: ["India"]

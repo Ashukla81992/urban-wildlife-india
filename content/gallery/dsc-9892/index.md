@@ -1,5 +1,5 @@
 ---
-title: "Little Grebe"
+title: "Grebe in the reeds, playing hard to get"
 date: 2024-07-16
 location: "India"
 species: "Little Grebe (Tachybaptus ruficollis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Little Grebe (Tachybaptus ruficollis)."
-description: "Little Grebe. The Little Grebe, or dabchick, is a tiny diving bird that bobs like a cork and disappears the instant it feels watched"
+description: "Little Grebe: Grebe in the reeds, playing hard to get. The Little Grebe, or dabchick, is a tiny diving bird that bobs like a cork and disappears the instant i"
 categories: ["Birds"]
 animals: ["Little Grebe"]
 places: ["India"]

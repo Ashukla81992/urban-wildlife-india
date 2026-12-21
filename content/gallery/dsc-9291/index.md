@@ -1,5 +1,5 @@
 ---
-title: "Checkered Keelback in leaf litter"
+title: "Keelback in the leaves, hiding badly"
 date: 2024-06-15
 location: "India"
 species: "Checkered Keelback (Fowlea piscator)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO5600"
 caption: "Checkered Keelback (Fowlea piscator), in leaf litter."
-description: "Checkered Keelback in leaf litter. A non-venomous water snake that hunts fish and frogs in ponds and lake edges"
+description: "Checkered Keelback: Keelback in the leaves, hiding badly. A non-venomous water snake that hunts fish and frogs in ponds and lake edges"
 categories: ["Reptiles"]
 animals: ["Checkered Keelback"]
 places: ["India"]

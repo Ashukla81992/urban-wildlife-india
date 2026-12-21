@@ -1,5 +1,5 @@
 ---
-title: "Indian Spot-billed Duck"
+title: "Spot-billed duck, cruising solo"
 date: 2024-06-12
 location: "India"
 species: "Indian Spot-billed Duck (Anas poecilorhyncha)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Spot-billed Duck (Anas poecilorhyncha)."
-description: "Indian Spot-billed Duck. Our resident duck, recognisable by the yellow tip and red spot on its bill"
+description: "Indian Spot-billed Duck: Spot-billed duck, cruising solo. Our resident duck, recognisable by the yellow tip and red spot on its bill"
 categories: ["Birds"]
 animals: ["Indian Spot-billed Duck"]
 places: ["India"]

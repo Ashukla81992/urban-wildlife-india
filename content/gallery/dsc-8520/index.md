@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2800"
 caption: "Spotted Deer (Chital) (Axis axis)."
-description: "Spotted Deer (Chital). Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled light"
+description: "Spotted Deer (Chital): Spotted Deer (Chital). Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled light"
 categories: ["Mammals"]
 animals: ["Spotted Deer"]
 places: ["India"]

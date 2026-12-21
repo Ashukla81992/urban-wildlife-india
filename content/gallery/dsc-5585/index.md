@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2200"
 caption: "Indian Peafowl (Pavo cristatus), on a rooftop wall."
-description: "Indian Peafowl on a rooftop wall. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old"
+description: "Indian Peafowl: Indian Peafowl on a rooftop wall. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn,"
 categories: ["Birds"]
 animals: ["Indian Peafowl"]
 places: ["India"]
 colours: ["blue", "green", "brown"]
 species_code: "PEAFOWL"
-draft: false
+curated: hidden
+draft: true
 ---
 I spent a while watching this Indian Peafowl on a rooftop wall.
 

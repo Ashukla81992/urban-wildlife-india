@@ -1,5 +1,5 @@
 ---
-title: "Common Kingfisher"
+title: "Kingfisher in the greenery frame"
 date: 2020-01-01
 location: "India"
 species: "Common Kingfisher (Alcedo atthis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Kingfisher (Alcedo atthis)."
-description: "Common Kingfisher. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Kingfisher in the greenery frame. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["India"]
@@ -23,6 +23,6 @@ No bigger than a sparrow, the Common Kingfisher is a flash of electric blue alon
 
 Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Spotted Dove (Spilopelia chinensis), on a balcony ledge."
-description: "Spotted Dove on a balcony ledge. A soft-voiced dove with a chequered black-and-white collar, often nesting on balconies and window ledges."
+description: "Spotted Dove: Spotted Dove on a balcony ledge. A soft-voiced dove with a chequered black-and-white collar, often nesting on balconies and window ledges."
 categories: ["Birds"]
 animals: ["Spotted Dove"]
 places: ["India"]
 colours: ["brown", "grey", "pink"]
 species_code: "DOVE"
-draft: false
+curated: hidden
+draft: true
 ---
 I spent a while watching this Spotted Dove on a balcony ledge.
 

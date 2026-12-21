@@ -1,5 +1,5 @@
 ---
-title: "Golden Jackal crossing a road at night"
+title: "Crossing the road like a local"
 date: 2019-08-03
 location: "India"
 species: "Golden Jackal (Canis aureus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Golden Jackal (Canis aureus), crossing a road at night."
-description: "Golden Jackal crossing a road at night. Golden Jackals still slip through the edges of Indian towns at dusk, surviving where few other wild carnivores can."
+description: "Golden Jackal: Crossing the road like a local. Golden Jackals still slip through the edges of Indian towns at dusk, surviving where few other wild carnivores "
 categories: ["Mammals"]
 animals: ["Golden Jackal"]
 places: ["India"]

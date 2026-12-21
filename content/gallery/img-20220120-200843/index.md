@@ -1,5 +1,5 @@
 ---
-title: "Praying Mantis on a twig"
+title: "Mantis on a stick, praying for a moth"
 date: 2022-01-20
 location: "India"
 species: "Praying Mantis (Mantodea)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO3200"
 caption: "Praying Mantis (Mantodea), on a twig."
-description: "Praying Mantis on a twig. A mantis can turn its head almost all the way round, and it watches the photographer as closely as the photographer watches it"
+description: "Praying Mantis: Mantis on a stick, praying for a moth. A mantis can turn its head almost all the way round, and it watches the photographer as closely as the "
 categories: ["Insects & Spiders"]
 animals: ["Praying Mantis"]
 places: ["India"]

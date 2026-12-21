@@ -1,5 +1,5 @@
 ---
-title: "Spotted Owlet staring down the lens"
+title: "Owlet with the 'did you just say that?' look"
 date: 2024-03-22
 location: "India"
 species: "Spotted Owlet (Athene brama)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO450"
 caption: "Spotted Owlet (Athene brama), staring down the lens."
-description: "Spotted Owlet staring down the lens. The Spotted Owlet is India's most familiar small owl, nesting in tree hollows, old walls and even buildings"
+description: "Spotted Owlet: Owlet with the 'did you just say that?' look. The Spotted Owlet is India's most familiar small owl, nesting in tree hollows, old walls and even"
 categories: ["Birds"]
 animals: ["Spotted Owlet"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Catfish"
+title: "Catfish, chilling in the mud"
 date: 2021-09-05
 location: "India"
 species: "Catfish (Siluriformes)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1800"
 caption: "Catfish (Siluriformes)."
-description: "Catfish. Catfish feel their way through murky water with sensitive whiskers."
+description: "Catfish: Catfish, chilling in the mud. Catfish feel their way through murky water with sensitive whiskers."
 categories: ["Fish"]
 animals: ["Catfish"]
 places: ["India"]

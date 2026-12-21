@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1100"
 caption: "Gaur (Indian Bison) (Bos gaurus)."
-description: "Gaur (Indian Bison). The Gaur is the largest wild cattle species on earth, with white 'stockings' on its legs"
+description: "Gaur (Indian Bison): Gaur (Indian Bison). The Gaur is the largest wild cattle species on earth, with white 'stockings' on its legs"
 categories: ["Mammals"]
 animals: ["Gaur"]
 places: ["India"]

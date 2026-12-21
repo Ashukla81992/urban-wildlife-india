@@ -1,5 +1,5 @@
 ---
-title: "Indian Palm Squirrel snacking on a biscuit"
+title: "Squirrel at the red wall, cheeks full"
 date: 2021-06-27
 location: "India"
 species: "Indian Palm Squirrel (Funambulus palmarum)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Indian Palm Squirrel (Funambulus palmarum), snacking on a biscuit."
-description: "Indian Palm Squirrel snacking on a biscuit. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
+description: "Indian Palm Squirrel: Squirrel at the red wall, cheeks full. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
 categories: ["Mammals"]
 animals: ["Indian Palm Squirrel"]
 places: ["India"]

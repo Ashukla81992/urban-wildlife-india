@@ -1,5 +1,5 @@
 ---
-title: "Spotted Owlet, pair preening each other"
+title: "Two owlets, one shared side-eye"
 date: 2024-03-22
 location: "India"
 species: "Spotted Owlet (Athene brama)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO125"
 caption: "Spotted Owlet (Athene brama), pair preening each other."
-description: "Spotted Owlet, pair preening each other. The Spotted Owlet is India's most familiar small owl, nesting in tree hollows, old walls and even buildings"
+description: "Spotted Owlet: Two owlets, one shared side-eye. The Spotted Owlet is India's most familiar small owl, nesting in tree hollows, old walls and even buildings"
 categories: ["Birds"]
 animals: ["Spotted Owlet"]
 places: ["India"]

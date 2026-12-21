@@ -1,5 +1,5 @@
 ---
-title: "Oriental Garden Lizard (breeding male)"
+title: "Lizard on the walkway, dramatic pose"
 date: 2023-07-30
 location: "India"
 species: "Oriental Garden Lizard (breeding male) (Calotes versicolor)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Oriental Garden Lizard (breeding male) (Calotes versicolor)."
-description: "Oriental Garden Lizard (breeding male). In the breeding season the male garden lizard flushes orange-red with black throat patches and bobs his head to warn r"
+description: "Oriental Garden Lizard (breeding male): Lizard on the walkway, dramatic pose. In the breeding season the male garden lizard flushes orange-red with black thro"
 categories: ["Reptiles"]
 animals: ["Oriental Garden Lizard"]
 places: ["India"]

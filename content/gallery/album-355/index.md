@@ -1,5 +1,5 @@
 ---
-title: "White-throated Kingfisher against a clear sky"
+title: "Turquoise suit, red beak, total diva"
 date: 2020-06-14
 location: "India"
 species: "White-throated Kingfisher (Halcyon smyrnensis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "White-throated Kingfisher (Halcyon smyrnensis), against a clear sky."
-description: "White-throated Kingfisher against a clear sky. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and posts far from a"
+description: "White-throated Kingfisher: Turquoise suit, red beak, total diva. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires an"
 categories: ["Birds"]
 animals: ["White-throated Kingfisher"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Barn Swallow"
+title: "Swallow on the line, waiting for the bus"
 date: 2024-06-18
 location: "India"
 species: "Barn Swallow (Hirundo rustica)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "Barn Swallow (Hirundo rustica)."
-description: "Barn Swallow. Barn Swallows travel thousands of kilometres each year and gather on wires in long lines before moving on"
+description: "Barn Swallow: Swallow on the line, waiting for the bus. Barn Swallows travel thousands of kilometres each year and gather on wires in long lines before moving"
 categories: ["Birds"]
 animals: ["Barn Swallow"]
 places: ["India"]

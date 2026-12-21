@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant on a drowned tree with a coot"
+title: "Cormorant island, population one"
 date: 2024-07-02
 location: "India"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO500"
 caption: "Little Cormorant (Microcarbo niger), on a drowned tree with a coot."
-description: "Little Cormorant on a drowned tree with a coot. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Cormorant island, population one. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["India"]

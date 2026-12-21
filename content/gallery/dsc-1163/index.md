@@ -1,5 +1,5 @@
 ---
-title: "Painted Stork with a Grey Heron gliding past"
+title: "Reflections on reflection"
 date: 2025-02-18
 location: "India"
 species: "Painted Stork (Mycteria leucocephala)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Painted Stork (Mycteria leucocephala), with a Grey Heron gliding past."
-description: "Painted Stork with a Grey Heron gliding past. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a frac"
+description: "Painted Stork: Reflections on reflection. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction"
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["India"]

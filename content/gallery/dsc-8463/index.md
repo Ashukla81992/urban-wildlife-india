@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant drying wings on water hyacinth"
+title: "Two cormorants, both drying out"
 date: 2023-11-07
 location: "India"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Little Cormorant (Microcarbo niger), drying wings on water hyacinth."
-description: "Little Cormorant drying wings on water hyacinth. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Two cormorants, both drying out. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["India"]

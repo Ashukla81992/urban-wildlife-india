@@ -1,5 +1,5 @@
 ---
-title: "Indian Pond Heron"
+title: "Pond heron on the pole, all business"
 date: 2024-06-27
 location: "India"
 species: "Indian Pond Heron (Ardeola grayii)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2500"
 caption: "Indian Pond Heron (Ardeola grayii)."
-description: "Indian Pond Heron. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stump"
+description: "Indian Pond Heron: Pond heron on the pole, all business. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stum"
 categories: ["Birds"]
 animals: ["Indian Pond Heron"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Purple Sunbird (female)"
+title: "Brown, small, and very much on the lookout"
 date: 2020-08-08
 location: "India"
 species: "Purple Sunbird (female) (Cinnyris asiaticus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Purple Sunbird (female) (Cinnyris asiaticus)."
-description: "Purple Sunbird (female). The female sunbird is olive above and pale yellow below"
+description: "Purple Sunbird (female): Brown, small, and very much on the lookout. The female sunbird is olive above and pale yellow below"
 categories: ["Birds"]
 animals: ["Purple Sunbird"]
 places: ["India"]

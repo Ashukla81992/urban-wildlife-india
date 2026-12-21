@@ -1,5 +1,5 @@
 ---
-title: "Striped Hyena, asleep"
+title: "Off duty, please call back later"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Striped Hyena (Hyaena hyaena)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Striped Hyena (Hyaena hyaena), asleep."
-description: "Striped Hyena, asleep. India's own hyena is shy, mostly nocturnal and Near Threatened, a scavenger that cleans up the countryside."
+description: "Striped Hyena: Off duty, please call back later. India's own hyena is shy, mostly nocturnal and Near Threatened, a scavenger that cleans up the countryside."
 categories: ["Mammals"]
 animals: ["Striped Hyena"]
 places: ["Bengaluru"]

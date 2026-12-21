@@ -1,5 +1,5 @@
 ---
-title: "Asian Elephant, young elephants feeding"
+title: "Family reunion, nobody brought gifts"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Asian Elephant (Elephas maximus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Asian Elephant (Elephas maximus), young elephants feeding."
-description: "Asian Elephant, young elephants feeding. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farms"
+description: "Asian Elephant: Family reunion, nobody brought gifts. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and fa"
 categories: ["Mammals"]
 animals: ["Asian Elephant"]
 places: ["Bengaluru"]

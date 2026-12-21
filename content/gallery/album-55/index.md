@@ -1,5 +1,5 @@
 ---
-title: "Signature Spider in a misty web"
+title: "Signing my web with a zigzag"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Signature Spider (Argiope sp.)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Signature Spider (Argiope sp.), in a misty web."
-description: "Signature Spider in a misty web. The Signature Spider weaves a zig-zag band of silk, the 'stabilimentum', into the centre of its web"
+description: "Signature Spider: Signing my web with a zigzag. The Signature Spider weaves a zig-zag band of silk, the 'stabilimentum', into the centre of its web"
 categories: ["Insects & Spiders"]
 animals: ["Signature Spider"]
 places: ["Bengaluru"]

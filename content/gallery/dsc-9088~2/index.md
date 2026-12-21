@@ -1,5 +1,5 @@
 ---
-title: "Indian Peafowl (female) in the forest"
+title: "Peahen in the bushes, keeping it low-key"
 date: 2020-01-01
 location: "India"
 species: "Indian Peafowl (female) (Pavo cristatus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Peafowl (female) (Pavo cristatus), in the forest."
-description: "Indian Peafowl (female) in the forest. The peahen is quieter in colour but does all the work of raising the chicks"
+description: "Indian Peafowl (female): Peahen in the bushes, keeping it low-key. The peahen is quieter in colour but does all the work of raising the chicks"
 categories: ["Birds"]
 animals: ["Indian Peafowl"]
 places: ["India"]
@@ -23,6 +23,6 @@ The peahen is quieter in colour but does all the work of raising the chicks. Her
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

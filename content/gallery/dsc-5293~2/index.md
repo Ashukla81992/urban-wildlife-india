@@ -1,5 +1,5 @@
 ---
-title: "Black-winged Kite"
+title: "The red-eyed stare-down"
 date: 2024-11-02
 location: "India"
 species: "Black-winged Kite (Elanus caeruleus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Black-winged Kite (Elanus caeruleus)."
-description: "Black-winged Kite. Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel over open ground"
+description: "Black-winged Kite: The red-eyed stare-down. Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel over o"
 categories: ["Birds"]
 animals: ["Black-winged Kite"]
 places: ["India"]

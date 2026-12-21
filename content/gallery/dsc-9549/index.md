@@ -1,5 +1,5 @@
 ---
-title: "Pied Kingfisher"
+title: "Pied kingfisher in a leafy disguise"
 date: 2024-07-02
 location: "India"
 species: "Pied Kingfisher (Ceryle rudis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Pied Kingfisher (Ceryle rudis)."
-description: "Pied Kingfisher. A black-and-white kingfisher that hovers over open water before plunging, something few kingfishers can do."
+description: "Pied Kingfisher: Pied kingfisher in a leafy disguise. A black-and-white kingfisher that hovers over open water before plunging, something few kingfishers can "
 categories: ["Birds"]
 animals: ["Pied Kingfisher"]
 places: ["India"]

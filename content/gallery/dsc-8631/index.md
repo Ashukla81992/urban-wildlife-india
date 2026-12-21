@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO100"
 caption: "Domestic Cat (kittens) (Felis catus)."
-description: "Domestic Cat (kittens). A litter of street kittens fed by a kind neighbour"
+description: "Domestic Cat (kittens): Domestic Cat (kittens). A litter of street kittens fed by a kind neighbour"
 categories: ["Mammals"]
 animals: ["Domestic Cat"]
 places: ["India"]

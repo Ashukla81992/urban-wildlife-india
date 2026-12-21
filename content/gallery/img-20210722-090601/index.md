@@ -1,5 +1,5 @@
 ---
-title: "Land Snail"
+title: "Snail on the tiles, rush hour"
 date: 2021-07-22
 location: "India"
 species: "Land Snail (Gastropoda)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO250"
 caption: "Land Snail (Gastropoda)."
-description: "Land Snail. After rain, snails come out to graze on algae and soft leaves, slow and careful in a fast city."
+description: "Land Snail: Snail on the tiles, rush hour. After rain, snails come out to graze on algae and soft leaves, slow and careful in a fast city."
 categories: ["Insects & Spiders"]
 animals: ["Land Snail"]
 places: ["India"]

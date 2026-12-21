@@ -1,5 +1,5 @@
 ---
-title: "Black Kite on a railing"
+title: "Perched on the pipe, judging traffic"
 date: 2020-01-18
 location: "India"
 species: "Black Kite (Milvus migrans)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Black Kite (Milvus migrans), on a railing."
-description: "Black Kite on a railing. Black Kites are the great scavengers of Indian cities, circling over markets and rubbish dumps in the hundreds"
+description: "Black Kite: Perched on the pipe, judging traffic. Black Kites are the great scavengers of Indian cities, circling over markets and rubbish dumps in the hundre"
 categories: ["Birds"]
 animals: ["Black Kite"]
 places: ["India"]

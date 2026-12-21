@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Common Kestrel (Falco tinnunculus)."
-description: "Common Kestrel. A small falcon famous for hovering in one spot before dropping onto prey."
+description: "Common Kestrel: Common Kestrel. A small falcon famous for hovering in one spot before dropping onto prey."
 categories: ["Birds"]
 animals: ["Common Kestrel"]
 places: ["India"]

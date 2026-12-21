@@ -1,5 +1,5 @@
 ---
-title: "Eurasian Coot"
+title: "Bald and proud of it"
 date: 2024-10-07
 location: "Kannamangala Lake, Bengaluru"
 species: "Eurasian Coot (Fulica atra)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Eurasian Coot (Fulica atra)."
-description: "Eurasian Coot. Coots are slate-black with a bright white bill and forehead shield"
+description: "Eurasian Coot: Bald and proud of it. Coots are slate-black with a bright white bill and forehead shield"
 categories: ["Birds"]
 animals: ["Eurasian Coot"]
 places: ["Bengaluru"]

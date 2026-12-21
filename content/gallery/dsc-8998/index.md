@@ -1,5 +1,5 @@
 ---
-title: "Indian Robin (female) on a terrace wall"
+title: "Brown robin, big plans"
 date: 2024-03-21
 location: "India"
 species: "Indian Robin (female) (Copsychus fulicatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Robin (female) (Copsychus fulicatus), on a terrace wall."
-description: "Indian Robin (female) on a terrace wall. The female Indian Robin is a soft grey-brown, with the same cocked tail and rusty undertail as the male."
+description: "Indian Robin (female): Brown robin, big plans. The female Indian Robin is a soft grey-brown, with the same cocked tail and rusty undertail as the male."
 categories: ["Birds"]
 animals: ["Indian Robin"]
 places: ["India"]

@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO125"
 caption: "Lime Swallowtail Caterpillar (Papilio demoleus)."
-description: "Lime Swallowtail Caterpillar. Young Lime Swallowtail caterpillars look like bird droppings; older ones turn green to hide among citrus leaves."
+description: "Lime Swallowtail Caterpillar: Lime Swallowtail Caterpillar. Young Lime Swallowtail caterpillars look like bird droppings; older ones turn green to hide among "
 categories: ["Insects & Spiders"]
 animals: ["Lime Swallowtail Caterpillar"]
 places: ["India"]

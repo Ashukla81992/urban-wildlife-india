@@ -1,5 +1,5 @@
 ---
-title: "Indian Palm Squirrel on a vine"
+title: "Squirrel playing hide-and-seek, badly"
 date: 2024-03-21
 location: "India"
 species: "Indian Palm Squirrel (Funambulus palmarum)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Palm Squirrel (Funambulus palmarum), on a vine."
-description: "Indian Palm Squirrel on a vine. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
+description: "Indian Palm Squirrel: Squirrel playing hide-and-seek, badly. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
 categories: ["Mammals"]
 animals: ["Indian Palm Squirrel"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant drying wings on a pole"
+title: "Cormorant on a pole, king of the post"
 date: 2024-07-02
 location: "India"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Little Cormorant (Microcarbo niger), drying wings on a pole."
-description: "Little Cormorant drying wings on a pole. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Cormorant on a pole, king of the post. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["India"]

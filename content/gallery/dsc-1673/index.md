@@ -1,5 +1,5 @@
 ---
-title: "Himalayan Bulbul"
+title: "Bad hair day on the branch"
 date: 2025-09-25
 location: "Western Himalaya, India"
 species: "Himalayan Bulbul (Pycnonotus leucogenys)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2500"
 caption: "Himalayan Bulbul (Pycnonotus leucogenys)."
-description: "Himalayan Bulbul. A crested bulbul of the Himalayan foothills with white cheeks and a yellow vent."
+description: "Himalayan Bulbul: Bad hair day on the branch. A crested bulbul of the Himalayan foothills with white cheeks and a yellow vent."
 categories: ["Birds"]
 animals: ["Himalayan Bulbul"]
 places: ["India"]

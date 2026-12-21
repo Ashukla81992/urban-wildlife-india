@@ -1,5 +1,5 @@
 ---
-title: "Asian Elephant in morning mist"
+title: "Running late for a meeting with the river"
 date: 2023-12-14
 location: "India"
 species: "Asian Elephant (Elephas maximus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Asian Elephant (Elephas maximus), in morning mist."
-description: "Asian Elephant in morning mist. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farms"
+description: "Asian Elephant: Running late for a meeting with the river. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads a"
 categories: ["Mammals"]
 animals: ["Asian Elephant"]
 places: ["India"]

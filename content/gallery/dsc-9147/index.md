@@ -1,5 +1,5 @@
 ---
-title: "Keeled Grass Skink basking on a ledge"
+title: "Skink on the ledge, slither in progress"
 date: 2024-05-23
 location: "India"
 species: "Keeled Grass Skink (Eutropis sp.)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Keeled Grass Skink (Eutropis sp.), basking on a ledge."
-description: "Keeled Grass Skink basking on a ledge. Skinks are smooth, glossy lizards that bask on walls and kerbs before darting into cover"
+description: "Keeled Grass Skink: Skink on the ledge, slither in progress. Skinks are smooth, glossy lizards that bask on walls and kerbs before darting into cover"
 categories: ["Reptiles"]
 animals: ["Keeled Grass Skink"]
 places: ["India"]

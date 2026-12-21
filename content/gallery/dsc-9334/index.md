@@ -1,5 +1,5 @@
 ---
-title: "Common Moorhen on its nest"
+title: "Moorhen on the nest, do not disturb"
 date: 2024-06-18
 location: "India"
 species: "Common Moorhen (Gallinula chloropus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO450"
 caption: "Common Moorhen (Gallinula chloropus), on its nest."
-description: "Common Moorhen on its nest. The red-and-yellow bill and the white flash under the tail make the moorhen easy to pick out among floating plants"
+description: "Common Moorhen: Moorhen on the nest, do not disturb. The red-and-yellow bill and the white flash under the tail make the moorhen easy to pick out among floati"
 categories: ["Birds"]
 animals: ["Common Moorhen"]
 places: ["India"]

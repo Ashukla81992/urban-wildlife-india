@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Black-winged Kite (Elanus caeruleus)."
-description: "Black-winged Kite. Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel over open ground"
+description: "Black-winged Kite: Black-winged Kite. Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel over open gr"
 categories: ["Birds"]
 animals: ["Black-winged Kite"]
 places: ["India"]
@@ -24,6 +24,6 @@ Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged
 
 Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

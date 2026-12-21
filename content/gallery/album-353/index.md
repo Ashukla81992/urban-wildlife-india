@@ -1,5 +1,5 @@
 ---
-title: "Common Myna"
+title: "Yellow eyeliner, perfectly applied"
 date: 2020-05-31
 location: "India"
 species: "Common Myna (Acridotheres tristis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Myna (Acridotheres tristis)."
-description: "Common Myna. The yellow eye patch and white wing flashes of the Common Myna are a familiar part of Indian streets"
+description: "Common Myna: Yellow eyeliner, perfectly applied. The yellow eye patch and white wing flashes of the Common Myna are a familiar part of Indian streets"
 categories: ["Birds"]
 animals: ["Common Myna"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Spotted Deer (Chital), herd at a feeding trough"
+title: "Rock concert, deer edition"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Spotted Deer (Chital) (Axis axis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Spotted Deer (Chital) (Axis axis), herd at a feeding trough."
-description: "Spotted Deer (Chital), herd at a feeding trough. Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled li"
+description: "Spotted Deer (Chital): Rock concert, deer edition. Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled "
 categories: ["Mammals"]
 animals: ["Spotted Deer"]
 places: ["Bengaluru"]

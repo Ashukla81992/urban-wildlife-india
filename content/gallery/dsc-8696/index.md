@@ -1,5 +1,5 @@
 ---
-title: "Spotted Deer (Chital) resting in a clearing"
+title: "Too relaxed to run, too spotted to hide"
 date: 2023-12-14
 location: "India"
 species: "Spotted Deer (Chital) (Axis axis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Spotted Deer (Chital) (Axis axis), resting in a clearing."
-description: "Spotted Deer (Chital) resting in a clearing. Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled light"
+description: "Spotted Deer (Chital): Too relaxed to run, too spotted to hide. Chital are the most common deer of Indian forests, and their white spots break up their outlin"
 categories: ["Mammals"]
 animals: ["Spotted Deer"]
 places: ["India"]

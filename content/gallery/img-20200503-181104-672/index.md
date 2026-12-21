@@ -1,5 +1,5 @@
 ---
-title: "Glassy Tiger"
+title: "Glassy wings, no filter needed"
 date: 2020-01-01
 location: "India"
 species: "Glassy Tiger (Parantica aglea)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Glassy Tiger (Parantica aglea)."
-description: "Glassy Tiger. A milkweed butterfly with pale, glass-like wing panels"
+description: "Glassy Tiger: Glassy wings, no filter needed. A milkweed butterfly with pale, glass-like wing panels"
 categories: ["Insects & Spiders"]
 animals: ["Glassy Tiger"]
 places: ["India"]
@@ -23,6 +23,6 @@ A milkweed butterfly with pale, glass-like wing panels. Its body stores plant to
 
 Small creatures run the world: they pollinate our food, recycle waste and feed almost every bird you see.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

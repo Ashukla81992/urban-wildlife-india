@@ -1,5 +1,5 @@
 ---
-title: "Common Kingfisher staring head-on"
+title: "Staring contest champion, still undefeated"
 date: 2024-10-07
 location: "Kannamangala Lake, Bengaluru"
 species: "Common Kingfisher (Alcedo atthis)"
@@ -9,13 +9,15 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Kingfisher (Alcedo atthis), staring head-on."
-description: "Common Kingfisher staring head-on. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Staring contest champion, still undefeated. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["Bengaluru"]
 colours: ["blue", "orange"]
 species_code: "CK"
 source_album: "Kannamangala Lake"
+featured: true
+featured_order: 2
 draft: false
 ---
 This Common Kingfisher was staring head-on when I raised the camera.

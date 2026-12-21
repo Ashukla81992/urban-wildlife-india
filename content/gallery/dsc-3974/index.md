@@ -1,5 +1,5 @@
 ---
-title: "Wandering Glider, close-up"
+title: "Dragonfly caught in the web of life"
 date: 2020-08-29
 location: "India"
 species: "Wandering Glider (Pantala flavescens)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO640"
 caption: "Wandering Glider (Pantala flavescens), close-up."
-description: "Wandering Glider, close-up. This small dragonfly makes one of the longest insect migrations on earth, crossing the Indian Ocean between India and Africa over "
+description: "Wandering Glider: Dragonfly caught in the web of life. This small dragonfly makes one of the longest insect migrations on earth, crossing the Indian Ocean bet"
 categories: ["Insects & Spiders"]
 animals: ["Wandering Glider"]
 places: ["India"]

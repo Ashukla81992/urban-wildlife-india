@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog (puppy)"
+title: "Close-up puppy cuteness overload"
 date: 2020-11-15
 location: "India"
 species: "Indian Pariah Dog (puppy) (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Pariah Dog (puppy) (Canis lupus familiaris)."
-description: "Indian Pariah Dog (puppy). Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
+description: "Indian Pariah Dog (puppy): Close-up puppy cuteness overload. Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

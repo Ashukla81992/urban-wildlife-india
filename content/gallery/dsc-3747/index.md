@@ -1,25 +1,26 @@
 ---
-title: "Common Tailorbird (chick)"
+title: "Common Tailorbird"
 date: 2024-07-08
 location: "India"
-species: "Common Tailorbird (chick) (Orthotomus sutorius)"
-common_name: "Common Tailorbird (chick)"
+species: "Common Tailorbird (Orthotomus sutorius)"
+common_name: "Common Tailorbird"
 scientific_name: "Orthotomus sutorius"
 camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2200"
-caption: "Common Tailorbird (chick) (Orthotomus sutorius)."
-description: "Common Tailorbird (chick). Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their parents"
+caption: "Common Tailorbird (Orthotomus sutorius)."
+description: "Common Tailorbird: Common Tailorbird. The tailorbird literally stitches leaves together with spider silk and plant fibre to make its nest"
 categories: ["Birds"]
 animals: ["Common Tailorbird"]
 places: ["India"]
-colours: ["green", "white", "yellow"]
-species_code: "TAILORCHICK"
-draft: false
+colours: ["green", "orange", "white"]
+species_code: "TAILOR"
+curated: hidden
+draft: true
 ---
-A quiet moment with a Common Tailorbird (chick).
+A quiet moment with a Common Tailorbird.
 
-Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their parents. If you find a fledgling like this, the kindest thing is usually to leave it, keep cats away and let the parents return.
+The tailorbird literally stitches leaves together with spider silk and plant fibre to make its nest. Its loud 'towit-towit' call is far bigger than the bird.
 
 Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
 

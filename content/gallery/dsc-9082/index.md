@@ -1,5 +1,5 @@
 ---
-title: "Rose-ringed Parakeet, backlit in the canopy"
+title: "Parakeet in hiding, beak gives it away"
 date: 2024-03-22
 location: "India"
 species: "Rose-ringed Parakeet (Psittacula krameri)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO100"
 caption: "Rose-ringed Parakeet (Psittacula krameri), backlit in the canopy."
-description: "Rose-ringed Parakeet, backlit in the canopy. Noisy, bright and endlessly confident, Rose-ringed Parakeets are perfectly at home in Indian cities"
+description: "Rose-ringed Parakeet: Parakeet in hiding, beak gives it away. Noisy, bright and endlessly confident, Rose-ringed Parakeets are perfectly at home in Indian cit"
 categories: ["Birds"]
 animals: ["Rose-ringed Parakeet"]
 places: ["India"]

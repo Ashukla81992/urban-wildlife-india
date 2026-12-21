@@ -1,5 +1,5 @@
 ---
-title: "Blue Tiger"
+title: "Blue tiger, not that kind of tiger"
 date: 2024-06-12
 location: "India"
 species: "Blue Tiger (Tirumala limniace)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO640"
 caption: "Blue Tiger (Tirumala limniace)."
-description: "Blue Tiger. Blue Tigers gather in large numbers during their seasonal migrations in South India, resting together on bare branches."
+description: "Blue Tiger: Blue tiger, not that kind of tiger. Blue Tigers gather in large numbers during their seasonal migrations in South India, resting together on bare "
 categories: ["Insects & Spiders"]
 animals: ["Blue Tiger"]
 places: ["India"]

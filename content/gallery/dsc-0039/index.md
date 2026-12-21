@@ -1,5 +1,5 @@
 ---
-title: "White-breasted Waterhen"
+title: "Just passing through, don't mind me"
 date: 2024-08-16
 location: "India"
 species: "White-breasted Waterhen (Amaurornis phoenicurus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "White-breasted Waterhen (Amaurornis phoenicurus)."
-description: "White-breasted Waterhen. Shy and secretive, the waterhen flicks its tail and dashes back into cover at the slightest movement."
+description: "White-breasted Waterhen: Just passing through, don't mind me. Shy and secretive, the waterhen flicks its tail and dashes back into cover at the slightest move"
 categories: ["Birds"]
 animals: ["White-breasted Waterhen"]
 places: ["India"]

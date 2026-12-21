@@ -1,5 +1,5 @@
 ---
-title: "Indian Spitz"
+title: "Spitz on a mud walk, regretting it"
 date: 2024-06-12
 location: "India"
 species: "Indian Spitz (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Spitz (Canis lupus familiaris)."
-description: "Indian Spitz. A fluffy, alert dog that has been a favourite in Indian homes for decades."
+description: "Indian Spitz: Spitz on a mud walk, regretting it. A fluffy, alert dog that has been a favourite in Indian homes for decades."
 categories: ["Mammals"]
 animals: ["Indian Spitz"]
 places: ["India"]

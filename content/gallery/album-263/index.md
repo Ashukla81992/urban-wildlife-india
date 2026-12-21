@@ -1,5 +1,5 @@
 ---
-title: "Common Kingfisher on a dead stump"
+title: "Blue steel, the stare"
 date: 2024-10-07
 location: "Kannamangala Lake, Bengaluru"
 species: "Common Kingfisher (Alcedo atthis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Kingfisher (Alcedo atthis), on a dead stump."
-description: "Common Kingfisher on a dead stump. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Blue steel, the stare. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["Bengaluru"]

@@ -1,5 +1,5 @@
 ---
-title: "Spot-billed Pelican"
+title: "Pelicans in a line, synchronised swimmers"
 date: 2024-12-10
 location: "India"
 species: "Spot-billed Pelican (Pelecanus philippensis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Spot-billed Pelican (Pelecanus philippensis)."
-description: "Spot-billed Pelican. Spot-billed Pelicans nest in tall trees in a few heronries and travel to lakes to fish in loose groups"
+description: "Spot-billed Pelican: Pelicans in a line, synchronised swimmers. Spot-billed Pelicans nest in tall trees in a few heronries and travel to lakes to fish in loos"
 categories: ["Birds"]
 animals: ["Spot-billed Pelican"]
 places: ["India"]

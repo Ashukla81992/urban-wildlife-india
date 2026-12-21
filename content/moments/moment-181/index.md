@@ -1,5 +1,5 @@
 ---
-title: "Me caring for an injured dove"
+title: "Me and a tiny patient"
 date: 2021-09-11
 caption: "Me caring for an injured dove."
 draft: false

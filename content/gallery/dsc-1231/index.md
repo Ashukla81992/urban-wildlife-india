@@ -1,5 +1,5 @@
 ---
-title: "Painted Stork with a Black-winged Stilt"
+title: "Painted stork and the tiny photobomber"
 date: 2025-02-18
 location: "India"
 species: "Painted Stork (Mycteria leucocephala)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Painted Stork (Mycteria leucocephala), with a Black-winged Stilt."
-description: "Painted Stork with a Black-winged Stilt. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction "
+description: "Painted Stork: Painted stork and the tiny photobomber. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish "
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["India"]

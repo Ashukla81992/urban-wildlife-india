@@ -1,5 +1,5 @@
 ---
-title: "Indian Grey Wolf, pack at rest"
+title: "The pack has a meeting and you're not invited"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Indian Grey Wolf (Canis lupus pallipes)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Grey Wolf (Canis lupus pallipes), pack at rest."
-description: "Indian Grey Wolf, pack at rest. Indian wolves live in grasslands that are often wrongly treated as wasteland"
+description: "Indian Grey Wolf: The pack has a meeting and you're not invited. Indian wolves live in grasslands that are often wrongly treated as wasteland"
 categories: ["Mammals"]
 animals: ["Indian Grey Wolf"]
 places: ["Bengaluru"]

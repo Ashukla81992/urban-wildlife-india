@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog"
+title: "Lick attack incoming"
 date: 2023-11-17
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "OnePlus 11R 5G"
 lens: ""
 settings: "ISO250"
 caption: "Indian Pariah Dog (Canis lupus familiaris)."
-description: "Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside people"
+description: "Indian Pariah Dog: Lick attack incoming. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside p"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

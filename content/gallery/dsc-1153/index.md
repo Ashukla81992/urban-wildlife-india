@@ -1,5 +1,5 @@
 ---
-title: "Black Kite, banking against a blue sky"
+title: "Banking hard to the left"
 date: 2025-02-12
 location: "India"
 species: "Black Kite (Milvus migrans)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Black Kite (Milvus migrans), banking against a blue sky."
-description: "Black Kite, banking against a blue sky. Black Kites are the great scavengers of Indian cities, circling over markets and rubbish dumps in the hundreds"
+description: "Black Kite: Banking hard to the left. Black Kites are the great scavengers of Indian cities, circling over markets and rubbish dumps in the hundreds"
 categories: ["Birds"]
 animals: ["Black Kite"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Rock Pigeon"
+title: "Pigeon on the roof, like a security guard"
 date: 2020-05-12
 location: "India"
 species: "Rock Pigeon (Columba livia)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO283"
 caption: "Rock Pigeon (Columba livia)."
-description: "Rock Pigeon. Rock Pigeons are descended from cliff-dwelling birds, and our buildings are simply cliffs to them."
+description: "Rock Pigeon: Pigeon on the roof, like a security guard. Rock Pigeons are descended from cliff-dwelling birds, and our buildings are simply cliffs to them."
 categories: ["Birds"]
 animals: ["Rock Pigeon"]
 places: ["India"]

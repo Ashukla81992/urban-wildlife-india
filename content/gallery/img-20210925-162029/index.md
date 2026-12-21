@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO500"
 caption: "Dove chick (Columbidae)."
-description: "Dove chick. Doves build flimsy stick nests in surprising places, and the chicks grow fast on 'crop milk' from both parents."
+description: "Dove chick: Dove chick. Doves build flimsy stick nests in surprising places, and the chicks grow fast on 'crop milk' from both parents."
 categories: ["Birds"]
 animals: ["Dove chick"]
 places: ["India"]

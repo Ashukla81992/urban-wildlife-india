@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Emu (Dromaius novaehollandiae)."
-description: "Emu. The Emu is an Australian bird kept on farms and in parks in India"
+description: "Emu: Emu. The Emu is an Australian bird kept on farms and in parks in India"
 categories: ["Birds"]
 animals: ["Emu"]
 places: ["India"]
 colours: ["brown", "black", "blue"]
 species_code: "EMU"
-draft: false
+curated: hidden
+draft: true
 ---
 I found this Emu going about its day, unbothered by the city around it.
 

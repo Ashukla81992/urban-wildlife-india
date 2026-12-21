@@ -1,27 +1,27 @@
 ---
-title: "Indian Cattle"
+title: "Egret doing yoga by the road"
 date: 2023-11-07
 location: "India"
-species: "Indian Cattle (Bos indicus)"
-common_name: "Indian Cattle"
-scientific_name: "Bos indicus"
+species: "Cattle Egret (Bubulcus ibis)"
+common_name: "Cattle Egret"
+scientific_name: "Bubulcus ibis"
 camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO640"
-caption: "Indian Cattle (Bos indicus)."
-description: "Indian Cattle. Cows and calves grazing at the edge of town, a scene as Indian as any."
-categories: ["Mammals"]
-animals: ["Indian Cattle"]
+caption: "Cattle Egret (Bubulcus ibis), stretching by the road."
+description: "Cattle Egret: Egret doing yoga by the road. Cattle Egrets follow grazing animals and lawnmowers alike, snapping up the insects and frogs that are disturbed"
+categories: ["Birds"]
+animals: ["Cattle Egret"]
 places: ["India"]
-colours: ["white", "brown"]
-species_code: "CATTLE"
+colours: ["white", "orange", "yellow"]
+species_code: "CATTLEEGRET"
 draft: false
 ---
-This Indian Cattle let me watch for a few minutes from a respectful distance.
+Stretching by the road: a Cattle Egret, photographed as I found it.
 
-Cows and calves grazing at the edge of town, a scene as Indian as any.
+Cattle Egrets follow grazing animals and lawnmowers alike, snapping up the insects and frogs that are disturbed. It is the egret most at home in our cities, as happy on a roadside verge as in a marsh.
 
-Mammals in the city live in the gaps we leave them: old trees, empty plots, lake edges and the kindness of neighbours.
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
 
 Photographed in India, November 2023.
 

@@ -1,5 +1,5 @@
 ---
-title: "Common Moorhen"
+title: "Moorhen bobbing along, minding its business"
 date: 2024-06-12
 location: "India"
 species: "Common Moorhen (Gallinula chloropus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO360"
 caption: "Common Moorhen (Gallinula chloropus)."
-description: "Common Moorhen. The red-and-yellow bill and the white flash under the tail make the moorhen easy to pick out among floating plants"
+description: "Common Moorhen: Moorhen bobbing along, minding its business. The red-and-yellow bill and the white flash under the tail make the moorhen easy to pick out amon"
 categories: ["Birds"]
 animals: ["Common Moorhen"]
 places: ["India"]

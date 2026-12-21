@@ -1,5 +1,5 @@
 ---
-title: "Praying Mantis"
+title: "Mantis praying for a snack"
 date: 2022-01-20
 location: "India"
 species: "Praying Mantis (Mantodea)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO3200"
 caption: "Praying Mantis (Mantodea)."
-description: "Praying Mantis. A mantis can turn its head almost all the way round, and it watches the photographer as closely as the photographer watches it"
+description: "Praying Mantis: Mantis praying for a snack. A mantis can turn its head almost all the way round, and it watches the photographer as closely as the photographe"
 categories: ["Insects & Spiders"]
 animals: ["Praying Mantis"]
 places: ["India"]

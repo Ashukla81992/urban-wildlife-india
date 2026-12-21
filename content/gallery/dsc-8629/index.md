@@ -1,5 +1,5 @@
 ---
-title: "Domestic Cat (kittens), four on a bench"
+title: "Kitten conference on the table"
 date: 2023-11-24
 location: "India"
 species: "Domestic Cat (kittens) (Felis catus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Domestic Cat (kittens) (Felis catus), four on a bench."
-description: "Domestic Cat (kittens), four on a bench. A litter of street kittens fed by a kind neighbour"
+description: "Domestic Cat (kittens): Kitten conference on the table. A litter of street kittens fed by a kind neighbour"
 categories: ["Mammals"]
 animals: ["Domestic Cat"]
 places: ["India"]

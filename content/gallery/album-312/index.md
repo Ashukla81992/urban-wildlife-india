@@ -1,5 +1,5 @@
 ---
-title: "Brahminy Kite in a leafy canopy"
+title: "Classic white collar"
 date: 2024-11-13
 location: "Kannamangala Lake, Bengaluru"
 species: "Brahminy Kite (Haliastur indus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Brahminy Kite (Haliastur indus), in a leafy canopy."
-description: "Brahminy Kite in a leafy canopy. Chestnut wings and a snow-white head make the Brahminy Kite one of the most handsome raptors near water"
+description: "Brahminy Kite: Classic white collar. Chestnut wings and a snow-white head make the Brahminy Kite one of the most handsome raptors near water"
 categories: ["Birds"]
 animals: ["Brahminy Kite"]
 places: ["Bengaluru"]

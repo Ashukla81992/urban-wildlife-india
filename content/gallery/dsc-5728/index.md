@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "Painted Stork (Mycteria leucocephala), at the nesting colony."
-description: "Painted Stork at the nesting colony. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction of a"
+description: "Painted Stork: Painted Stork at the nesting colony. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in "
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["India"]
 colours: ["white", "pink", "black"]
 species_code: "PS"
-draft: false
+curated: hidden
+draft: true
 ---
 I spent a while watching this Painted Stork at the nesting colony.
 

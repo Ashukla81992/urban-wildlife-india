@@ -1,5 +1,5 @@
 ---
-title: "Muscovy Duck, close-up"
+title: "Muscovy mob, giving you the eye"
 date: 2024-06-18
 location: "India"
 species: "Muscovy Duck (Cairina moschata)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1250"
 caption: "Muscovy Duck (Cairina moschata), close-up."
-description: "Muscovy Duck, close-up. Muscovy ducks, with their red warty faces, are domestic birds originally from South America that are now common on Indian farm ponds."
+description: "Muscovy Duck: Muscovy mob, giving you the eye. Muscovy ducks, with their red warty faces, are domestic birds originally from South America that are now common"
 categories: ["Birds"]
 animals: ["Muscovy Duck"]
 places: ["India"]

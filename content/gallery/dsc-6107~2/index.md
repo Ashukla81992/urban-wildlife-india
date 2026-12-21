@@ -1,5 +1,5 @@
 ---
-title: "Brown-headed Barbet"
+title: "Green barbet, red head"
 date: 2024-10-28
 location: "India"
 species: "Brown-headed Barbet (Psilopogon zeylanicus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Brown-headed Barbet (Psilopogon zeylanicus)."
-description: "Brown-headed Barbet. The 'kutroo' call of this barbet is the soundtrack of summer in South Indian cities"
+description: "Brown-headed Barbet: Green barbet, red head. The 'kutroo' call of this barbet is the soundtrack of summer in South Indian cities"
 categories: ["Birds"]
 animals: ["Brown-headed Barbet"]
 places: ["India"]

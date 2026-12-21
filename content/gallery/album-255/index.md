@@ -1,5 +1,5 @@
 ---
-title: "White-throated Kingfisher on an insulator"
+title: "One wire, one bird, zero worries"
 date: 2024-09-26
 location: "Kannamangala Lake, Bengaluru"
 species: "White-throated Kingfisher (Halcyon smyrnensis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "White-throated Kingfisher (Halcyon smyrnensis), on an insulator."
-description: "White-throated Kingfisher on an insulator. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and posts far from any l"
+description: "White-throated Kingfisher: One wire, one bird, zero worries. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and po"
 categories: ["Birds"]
 animals: ["White-throated Kingfisher"]
 places: ["Bengaluru"]

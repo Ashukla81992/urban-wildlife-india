@@ -1,5 +1,5 @@
 ---
-title: "Sambar Deer, herd in the scrub"
+title: "Who invited the photographer?"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Sambar Deer (Rusa unicolor)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Sambar Deer (Rusa unicolor), herd in the scrub."
-description: "Sambar Deer, herd in the scrub. India's largest deer, dark and shaggy, and a favourite prey of tigers"
+description: "Sambar Deer: Who invited the photographer?. India's largest deer, dark and shaggy, and a favourite prey of tigers"
 categories: ["Mammals"]
 animals: ["Sambar Deer"]
 places: ["Bengaluru"]

@@ -1,5 +1,5 @@
 ---
-title: "Asian Elephant in a forest clearing"
+title: "Just a small fellow out for a big walk"
 date: 2023-12-14
 location: "India"
 species: "Asian Elephant (Elephas maximus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Asian Elephant (Elephas maximus), in a forest clearing."
-description: "Asian Elephant in a forest clearing. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farms"
+description: "Asian Elephant: Just a small fellow out for a big walk. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and "
 categories: ["Mammals"]
 animals: ["Asian Elephant"]
 places: ["India"]

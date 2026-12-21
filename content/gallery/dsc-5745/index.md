@@ -1,5 +1,5 @@
 ---
-title: "Painted Stork, colony in the treetops"
+title: "Painted storks, roof party"
 date: 2021-09-05
 location: "India"
 species: "Painted Stork (Mycteria leucocephala)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Painted Stork (Mycteria leucocephala), colony in the treetops."
-description: "Painted Stork, colony in the treetops. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction of"
+description: "Painted Stork: Painted storks, roof party. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fractio"
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["India"]

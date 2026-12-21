@@ -1,5 +1,5 @@
 ---
-title: "Checkered Keelback with a tilapia catch"
+title: "Snake with a fish, dinner served"
 date: 2020-01-01
 location: "India"
 species: "Checkered Keelback (Fowlea piscator)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Checkered Keelback (Fowlea piscator), with a tilapia catch."
-description: "Checkered Keelback with a tilapia catch. A non-venomous water snake that hunts fish and frogs in ponds and lake edges"
+description: "Checkered Keelback: Snake with a fish, dinner served. A non-venomous water snake that hunts fish and frogs in ponds and lake edges"
 categories: ["Reptiles"]
 animals: ["Checkered Keelback"]
 places: ["India"]
@@ -23,6 +23,6 @@ A non-venomous water snake that hunts fish and frogs in ponds and lake edges. It
 
 Most reptiles are shy and harmless, and they are far more afraid of us than we are of them.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

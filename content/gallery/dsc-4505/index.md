@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog, mother and pup at a water bowl"
+title: "Mother and pup at the bowl"
 date: 2020-11-15
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Indian Pariah Dog (Canis lupus familiaris), mother and pup at a water bowl."
-description: "Indian Pariah Dog, mother and pup at a water bowl. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living a"
+description: "Indian Pariah Dog: Mother and pup at the bowl. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living along"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

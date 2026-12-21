@@ -1,5 +1,5 @@
 ---
-title: "Silk Moth"
+title: "Silk moth on the wall, quiet and fuzzy"
 date: 2023-11-07
 location: "India"
 species: "Silk Moth (Antheraea sp.)"
@@ -9,7 +9,7 @@ camera: "OnePlus 11R 5G"
 lens: ""
 settings: "ISO640"
 caption: "Silk Moth (Antheraea sp.)."
-description: "Silk Moth. Wild silk moths live only a few days as adults and do not feed at all; their only job is to find a mate."
+description: "Silk Moth: Silk moth on the wall, quiet and fuzzy. Wild silk moths live only a few days as adults and do not feed at all; their only job is to find a mate."
 categories: ["Insects & Spiders"]
 animals: ["Silk Moth"]
 places: ["India"]

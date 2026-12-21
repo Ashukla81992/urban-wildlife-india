@@ -1,5 +1,5 @@
 ---
-title: "Signature Spider, web behind a fence"
+title: "Patience, now in eight legs"
 date: 2023-12-02
 location: "India"
 species: "Signature Spider (Argiope sp.)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Signature Spider (Argiope sp.), web behind a fence."
-description: "Signature Spider, web behind a fence. The Signature Spider weaves a zig-zag band of silk, the 'stabilimentum', into the centre of its web"
+description: "Signature Spider: Patience, now in eight legs. The Signature Spider weaves a zig-zag band of silk, the 'stabilimentum', into the centre of its web"
 categories: ["Insects & Spiders"]
 animals: ["Signature Spider"]
 places: ["India"]

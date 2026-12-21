@@ -1,5 +1,5 @@
 ---
-title: "Black-winged Stilt, flock in the shallows"
+title: "Stilt convention, all welcome"
 date: 2025-02-18
 location: "India"
 species: "Black-winged Stilt (Himantopus himantopus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Black-winged Stilt (Himantopus himantopus), flock in the shallows."
-description: "Black-winged Stilt, flock in the shallows. Proportionally, the stilt has some of the longest legs of any bird, bright pink and almost unreal"
+description: "Black-winged Stilt: Stilt convention, all welcome. Proportionally, the stilt has some of the longest legs of any bird, bright pink and almost unreal"
 categories: ["Birds"]
 animals: ["Black-winged Stilt"]
 places: ["India"]

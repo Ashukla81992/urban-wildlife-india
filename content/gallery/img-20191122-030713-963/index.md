@@ -1,5 +1,5 @@
 ---
-title: "Black Kite"
+title: "Kite on a branch, eyeing a friend"
 date: 2020-01-01
 location: "India"
 species: "Black Kite (Milvus migrans)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Black Kite (Milvus migrans)."
-description: "Black Kite. Black Kites are the great scavengers of Indian cities, circling over markets and rubbish dumps in the hundreds"
+description: "Black Kite: Kite on a branch, eyeing a friend. Black Kites are the great scavengers of Indian cities, circling over markets and rubbish dumps in the hundreds"
 categories: ["Birds"]
 animals: ["Black Kite"]
 places: ["India"]
@@ -23,6 +23,6 @@ Black Kites are the great scavengers of Indian cities, circling over markets and
 
 Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

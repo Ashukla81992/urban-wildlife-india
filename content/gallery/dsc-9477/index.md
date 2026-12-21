@@ -1,5 +1,5 @@
 ---
-title: "Muscovy Duck"
+title: "Muscovy gang behind the fence"
 date: 2024-06-30
 location: "India"
 species: "Muscovy Duck (Cairina moschata)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Muscovy Duck (Cairina moschata)."
-description: "Muscovy Duck. Muscovy ducks, with their red warty faces, are domestic birds originally from South America that are now common on Indian farm ponds."
+description: "Muscovy Duck: Muscovy gang behind the fence. Muscovy ducks, with their red warty faces, are domestic birds originally from South America that are now common o"
 categories: ["Birds"]
 animals: ["Muscovy Duck"]
 places: ["India"]

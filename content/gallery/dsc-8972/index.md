@@ -1,5 +1,5 @@
 ---
-title: "Spotted Dove"
+title: "Polka-dot scarf, very chic"
 date: 2024-03-21
 location: "India"
 species: "Spotted Dove (Spilopelia chinensis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Spotted Dove (Spilopelia chinensis)."
-description: "Spotted Dove. A soft-voiced dove with a chequered black-and-white collar, often nesting on balconies and window ledges."
+description: "Spotted Dove: Polka-dot scarf, very chic. A soft-voiced dove with a chequered black-and-white collar, often nesting on balconies and window ledges."
 categories: ["Birds"]
 animals: ["Spotted Dove"]
 places: ["India"]

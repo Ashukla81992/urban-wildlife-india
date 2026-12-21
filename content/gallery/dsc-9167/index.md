@@ -1,5 +1,5 @@
 ---
-title: "Mushrooms"
+title: "Mushroom village after the rain"
 date: 2024-05-23
 location: "India"
 species: "Mushrooms (Fungi)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Mushrooms (Fungi)."
-description: "Mushrooms. Mushrooms push up after the monsoon rains, the visible tips of a fungal network that recycles fallen wood and leaves."
+description: "Mushrooms: Mushroom village after the rain. Mushrooms push up after the monsoon rains, the visible tips of a fungal network that recycles fallen wood and leav"
 categories: ["Plants & Fungi"]
 animals: ["Mushrooms"]
 places: ["India"]

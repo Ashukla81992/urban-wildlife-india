@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Grey Heron (Ardea cinerea)."
-description: "Grey Heron. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes before the lightning strike"
+description: "Grey Heron: Grey Heron. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes before the lightning strike"
 categories: ["Birds"]
 animals: ["Grey Heron"]
 places: ["India"]

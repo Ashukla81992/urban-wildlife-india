@@ -1,5 +1,5 @@
 ---
-title: "Blue Porterweed"
+title: "Purple, but make it delicate"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Blue Porterweed (Stachytarpheta sp.)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Blue Porterweed (Stachytarpheta sp.)."
-description: "Blue Porterweed. Porterweed is planted in butterfly parks because its small violet flowers are a nectar magnet."
+description: "Blue Porterweed: Purple, but make it delicate. Porterweed is planted in butterfly parks because its small violet flowers are a nectar magnet."
 categories: ["Plants & Fungi"]
 animals: ["Blue Porterweed"]
 places: ["Bengaluru"]

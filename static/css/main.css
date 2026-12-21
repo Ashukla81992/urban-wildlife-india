@@ -152,6 +152,22 @@ body.veiled main { filter: blur(24px); }
 .slide-dots button.active { background: var(--accent); width: 38px; }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
+/* ── Spotlight ── */
+.spotlight {
+  max-width: var(--max); margin: 3.5rem auto 0; padding: 0 1.5rem;
+  display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 2.5rem; align-items: center;
+}
+.spot-stage {
+  position: relative; aspect-ratio: var(--ar, 1.5); border-radius: var(--radius); overflow: hidden;
+  background: var(--bg-2) center/cover no-repeat;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(214,179,106,.35);
+}
+.spot-title { font-size: clamp(1.9rem, 3.4vw, 2.8rem); margin-bottom: .3rem; }
+.spot-species { color: var(--accent); font-size: .92rem; }
+.spot-story { color: #d4d2ca; font-size: 1rem; line-height: 1.75; margin-bottom: 1.4rem; }
+.spot-story p { margin-bottom: .8em; }
+@media (max-width: 900px) { .spotlight { grid-template-columns: 1fr; gap: 1.4rem; } }
+
 /* ── Stats ── */
 .stats {
   max-width: var(--max); margin: 0 auto; padding: 2.4rem 1.5rem;

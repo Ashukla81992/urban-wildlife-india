@@ -21,7 +21,7 @@
     <div class="photo-info-left">
       {{ with .Params.categories }}<p class="eyebrow">{{ index . 0 }}</p>{{ end }}
       <h1 class="photo-title">{{ .Title }}</h1>
-      {{ with .Params.scientific_name }}<p class="photo-sci"><em>{{ . }}</em></p>{{ end }}
+      <p class="photo-sci">{{ .Params.common_name }}{{ with .Params.scientific_name }} · <em>{{ . }}</em>{{ end }}</p>
       <p class="photo-where">
         {{ with .Params.location }}<span>📍 {{ . }}</span>{{ end }}
         {{ if not .Date.IsZero }}<span>🗓 {{ .Date.Format "January 2006" }}</span>{{ end }}

@@ -1,5 +1,5 @@
 ---
-title: "Rock Pigeon"
+title: "Pigeons queuing at the water cooler"
 date: 2021-01-02
 location: "India"
 species: "Rock Pigeon (Columba livia)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO100"
 caption: "Rock Pigeon (Columba livia)."
-description: "Rock Pigeon. Rock Pigeons are descended from cliff-dwelling birds, and our buildings are simply cliffs to them."
+description: "Rock Pigeon: Pigeons queuing at the water cooler. Rock Pigeons are descended from cliff-dwelling birds, and our buildings are simply cliffs to them."
 categories: ["Birds"]
 animals: ["Rock Pigeon"]
 places: ["India"]

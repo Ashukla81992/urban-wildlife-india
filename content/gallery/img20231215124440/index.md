@@ -9,7 +9,7 @@ camera: "OnePlus 11R 5G"
 lens: ""
 settings: "ISO160"
 caption: "Domestic Cat (Felis catus)."
-description: "Domestic Cat. Community cats live on the edge of our homes, half wild and half dependent on us"
+description: "Domestic Cat: Domestic Cat. Community cats live on the edge of our homes, half wild and half dependent on us"
 categories: ["Mammals"]
 animals: ["Domestic Cat"]
 places: ["India"]

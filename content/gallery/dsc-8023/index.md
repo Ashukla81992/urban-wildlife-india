@@ -1,5 +1,5 @@
 ---
-title: "Indian Giant Squirrel"
+title: "Maroon squirrel lounging in the leaves"
 date: 2023-08-14
 location: "India"
 species: "Indian Giant Squirrel (Ratufa indica)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1250"
 caption: "Indian Giant Squirrel (Ratufa indica)."
-description: "Indian Giant Squirrel. A maroon-and-cream squirrel as long as a cat, living high in the forest canopy and rarely coming to the ground."
+description: "Indian Giant Squirrel: Maroon squirrel lounging in the leaves. A maroon-and-cream squirrel as long as a cat, living high in the forest canopy and rarely comin"
 categories: ["Mammals"]
 animals: ["Indian Giant Squirrel"]
 places: ["India"]

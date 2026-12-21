@@ -1,5 +1,5 @@
 ---
-title: "Black Drongo"
+title: "Forked tail, fierce face"
 date: 2025-02-18
 location: "India"
 species: "Black Drongo (Dicrurus macrocercus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Black Drongo (Dicrurus macrocercus)."
-description: "Black Drongo. The drongo is small but fearless, chasing crows and even eagles away from its nest"
+description: "Black Drongo: Forked tail, fierce face. The drongo is small but fearless, chasing crows and even eagles away from its nest"
 categories: ["Birds"]
 animals: ["Black Drongo"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Yellow-footed Green Pigeon against a blue sky"
+title: "Lime green and loving the sun"
 date: 2024-03-22
 location: "India"
 species: "Yellow-footed Green Pigeon (Treron phoenicopterus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Yellow-footed Green Pigeon (Treron phoenicopterus), against a blue sky."
-description: "Yellow-footed Green Pigeon against a blue sky. The state bird of Maharashtra, this green pigeon lives on figs and is easy to overlook among the leaves until i"
+description: "Yellow-footed Green Pigeon: Lime green and loving the sun. The state bird of Maharashtra, this green pigeon lives on figs and is easy to overlook among the le"
 categories: ["Birds"]
 animals: ["Yellow-footed Green Pigeon"]
 places: ["India"]

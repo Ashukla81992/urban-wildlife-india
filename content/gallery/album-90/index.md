@@ -1,5 +1,5 @@
 ---
-title: "Giraffe"
+title: "Neck for days"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Giraffe (Giraffa camelopardalis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Giraffe (Giraffa camelopardalis)."
-description: "Giraffe. An African species in the care of a zoo"
+description: "Giraffe: Neck for days. An African species in the care of a zoo"
 categories: ["Mammals"]
 animals: ["Giraffe"]
 places: ["Bengaluru"]

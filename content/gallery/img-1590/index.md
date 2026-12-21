@@ -1,5 +1,5 @@
 ---
-title: "Buff-striped Keelback"
+title: "Keelback in the water, slithering along"
 date: 2023-06-17
 location: "India"
 species: "Buff-striped Keelback (Amphiesma stolatum)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Buff-striped Keelback (Amphiesma stolatum)."
-description: "Buff-striped Keelback. A small, gentle, non-venomous snake of wet grass and paddy fields."
+description: "Buff-striped Keelback: Keelback in the water, slithering along. A small, gentle, non-venomous snake of wet grass and paddy fields."
 categories: ["Reptiles"]
 animals: ["Buff-striped Keelback"]
 places: ["India"]

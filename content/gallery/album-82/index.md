@@ -1,5 +1,5 @@
 ---
-title: "Plains Zebra, portrait"
+title: "Stripes and a cheeky side-eye"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Plains Zebra (Equus quagga)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Plains Zebra (Equus quagga), portrait."
-description: "Plains Zebra, portrait. An African species in the care of a zoo"
+description: "Plains Zebra: Stripes and a cheeky side-eye. An African species in the care of a zoo"
 categories: ["Mammals"]
 animals: ["Plains Zebra"]
 places: ["Bengaluru"]

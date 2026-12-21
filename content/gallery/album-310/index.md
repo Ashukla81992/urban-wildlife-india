@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant splashing take-off"
+title: "Takeoff, but make it messy"
 date: 2024-11-13
 location: "Kannamangala Lake, Bengaluru"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Little Cormorant (Microcarbo niger), splashing take-off."
-description: "Little Cormorant splashing take-off. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Takeoff, but make it messy. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["Bengaluru"]

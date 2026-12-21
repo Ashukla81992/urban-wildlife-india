@@ -1,5 +1,5 @@
 ---
-title: "Common Kingfisher on a lakeside kerb"
+title: "Kingfisher on the wall, judging the lake"
 date: 2024-06-18
 location: "India"
 species: "Common Kingfisher (Alcedo atthis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO280"
 caption: "Common Kingfisher (Alcedo atthis), on a lakeside kerb."
-description: "Common Kingfisher on a lakeside kerb. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Kingfisher on the wall, judging the lake. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["India"]

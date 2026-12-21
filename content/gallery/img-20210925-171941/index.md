@@ -1,5 +1,5 @@
 ---
-title: "Lime Swallowtail Caterpillar"
+title: "Baby caterpillar disguised as bird poop, genius"
 date: 2021-09-25
 location: "India"
 species: "Lime Swallowtail Caterpillar (Papilio demoleus)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO160"
 caption: "Lime Swallowtail Caterpillar (Papilio demoleus)."
-description: "Lime Swallowtail Caterpillar. Young Lime Swallowtail caterpillars look like bird droppings; older ones turn green to hide among citrus leaves."
+description: "Lime Swallowtail Caterpillar: Baby caterpillar disguised as bird poop, genius. Young Lime Swallowtail caterpillars look like bird droppings; older ones turn g"
 categories: ["Insects & Spiders"]
 animals: ["Lime Swallowtail Caterpillar"]
 places: ["India"]

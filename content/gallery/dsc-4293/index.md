@@ -1,5 +1,5 @@
 ---
-title: "Rose-ringed Parakeet"
+title: "Parakeet on a pole, totally balanced"
 date: 2020-10-14
 location: "India"
 species: "Rose-ringed Parakeet (Psittacula krameri)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO280"
 caption: "Rose-ringed Parakeet (Psittacula krameri)."
-description: "Rose-ringed Parakeet. Noisy, bright and endlessly confident, Rose-ringed Parakeets are perfectly at home in Indian cities"
+description: "Rose-ringed Parakeet: Parakeet on a pole, totally balanced. Noisy, bright and endlessly confident, Rose-ringed Parakeets are perfectly at home in Indian citie"
 categories: ["Birds"]
 animals: ["Rose-ringed Parakeet"]
 places: ["India"]

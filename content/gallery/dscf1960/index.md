@@ -1,5 +1,5 @@
 ---
-title: "Indian Spot-billed Duck"
+title: "Spot-billed duck in the tree, oddly"
 date: 2020-10-04
 location: "India"
 species: "Indian Spot-billed Duck (Anas poecilorhyncha)"
@@ -9,7 +9,7 @@ camera: "FUJIFILM X-T3"
 lens: ""
 settings: "ISO80"
 caption: "Indian Spot-billed Duck (Anas poecilorhyncha)."
-description: "Indian Spot-billed Duck. Our resident duck, recognisable by the yellow tip and red spot on its bill"
+description: "Indian Spot-billed Duck: Spot-billed duck in the tree, oddly. Our resident duck, recognisable by the yellow tip and red spot on its bill"
 categories: ["Birds"]
 animals: ["Indian Spot-billed Duck"]
 places: ["India"]

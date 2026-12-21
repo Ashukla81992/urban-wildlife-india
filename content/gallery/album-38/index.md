@@ -1,5 +1,5 @@
 ---
-title: "Common Mormon (female), mud-puddling"
+title: "Wings closed, opinions open"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Common Mormon (female) (Papilio polytes)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Mormon (female) (Papilio polytes), mud-puddling."
-description: "Common Mormon (female), mud-puddling. This female wears the red-spotted 'Common Rose' disguise, borrowing the warning colours of a toxic butterfly."
+description: "Common Mormon (female): Wings closed, opinions open. This female wears the red-spotted 'Common Rose' disguise, borrowing the warning colours of a toxic butter"
 categories: ["Insects & Spiders"]
 animals: ["Common Mormon"]
 places: ["Bengaluru"]

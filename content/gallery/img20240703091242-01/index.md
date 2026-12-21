@@ -1,5 +1,5 @@
 ---
-title: "Common Kingfisher on a dead tree in the lake"
+title: "Somewhere in this picture a kingfisher is laughing at you"
 date: 2024-07-03
 location: "India"
 species: "Common Kingfisher (Alcedo atthis)"
@@ -9,7 +9,7 @@ camera: "OnePlus 11R 5G"
 lens: ""
 settings: "ISO64"
 caption: "Common Kingfisher (Alcedo atthis), on a dead tree in the lake."
-description: "Common Kingfisher on a dead tree in the lake. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Somewhere in this picture a kingfisher is laughing at you. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue alon"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["India"]

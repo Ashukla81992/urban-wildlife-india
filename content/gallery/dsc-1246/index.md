@@ -1,5 +1,5 @@
 ---
-title: "Indian Grey Hornbill on a coconut palm"
+title: "Hornbill in the palm, minding its own business"
 date: 2025-02-19
 location: "India"
 species: "Indian Grey Hornbill (Ocyceros birostris)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO560"
 caption: "Indian Grey Hornbill (Ocyceros birostris), on a coconut palm."
-description: "Indian Grey Hornbill on a coconut palm. Hornbills are fig specialists and important seed dispersers"
+description: "Indian Grey Hornbill: Hornbill in the palm, minding its own business. Hornbills are fig specialists and important seed dispersers"
 categories: ["Birds"]
 animals: ["Indian Grey Hornbill"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Glossy Ibis with a Great Egret"
+title: "Two ibises, one awkward first date"
 date: 2023-12-02
 location: "India"
 species: "Glossy Ibis (Plegadis falcinellus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Glossy Ibis (Plegadis falcinellus), with a Great Egret."
-description: "Glossy Ibis with a Great Egret. From a distance a Glossy Ibis looks black, but in good light its plumage turns metallic bronze, green and purple"
+description: "Glossy Ibis: Two ibises, one awkward first date. From a distance a Glossy Ibis looks black, but in good light its plumage turns metallic bronze, green and pur"
 categories: ["Birds"]
 animals: ["Glossy Ibis"]
 places: ["India"]

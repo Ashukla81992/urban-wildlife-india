@@ -1,5 +1,5 @@
 ---
-title: "Little Egret"
+title: "White flash over the water"
 date: 2025-09-23
 location: "India"
 species: "Little Egret (Egretta garzetta)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO500"
 caption: "Little Egret (Egretta garzetta)."
-description: "Little Egret. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
+description: "Little Egret: White flash over the water. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
 categories: ["Birds"]
 animals: ["Little Egret"]
 places: ["India"]

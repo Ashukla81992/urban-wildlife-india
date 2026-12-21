@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2000"
 caption: "Indian Palm Squirrel (Funambulus palmarum), snacking on a biscuit."
-description: "Indian Palm Squirrel snacking on a biscuit. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
+description: "Indian Palm Squirrel: Indian Palm Squirrel snacking on a biscuit. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
 categories: ["Mammals"]
 animals: ["Indian Palm Squirrel"]
 places: ["India"]
 colours: ["brown", "grey", "white"]
 species_code: "SQUIRREL"
-draft: false
+curated: hidden
+draft: true
 ---
 Sometimes the best encounters are the unplanned ones: an Indian Palm Squirrel snacking on a biscuit.
 

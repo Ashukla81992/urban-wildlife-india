@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant on a post"
+title: "Cormorant on a post, very still, very serious"
 date: 2020-01-01
 location: "India"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Little Cormorant (Microcarbo niger), on a post."
-description: "Little Cormorant on a post. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Cormorant on a post, very still, very serious. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["India"]
@@ -23,6 +23,6 @@ The Little Cormorant is the common black water bird of Indian ponds and city lak
 
 Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

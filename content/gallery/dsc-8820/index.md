@@ -1,5 +1,5 @@
 ---
-title: "Cinereous Tit"
+title: "Proudly perched on plastic"
 date: 2023-12-15
 location: "India"
 species: "Cinereous Tit (Parus cinereus)"
@@ -9,12 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Cinereous Tit (Parus cinereus)."
-description: "Cinereous Tit. A busy little bird with a black cap and a white cheek patch, always exploring bark and twigs for insects"
+description: "Cinereous Tit: Proudly perched on plastic. A busy little bird with a black cap and a white cheek patch, always exploring bark and twigs for insects"
 categories: ["Birds"]
 animals: ["Cinereous Tit"]
 places: ["India"]
 colours: ["grey", "black", "white"]
 species_code: "TIT"
+featured: true
+featured_order: 5
 draft: false
 ---
 A quiet moment with a Cinereous Tit.

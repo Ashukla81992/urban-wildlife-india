@@ -1,5 +1,5 @@
 ---
-title: "Painted Stork"
+title: "Stork in the thicket, keeping watch"
 date: 2021-09-05
 location: "India"
 species: "Painted Stork (Mycteria leucocephala)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO720"
 caption: "Painted Stork (Mycteria leucocephala)."
-description: "Painted Stork. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction of a second"
+description: "Painted Stork: Stork in the thicket, keeping watch. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in "
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["India"]

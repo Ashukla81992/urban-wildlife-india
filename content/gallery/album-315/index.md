@@ -1,5 +1,5 @@
 ---
-title: "Purple Heron with a pond heron"
+title: "The skinniest neck in the reeds"
 date: 2024-11-20
 location: "Kannamangala Lake, Bengaluru"
 species: "Purple Heron (Ardea purpurea)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Purple Heron (Ardea purpurea), with a pond heron."
-description: "Purple Heron with a pond heron. Shyer and slimmer than its grey cousin, the Purple Heron hunts from deep inside reed beds where its striped neck melts into th"
+description: "Purple Heron: The skinniest neck in the reeds. Shyer and slimmer than its grey cousin, the Purple Heron hunts from deep inside reed beds where its striped nec"
 categories: ["Birds"]
 animals: ["Purple Heron"]
 places: ["Bengaluru"]

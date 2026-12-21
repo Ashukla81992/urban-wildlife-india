@@ -1,15 +1,15 @@
 ---
-title: "Forest and lake landscapes from a drone"
+title: "The pylon has a lake view"
 date: 2021-08-21
 location: "India"
 species: "Forest and lake landscapes"
 common_name: "Forest and lake landscapes"
 scientific_name: ""
-camera: "DJI\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 FC7303\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+camera: "DJI\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000 FC7303\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000\\\\u0000"
 lens: ""
 settings: "ISO800"
 caption: "Forest and lake landscapes, from a drone."
-description: "Forest and lake landscapes from a drone. The places matter as much as the animals; without them there is nothing to photograph."
+description: "Forest and lake landscapes: The pylon has a lake view. The places matter as much as the animals; without them there is nothing to photograph."
 categories: ["Sky & Landscapes"]
 animals: ["Forest and lake landscapes"]
 places: ["India"]

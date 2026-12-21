@@ -1,5 +1,5 @@
 ---
-title: "Great Cormorant surfacing with a fish"
+title: "Just a head above water"
 date: 2023-07-30
 location: "India"
 species: "Great Cormorant (Phalacrocorax carbo)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Great Cormorant (Phalacrocorax carbo), surfacing with a fish."
-description: "Great Cormorant surfacing with a fish. The largest of our cormorants, with a white cheek patch and a yellow throat"
+description: "Great Cormorant: Just a head above water. The largest of our cormorants, with a white cheek patch and a yellow throat"
 categories: ["Birds"]
 animals: ["Great Cormorant"]
 places: ["India"]

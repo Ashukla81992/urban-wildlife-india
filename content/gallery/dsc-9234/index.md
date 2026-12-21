@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO320"
 caption: "Common Kingfisher (Alcedo atthis), on a driftwood stump."
-description: "Common Kingfisher on a driftwood stump. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+description: "Common Kingfisher: Common Kingfisher on a driftwood stump. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
 categories: ["Birds"]
 animals: ["Common Kingfisher"]
 places: ["India"]
 colours: ["blue", "orange"]
 species_code: "CK"
-draft: false
+curated: hidden
+draft: true
 ---
 This Common Kingfisher was on a driftwood stump when I raised the camera.
 

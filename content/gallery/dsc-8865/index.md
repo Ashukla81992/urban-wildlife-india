@@ -1,5 +1,5 @@
 ---
-title: "Gaur (Indian Bison) in the forest"
+title: "Eight hundred kilos of calm"
 date: 2023-12-16
 location: "India"
 species: "Gaur (Indian Bison) (Bos gaurus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Gaur (Indian Bison) (Bos gaurus), in the forest."
-description: "Gaur (Indian Bison) in the forest. The Gaur is the largest wild cattle species on earth, with white 'stockings' on its legs"
+description: "Gaur (Indian Bison): Eight hundred kilos of calm. The Gaur is the largest wild cattle species on earth, with white 'stockings' on its legs"
 categories: ["Mammals"]
 animals: ["Gaur"]
 places: ["India"]

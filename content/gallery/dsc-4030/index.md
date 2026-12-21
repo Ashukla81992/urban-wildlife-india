@@ -1,5 +1,5 @@
 ---
-title: "Indian Peafowl in the canopy"
+title: "Blue neck, big ego"
 date: 2024-05-02
 location: "India"
 species: "Indian Peafowl (Pavo cristatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Indian Peafowl (Pavo cristatus), in the canopy."
-description: "Indian Peafowl in the canopy. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old"
+description: "Indian Peafowl: Blue neck, big ego. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets ol"
 categories: ["Birds"]
 animals: ["Indian Peafowl"]
 places: ["India"]

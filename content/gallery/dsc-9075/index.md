@@ -1,5 +1,5 @@
 ---
-title: "White-throated Kingfisher"
+title: "Kingfisher, cave dweller edition"
 date: 2024-03-22
 location: "India"
 species: "White-throated Kingfisher (Halcyon smyrnensis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO900"
 caption: "White-throated Kingfisher (Halcyon smyrnensis)."
-description: "White-throated Kingfisher. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and posts far from any lake"
+description: "White-throated Kingfisher: Kingfisher, cave dweller edition. This kingfisher does not need water at all: it hunts lizards, frogs and insects from wires and po"
 categories: ["Birds"]
 animals: ["White-throated Kingfisher"]
 places: ["India"]

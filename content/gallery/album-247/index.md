@@ -1,5 +1,5 @@
 ---
-title: "Grey Heron in the lakeside scrub"
+title: "Waiting for the fish to make the first move"
 date: 2024-09-26
 location: "Kannamangala Lake, Bengaluru"
 species: "Grey Heron (Ardea cinerea)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Grey Heron (Ardea cinerea), in the lakeside scrub."
-description: "Grey Heron in the lakeside scrub. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes before the lightning st"
+description: "Grey Heron: Waiting for the fish to make the first move. The Grey Heron is patience in feathers: it can stand motionless at the water's edge for long minutes "
 categories: ["Birds"]
 animals: ["Grey Heron"]
 places: ["Bengaluru"]

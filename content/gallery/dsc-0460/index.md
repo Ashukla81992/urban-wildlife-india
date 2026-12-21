@@ -1,5 +1,5 @@
 ---
-title: "Little Cormorant"
+title: "Pole dancing, cormorant style"
 date: 2024-09-19
 location: "India"
 species: "Little Cormorant (Microcarbo niger)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Little Cormorant (Microcarbo niger)."
-description: "Little Cormorant. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Pole dancing, cormorant style. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["India"]

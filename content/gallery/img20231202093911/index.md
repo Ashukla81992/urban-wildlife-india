@@ -1,5 +1,5 @@
 ---
-title: "Siberian Husky"
+title: "Husky staring into your soul"
 date: 2023-12-02
 location: "India"
 species: "Siberian Husky (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "OnePlus 11R 5G"
 lens: ""
 settings: "ISO50"
 caption: "Siberian Husky (Canis lupus familiaris)."
-description: "Siberian Husky. A cold-climate breed that needs real care in the Indian heat: shade, water and walks only in the cool hours."
+description: "Siberian Husky: Husky staring into your soul. A cold-climate breed that needs real care in the Indian heat: shade, water and walks only in the cool hours."
 categories: ["Mammals"]
 animals: ["Siberian Husky"]
 places: ["India"]

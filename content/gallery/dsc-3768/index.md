@@ -1,5 +1,5 @@
 ---
-title: "Indian Robin"
+title: "Robin, bold as brass"
 date: 2020-08-08
 location: "India"
 species: "Indian Robin (Copsychus fulicatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1250"
 caption: "Indian Robin (Copsychus fulicatus)."
-description: "Indian Robin. The male Indian Robin is glossy black with a rusty patch under the cocked tail"
+description: "Indian Robin: Robin, bold as brass. The male Indian Robin is glossy black with a rusty patch under the cocked tail"
 categories: ["Birds"]
 animals: ["Indian Robin"]
 places: ["India"]

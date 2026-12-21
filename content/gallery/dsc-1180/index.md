@@ -1,5 +1,5 @@
 ---
-title: "Asian Openbill among water hyacinth"
+title: "Waterbird on a sea of hyacinth"
 date: 2025-02-18
 location: "India"
 species: "Asian Openbill (Anastomus oscitans)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO450"
 caption: "Asian Openbill (Anastomus oscitans), among water hyacinth."
-description: "Asian Openbill among water hyacinth. The gap between the two halves of its bill is no accident: it is a tool for holding apple snails while the tip snips them"
+description: "Asian Openbill: Waterbird on a sea of hyacinth. The gap between the two halves of its bill is no accident: it is a tool for holding apple snails while the tip"
 categories: ["Birds"]
 animals: ["Asian Openbill"]
 places: ["India"]

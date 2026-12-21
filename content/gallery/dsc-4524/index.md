@@ -1,5 +1,5 @@
 ---
-title: "Potter Wasp on a marigold"
+title: "Wasp on the marigold, sniffing around"
 date: 2020-11-20
 location: "India"
 species: "Potter Wasp (Eumeninae)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO280"
 caption: "Potter Wasp (Eumeninae), on a marigold."
-description: "Potter Wasp on a marigold. Potter wasps build small clay pots, stock them with paralysed caterpillars and lay an egg inside"
+description: "Potter Wasp: Wasp on the marigold, sniffing around. Potter wasps build small clay pots, stock them with paralysed caterpillars and lay an egg inside"
 categories: ["Insects & Spiders"]
 animals: ["Potter Wasp"]
 places: ["India"]

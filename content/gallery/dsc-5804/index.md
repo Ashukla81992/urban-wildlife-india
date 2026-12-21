@@ -1,5 +1,5 @@
 ---
-title: "Indian Pond Heron by the pond edge"
+title: "Pond heron in the reeds, plotting"
 date: 2021-09-05
 location: "India"
 species: "Indian Pond Heron (Ardeola grayii)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO450"
 caption: "Indian Pond Heron (Ardeola grayii), by the pond edge."
-description: "Indian Pond Heron by the pond edge. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stump"
+description: "Indian Pond Heron: Pond heron in the reeds, plotting. Most people walk past the 'paddy bird' without a second look, because it looks like a dull brown stump"
 categories: ["Birds"]
 animals: ["Indian Pond Heron"]
 places: ["India"]

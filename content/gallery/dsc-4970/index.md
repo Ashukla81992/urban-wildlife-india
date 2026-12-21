@@ -1,5 +1,5 @@
 ---
-title: "Himalayan Bluetail"
+title: "Bluetail, small and smug"
 date: 2021-03-13
 location: "Western Himalaya, India"
 species: "Himalayan Bluetail (Tarsiger rufilatus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO2800"
 caption: "Himalayan Bluetail (Tarsiger rufilatus)."
-description: "Himalayan Bluetail. A small chat of the Himalayan forests: the male is deep blue with orange flanks"
+description: "Himalayan Bluetail: Bluetail, small and smug. A small chat of the Himalayan forests: the male is deep blue with orange flanks"
 categories: ["Birds"]
 animals: ["Himalayan Bluetail"]
 places: ["India"]

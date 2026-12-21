@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "Little Cormorant (Microcarbo niger)."
-description: "Little Cormorant. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Little Cormorant. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["India"]

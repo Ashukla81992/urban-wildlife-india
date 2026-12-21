@@ -1,5 +1,5 @@
 ---
-title: "Hippopotamus, pair feeding"
+title: "Lunch is the only plan today"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Hippopotamus (Hippopotamus amphibius)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Hippopotamus (Hippopotamus amphibius), pair feeding."
-description: "Hippopotamus, pair feeding. An African giant, photographed at a zoo"
+description: "Hippopotamus: Lunch is the only plan today. An African giant, photographed at a zoo"
 categories: ["Mammals"]
 animals: ["Hippopotamus"]
 places: ["Bengaluru"]

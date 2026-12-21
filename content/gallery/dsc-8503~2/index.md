@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Checkered Keelback (Fowlea piscator)."
-description: "Checkered Keelback. A non-venomous water snake that hunts fish and frogs in ponds and lake edges"
+description: "Checkered Keelback: Checkered Keelback. A non-venomous water snake that hunts fish and frogs in ponds and lake edges"
 categories: ["Reptiles"]
 animals: ["Checkered Keelback"]
 places: ["India"]
@@ -24,6 +24,6 @@ A non-venomous water snake that hunts fish and frogs in ponds and lake edges. It
 
 Reptiles need the sun to warm up, so sunny walls, kerbs and logs are the best places to look for them.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I kept my distance, used a long lens and moved on before it showed any sign of stress.

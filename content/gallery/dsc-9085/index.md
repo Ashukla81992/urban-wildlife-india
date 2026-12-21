@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog (puppy), litter resting in the shade"
+title: "Puppy on duty while the adults nap"
 date: 2024-03-22
 location: "India"
 species: "Indian Pariah Dog (puppy) (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Indian Pariah Dog (puppy) (Canis lupus familiaris), litter resting in the shade."
-description: "Indian Pariah Dog (puppy), litter resting in the shade. Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
+description: "Indian Pariah Dog (puppy): Puppy on duty while the adults nap. Street puppies grow up fast and face a tough world of traffic, disease and cold nights"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Painted Stork, pair feeding"
+title: "Stork drama at the buffet"
 date: 2025-02-18
 location: "India"
 species: "Painted Stork (Mycteria leucocephala)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Painted Stork (Mycteria leucocephala), pair feeding."
-description: "Painted Stork, pair feeding. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction of a second"
+description: "Painted Stork: Stork drama at the buffet. Painted Storks feed by touch, sweeping a half-open bill through the water and snapping it shut on fish in a fraction"
 categories: ["Birds"]
 animals: ["Painted Stork"]
 places: ["India"]

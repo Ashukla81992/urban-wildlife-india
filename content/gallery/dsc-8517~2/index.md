@@ -1,5 +1,5 @@
 ---
-title: "Striated Heron on water hyacinth"
+title: "Striated heron in the weeds"
 date: 2020-01-01
 location: "India"
 species: "Striated Heron (Butorides striata)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Striated Heron (Butorides striata), on water hyacinth."
-description: "Striated Heron on water hyacinth. A small, crouching heron that hunts from low perches right at the waterline, sometimes even dropping bait to lure fish"
+description: "Striated Heron: Striated heron in the weeds. A small, crouching heron that hunts from low perches right at the waterline, sometimes even dropping bait to lure"
 categories: ["Birds"]
 animals: ["Striated Heron"]
 places: ["India"]
@@ -23,6 +23,6 @@ A small, crouching heron that hunts from low perches right at the waterline, som
 
 Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

@@ -1,5 +1,5 @@
 ---
-title: "Black-crowned Night Heron preening on a railing"
+title: "Standing very straight for the class photo"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Black-crowned Night Heron (Nycticorax nycticorax)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Black-crowned Night Heron (Nycticorax nycticorax), preening on a railing."
-description: "Black-crowned Night Heron preening on a railing. Night herons roost quietly in dense trees through the day and leave to feed at dusk, which is why so few peop"
+description: "Black-crowned Night Heron: Standing very straight for the class photo. Night herons roost quietly in dense trees through the day and leave to feed at dusk, wh"
 categories: ["Birds"]
 animals: ["Black-crowned Night Heron"]
 places: ["Bengaluru"]

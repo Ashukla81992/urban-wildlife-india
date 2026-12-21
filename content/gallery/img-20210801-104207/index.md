@@ -1,27 +1,27 @@
 ---
-title: "Rhinoceros Beetle on a street lamp"
+title: "Two ibises on a lamp post, discussing the weather"
 date: 2021-08-01
 location: "India"
-species: "Rhinoceros Beetle (Oryctes rhinoceros)"
-common_name: "Rhinoceros Beetle"
-scientific_name: "Oryctes rhinoceros"
+species: "Red-naped Ibis (Pseudibis papillosa)"
+common_name: "Red-naped Ibis"
+scientific_name: "Pseudibis papillosa"
 camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO160"
-caption: "Rhinoceros Beetle (Oryctes rhinoceros), on a street lamp."
-description: "Rhinoceros Beetle on a street lamp. A heavy, armoured beetle drawn to street lights at night"
-categories: ["Insects & Spiders"]
-animals: ["Rhinoceros Beetle"]
+caption: "Red-naped Ibis (Pseudibis papillosa), a pair on a street lamp."
+description: "Red-naped Ibis: Two ibises on a lamp post, discussing the weather. A dark ibis with a red patch on the back of its head, often seen in pairs on fields, lake e"
+categories: ["Birds"]
+animals: ["Red-naped Ibis"]
 places: ["India"]
-colours: ["black", "brown"]
-species_code: "RNI"
+colours: ["black", "red"]
+species_code: "RNIBIS"
 draft: false
 ---
-Sometimes the best encounters are the unplanned ones: a Rhinoceros Beetle on a street lamp.
+A pair on a street lamp: a Red-naped Ibis, photographed as I found it.
 
-A heavy, armoured beetle drawn to street lights at night. The horn is used by males to wrestle rivals.
+A dark ibis with a red patch on the back of its head, often seen in pairs on fields, lake edges and, in cities, on lamp posts and pylons.
 
-A macro lens turns a balcony or a garden bed into a whole new world of colour and detail.
+Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
 Photographed in India, August 2021.
 

@@ -1,5 +1,5 @@
 ---
-title: "Common Tailorbird"
+title: "Tailorbird with a mouthful"
 date: 2020-08-24
 location: "India"
 species: "Common Tailorbird (Orthotomus sutorius)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1600"
 caption: "Common Tailorbird (Orthotomus sutorius)."
-description: "Common Tailorbird. The tailorbird literally stitches leaves together with spider silk and plant fibre to make its nest"
+description: "Common Tailorbird: Tailorbird with a mouthful. The tailorbird literally stitches leaves together with spider silk and plant fibre to make its nest"
 categories: ["Birds"]
 animals: ["Common Tailorbird"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "House Crow"
+title: "Crow and pigeon, frenemies"
 date: 2020-01-01
 location: "India"
 species: "House Crow (Corvus splendens)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "House Crow (Corvus splendens)."
-description: "House Crow. Clever, bold and endlessly curious, the House Crow is the true city bird of India"
+description: "House Crow: Crow and pigeon, frenemies. Clever, bold and endlessly curious, the House Crow is the true city bird of India"
 categories: ["Birds"]
 animals: ["House Crow"]
 places: ["India"]
@@ -23,6 +23,6 @@ Clever, bold and endlessly curious, the House Crow is the true city bird of Indi
 
 Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

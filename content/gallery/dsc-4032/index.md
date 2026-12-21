@@ -1,5 +1,5 @@
 ---
-title: "Indian Flying Fox"
+title: "Hanging out, literally"
 date: 2020-09-01
 location: "India"
 species: "Indian Flying Fox (Pteropus giganteus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO720"
 caption: "Indian Flying Fox (Pteropus giganteus)."
-description: "Indian Flying Fox. One of the largest bats in the world, roosting by day in big colonies in old city trees and flying out at dusk to feed on fruit."
+description: "Indian Flying Fox: Hanging out, literally. One of the largest bats in the world, roosting by day in big colonies in old city trees and flying out at dusk to f"
 categories: ["Mammals"]
 animals: ["Indian Flying Fox"]
 places: ["India"]

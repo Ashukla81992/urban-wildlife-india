@@ -1,5 +1,5 @@
 ---
-title: "Indian Palm Squirrel gathering nest material"
+title: "Caught nibbling, pretending I wasn't"
 date: 2024-11-20
 location: "Kannamangala Lake, Bengaluru"
 species: "Indian Palm Squirrel (Funambulus palmarum)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Palm Squirrel (Funambulus palmarum), gathering nest material."
-description: "Indian Palm Squirrel gathering nest material. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
+description: "Indian Palm Squirrel: Caught nibbling, pretending I wasn't. Legend says the three stripes on this squirrel's back were drawn by Lord Rama's fingers"
 categories: ["Mammals"]
 animals: ["Indian Palm Squirrel"]
 places: ["Bengaluru"]

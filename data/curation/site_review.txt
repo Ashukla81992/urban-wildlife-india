@@ -115,8 +115,8 @@ dsc-7928|EMU|
 dsc-7930|EMU|portrait
 dsc-7931|EMU|
 dsc-8463|LC|drying wings on water hyacinth
-dsc-8522|CATTLE|
-dsc-8523|CATTLE|
+dsc-8522|CATTLEEGRET|stretching by the road
+dsc-8523|CATTLEEGRET|by the road
 dsc-8595|BURST:SHIKRA|at night
 dsc-8596|BURST:SHIKRA|at night
 dsc-8597|BURST:SHIKRA|at night
@@ -441,7 +441,7 @@ img-20210719-060512|SKIP
 img-20210722-090601|SNAIL|
 img-20210801-104052|BURST:RNI|
 img-20210801-104154|BURST:RNI|
-img-20210801-104207|RNI|on a street lamp
+img-20210801-104207|RNIBIS|a pair on a street lamp
 img-20210816-101248|SKIP
 img-20210925-162025|DOVECHICK|
 img-20210925-162029|BURST:DOVECHICK|

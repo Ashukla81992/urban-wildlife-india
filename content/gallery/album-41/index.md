@@ -1,5 +1,5 @@
 ---
-title: "Common Mormon (female) on a leaf blade"
+title: "Look at my red dots, please"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Common Mormon (female) (Papilio polytes)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Mormon (female) (Papilio polytes), on a leaf blade."
-description: "Common Mormon (female) on a leaf blade. This female wears the red-spotted 'Common Rose' disguise, borrowing the warning colours of a toxic butterfly."
+description: "Common Mormon (female): Look at my red dots, please. This female wears the red-spotted 'Common Rose' disguise, borrowing the warning colours of a toxic butter"
 categories: ["Insects & Spiders"]
 animals: ["Common Mormon"]
 places: ["Bengaluru"]

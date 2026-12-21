@@ -1,5 +1,5 @@
 ---
-title: "Paper Wasp"
+title: "Paper wasp checking out the green leaves"
 date: 2020-11-10
 location: "India"
 species: "Paper Wasp (Polistes sp.)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Paper Wasp (Polistes sp.)."
-description: "Paper Wasp. Paper wasps chew wood fibre into paper to build their open-celled nests"
+description: "Paper Wasp: Paper wasp checking out the green leaves. Paper wasps chew wood fibre into paper to build their open-celled nests"
 categories: ["Insects & Spiders"]
 animals: ["Paper Wasp"]
 places: ["India"]

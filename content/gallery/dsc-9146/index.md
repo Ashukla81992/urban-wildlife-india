@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Keeled Grass Skink (Eutropis sp.)."
-description: "Keeled Grass Skink. Skinks are smooth, glossy lizards that bask on walls and kerbs before darting into cover"
+description: "Keeled Grass Skink: Keeled Grass Skink. Skinks are smooth, glossy lizards that bask on walls and kerbs before darting into cover"
 categories: ["Reptiles"]
 animals: ["Keeled Grass Skink"]
 places: ["India"]

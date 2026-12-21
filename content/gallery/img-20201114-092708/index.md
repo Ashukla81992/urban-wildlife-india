@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog"
+title: "Puppies settling a dispute"
 date: 2020-11-14
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "ONEPLUS A6010"
 lens: ""
 settings: "ISO100"
 caption: "Indian Pariah Dog (Canis lupus familiaris)."
-description: "Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside people"
+description: "Indian Pariah Dog: Puppies settling a dispute. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living along"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

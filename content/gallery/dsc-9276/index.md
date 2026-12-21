@@ -1,5 +1,5 @@
 ---
-title: "Checkered Keelback swimming"
+title: "Snake in the lake, swimming like a ribbon"
 date: 2024-06-13
 location: "India"
 species: "Checkered Keelback (Fowlea piscator)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO280"
 caption: "Checkered Keelback (Fowlea piscator), swimming."
-description: "Checkered Keelback swimming. A non-venomous water snake that hunts fish and frogs in ponds and lake edges"
+description: "Checkered Keelback: Snake in the lake, swimming like a ribbon. A non-venomous water snake that hunts fish and frogs in ponds and lake edges"
 categories: ["Reptiles"]
 animals: ["Checkered Keelback"]
 places: ["India"]

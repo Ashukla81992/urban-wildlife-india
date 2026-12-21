@@ -1,5 +1,5 @@
 ---
-title: "Nilgai, female at a trough"
+title: "Nose deep in the water trough"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Nilgai (Boselaphus tragocamelus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Nilgai (Boselaphus tragocamelus), female at a trough."
-description: "Nilgai, female at a trough. Asia's largest antelope"
+description: "Nilgai: Nose deep in the water trough. Asia's largest antelope"
 categories: ["Mammals"]
 animals: ["Nilgai"]
 places: ["Bengaluru"]

@@ -1,5 +1,5 @@
 ---
-title: "Little Egret"
+title: "Egret on the hunt"
 date: 2023-06-17
 location: "India"
 species: "Little Egret (Egretta garzetta)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO640"
 caption: "Little Egret (Egretta garzetta)."
-description: "Little Egret. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
+description: "Little Egret: Egret on the hunt. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
 categories: ["Birds"]
 animals: ["Little Egret"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Great Cormorant on driftwood"
+title: "Cormorant drying off, wet suit on"
 date: 2023-06-17
 location: "India"
 species: "Great Cormorant (Phalacrocorax carbo)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO360"
 caption: "Great Cormorant (Phalacrocorax carbo), on driftwood."
-description: "Great Cormorant on driftwood. The largest of our cormorants, with a white cheek patch and a yellow throat"
+description: "Great Cormorant: Cormorant drying off, wet suit on. The largest of our cormorants, with a white cheek patch and a yellow throat"
 categories: ["Birds"]
 animals: ["Great Cormorant"]
 places: ["India"]

@@ -1,5 +1,5 @@
 ---
-title: "Water Lily"
+title: "Water lily, pretty in pink"
 date: 2024-07-06
 location: "India"
 species: "Water Lily (Nymphaea sp.)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Water Lily (Nymphaea sp.)."
-description: "Water Lily. Water lilies shade the water and shelter fish, frogs and dragonfly larvae underneath."
+description: "Water Lily: Water lily, pretty in pink. Water lilies shade the water and shelter fish, frogs and dragonfly larvae underneath."
 categories: ["Plants & Fungi"]
 animals: ["Water Lily"]
 places: ["India"]

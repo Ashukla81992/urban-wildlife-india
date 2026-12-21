@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO200"
 caption: "Little Egret (Egretta garzetta), beside plastic litter."
-description: "Little Egret beside plastic litter. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
+description: "Little Egret: Little Egret beside plastic litter. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
 categories: ["Birds"]
 animals: ["Little Egret"]
 places: ["India"]
 colours: ["white", "black", "yellow"]
 species_code: "LE"
-draft: false
+curated: hidden
+draft: true
 ---
 This Little Egret was beside plastic litter when I raised the camera.
 

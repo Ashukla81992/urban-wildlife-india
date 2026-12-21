@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Little Cormorant (Microcarbo niger)."
-description: "Little Cormorant. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
+description: "Little Cormorant: Little Cormorant. The Little Cormorant is the common black water bird of Indian ponds and city lakes"
 categories: ["Birds"]
 animals: ["Little Cormorant"]
 places: ["India"]
@@ -24,6 +24,6 @@ The Little Cormorant is the common black water bird of Indian ponds and city lak
 
 Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

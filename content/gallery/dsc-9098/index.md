@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Babbler (Argya sp.), on a rock with a squirrel."
-description: "Babbler on a rock with a squirrel. Babblers live in tight family groups, the 'seven sisters' of Indian folklore, and almost never travel alone"
+description: "Babbler: Babbler on a rock with a squirrel. Babblers live in tight family groups, the 'seven sisters' of Indian folklore, and almost never travel alone"
 categories: ["Birds"]
 animals: ["Babbler"]
 places: ["India"]

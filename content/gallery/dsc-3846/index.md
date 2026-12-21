@@ -9,13 +9,14 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Shikra (Accipiter badius), in a neem tree."
-description: "Shikra in a neem tree. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
+description: "Shikra: Shikra in a neem tree. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
 categories: ["Birds"]
 animals: ["Shikra"]
 places: ["India"]
 colours: ["grey", "white", "orange"]
 species_code: "SHIKRA"
-draft: false
+curated: hidden
+draft: true
 ---
 I spent a while watching this Shikra in a neem tree.
 

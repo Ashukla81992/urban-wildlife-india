@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO640"
 caption: "Domestic Chicken (Gallus gallus domesticus)."
-description: "Domestic Chicken. Backyard hens forage under hedges much as their wild ancestor, the Red Junglefowl, still does in Indian forests."
+description: "Domestic Chicken: Domestic Chicken. Backyard hens forage under hedges much as their wild ancestor, the Red Junglefowl, still does in Indian forests."
 categories: ["Birds"]
 animals: ["Domestic Chicken"]
 places: ["India"]

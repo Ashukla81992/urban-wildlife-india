@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Himalayan Bluetail (Tarsiger rufilatus)."
-description: "Himalayan Bluetail. A small chat of the Himalayan forests: the male is deep blue with orange flanks"
+description: "Himalayan Bluetail: Himalayan Bluetail. A small chat of the Himalayan forests: the male is deep blue with orange flanks"
 categories: ["Birds"]
 animals: ["Himalayan Bluetail"]
 places: ["India"]

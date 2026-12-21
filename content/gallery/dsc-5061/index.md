@@ -1,5 +1,5 @@
 ---
-title: "Purple Sunbird (female)"
+title: "Hanging around the garden wire"
 date: 2021-04-03
 location: "India"
 species: "Purple Sunbird (female) (Cinnyris asiaticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Purple Sunbird (female) (Cinnyris asiaticus)."
-description: "Purple Sunbird (female). The female sunbird is olive above and pale yellow below"
+description: "Purple Sunbird (female): Hanging around the garden wire. The female sunbird is olive above and pale yellow below"
 categories: ["Birds"]
 animals: ["Purple Sunbird"]
 places: ["India"]

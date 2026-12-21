@@ -1,5 +1,5 @@
 ---
-title: "Common Myna at a water bowl"
+title: "Myna gossip circle"
 date: 2024-03-21
 location: "India"
 species: "Common Myna (Acridotheres tristis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Common Myna (Acridotheres tristis), at a water bowl."
-description: "Common Myna at a water bowl. The yellow eye patch and white wing flashes of the Common Myna are a familiar part of Indian streets"
+description: "Common Myna: Myna gossip circle. The yellow eye patch and white wing flashes of the Common Myna are a familiar part of Indian streets"
 categories: ["Birds"]
 animals: ["Common Myna"]
 places: ["India"]

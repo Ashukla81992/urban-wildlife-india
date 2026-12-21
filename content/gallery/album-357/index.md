@@ -1,5 +1,5 @@
 ---
-title: "Asian Koel, female in a neem tree"
+title: "The spotty one the crows raised"
 date: 2020-06-25
 location: "India"
 species: "Asian Koel (Eudynamys scolopaceus)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Asian Koel (Eudynamys scolopaceus), female in a neem tree."
-description: "Asian Koel, female in a neem tree. The koel's rising call announces summer across India"
+description: "Asian Koel: The spotty one the crows raised. The koel's rising call announces summer across India"
 categories: ["Birds"]
 animals: ["Asian Koel"]
 places: ["India"]

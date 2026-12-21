@@ -1,5 +1,5 @@
 ---
-title: "Little Grebe feeding its chicks"
+title: "Family swim, nobody splashing"
 date: 2024-10-07
 location: "Kannamangala Lake, Bengaluru"
 species: "Little Grebe (Tachybaptus ruficollis)"
@@ -9,13 +9,15 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Little Grebe (Tachybaptus ruficollis), feeding its chicks."
-description: "Little Grebe feeding its chicks. The Little Grebe, or dabchick, is a tiny diving bird that bobs like a cork and disappears the instant it feels watched"
+description: "Little Grebe: Family swim, nobody splashing. The Little Grebe, or dabchick, is a tiny diving bird that bobs like a cork and disappears the instant it feels wa"
 categories: ["Birds"]
 animals: ["Little Grebe"]
 places: ["Bengaluru"]
 colours: ["brown", "black"]
 species_code: "GREBE"
 source_album: "Kannamangala Lake"
+featured: true
+featured_order: 7
 draft: false
 ---
 Sometimes the best encounters are the unplanned ones: a Little Grebe feeding its chicks.

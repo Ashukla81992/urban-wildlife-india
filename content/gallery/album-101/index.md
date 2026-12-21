@@ -1,5 +1,5 @@
 ---
-title: "Bengal Tiger resting"
+title: "Do not disturb, I'm digesting"
 date: 2023-03-26
 location: "Bannerghatta Biological Park, Bengaluru"
 species: "Bengal Tiger (Panthera tigris tigris)"
@@ -9,13 +9,15 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Bengal Tiger (Panthera tigris tigris), resting."
-description: "Bengal Tiger resting. Every tiger I see stops my breath for a moment"
+description: "Bengal Tiger: Do not disturb, I'm digesting. Every tiger I see stops my breath for a moment"
 categories: ["Mammals"]
 animals: ["Bengal Tiger"]
 places: ["Bengaluru"]
 colours: ["orange", "black", "white"]
 species_code: "TIGER"
 source_album: "Benarghatta"
+featured: true
+featured_order: 13
 draft: false
 ---
 This Bengal Tiger was resting when I raised the camera.

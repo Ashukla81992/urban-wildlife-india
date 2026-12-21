@@ -1,5 +1,5 @@
 ---
-title: "Domestic Duck, Khaki Campbell ducks paddling"
+title: "Three ducks walk into a pond"
 date: 2024-09-08
 location: "India"
 species: "Domestic Duck (Anas platyrhynchos domesticus)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "Domestic Duck (Anas platyrhynchos domesticus), Khaki Campbell ducks paddling."
-description: "Domestic Duck, Khaki Campbell ducks paddling. Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wild relatives."
+description: "Domestic Duck: Three ducks walk into a pond. Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wild relatives."
 categories: ["Birds"]
 animals: ["Domestic Duck"]
 places: ["India"]

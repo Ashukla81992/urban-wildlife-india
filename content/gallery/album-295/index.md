@@ -1,5 +1,5 @@
 ---
-title: "Little Grebe, chick"
+title: "Tiny submarine, now surfacing"
 date: 2024-10-07
 location: "Kannamangala Lake, Bengaluru"
 species: "Little Grebe (Tachybaptus ruficollis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Little Grebe (Tachybaptus ruficollis), chick."
-description: "Little Grebe, chick. The Little Grebe, or dabchick, is a tiny diving bird that bobs like a cork and disappears the instant it feels watched"
+description: "Little Grebe: Tiny submarine, now surfacing. The Little Grebe, or dabchick, is a tiny diving bird that bobs like a cork and disappears the instant it feels wa"
 categories: ["Birds"]
 animals: ["Little Grebe"]
 places: ["Bengaluru"]

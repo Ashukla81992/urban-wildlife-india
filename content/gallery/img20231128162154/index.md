@@ -1,5 +1,5 @@
 ---
-title: "Indian Pariah Dog"
+title: "Puppy pile, the yin and yang edition"
 date: 2023-11-28
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,7 +9,7 @@ camera: "OnePlus 11R 5G"
 lens: ""
 settings: "ISO50"
 caption: "Indian Pariah Dog (Canis lupus familiaris)."
-description: "Indian Pariah Dog. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of living alongside people"
+description: "Indian Pariah Dog: Puppy pile, the yin and yang edition. The Indian pariah dog is one of the oldest dog types in the world, shaped by thousands of years of li"
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]

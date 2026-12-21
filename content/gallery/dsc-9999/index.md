@@ -1,5 +1,5 @@
 ---
-title: "Orb-weaver Spider on a single thread"
+title: "Pink spider in mid-air"
 date: 2024-08-15
 location: "India"
 species: "Orb-weaver Spider (Araneidae)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO1400"
 caption: "Orb-weaver Spider (Araneidae), on a single thread."
-description: "Orb-weaver Spider on a single thread. Orb-weavers rebuild their webs almost every day, recycling the old silk by eating it."
+description: "Orb-weaver Spider: Pink spider in mid-air. Orb-weavers rebuild their webs almost every day, recycling the old silk by eating it."
 categories: ["Insects & Spiders"]
 animals: ["Orb-weaver Spider"]
 places: ["India"]

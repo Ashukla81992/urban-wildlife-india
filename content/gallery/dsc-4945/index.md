@@ -1,5 +1,5 @@
 ---
-title: "Mallard"
+title: "Duck behind the fence, plotting escape"
 date: 2021-03-13
 location: "Western Himalaya, India"
 species: "Mallard (Anas platyrhynchos)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
 caption: "Mallard (Anas platyrhynchos)."
-description: "Mallard. The wild ancestor of most farmyard ducks"
+description: "Mallard: Duck behind the fence, plotting escape. The wild ancestor of most farmyard ducks"
 categories: ["Birds"]
 animals: ["Mallard"]
 places: ["India"]

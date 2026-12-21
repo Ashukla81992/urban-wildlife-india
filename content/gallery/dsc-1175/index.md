@@ -1,5 +1,5 @@
 ---
-title: "Asian Openbill, pair on a mudbank"
+title: "Two openbills, one island"
 date: 2025-02-18
 location: "India"
 species: "Asian Openbill (Anastomus oscitans)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Asian Openbill (Anastomus oscitans), pair on a mudbank."
-description: "Asian Openbill, pair on a mudbank. The gap between the two halves of its bill is no accident: it is a tool for holding apple snails while the tip snips them o"
+description: "Asian Openbill: Two openbills, one island. The gap between the two halves of its bill is no accident: it is a tool for holding apple snails while the tip snip"
 categories: ["Birds"]
 animals: ["Asian Openbill"]
 places: ["India"]

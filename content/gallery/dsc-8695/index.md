@@ -1,5 +1,5 @@
 ---
-title: "Spotted Deer (Chital), herd in a forest glade"
+title: "Deer committee, no agenda"
 date: 2023-12-14
 location: "India"
 species: "Spotted Deer (Chital) (Axis axis)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO250"
 caption: "Spotted Deer (Chital) (Axis axis), herd in a forest glade."
-description: "Spotted Deer (Chital), herd in a forest glade. Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled ligh"
+description: "Spotted Deer (Chital): Deer committee, no agenda. Chital are the most common deer of Indian forests, and their white spots break up their outline in dappled l"
 categories: ["Mammals"]
 animals: ["Spotted Deer"]
 places: ["India"]

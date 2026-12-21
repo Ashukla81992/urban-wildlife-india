@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Buff-striped Keelback (Amphiesma stolatum)."
-description: "Buff-striped Keelback. A small, gentle, non-venomous snake of wet grass and paddy fields."
+description: "Buff-striped Keelback: Buff-striped Keelback. A small, gentle, non-venomous snake of wet grass and paddy fields."
 categories: ["Reptiles"]
 animals: ["Buff-striped Keelback"]
 places: ["India"]

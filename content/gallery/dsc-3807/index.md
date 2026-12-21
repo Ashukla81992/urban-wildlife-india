@@ -1,5 +1,5 @@
 ---
-title: "Wandering Glider on a reed stem"
+title: "Golden wings on the green stem"
 date: 2020-08-16
 location: "India"
 species: "Wandering Glider (Pantala flavescens)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO100"
 caption: "Wandering Glider (Pantala flavescens), on a reed stem."
-description: "Wandering Glider on a reed stem. This small dragonfly makes one of the longest insect migrations on earth, crossing the Indian Ocean between India and Africa "
+description: "Wandering Glider: Golden wings on the green stem. This small dragonfly makes one of the longest insect migrations on earth, crossing the Indian Ocean between "
 categories: ["Insects & Spiders"]
 animals: ["Wandering Glider"]
 places: ["India"]

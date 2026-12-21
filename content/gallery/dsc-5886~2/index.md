@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Common Mormon (Papilio polytes)."
-description: "Common Mormon. Some female Common Mormons mimic the poisonous Common Rose so that birds leave them alone"
+description: "Common Mormon: Common Mormon. Some female Common Mormons mimic the poisonous Common Rose so that birds leave them alone"
 categories: ["Insects & Spiders"]
 animals: ["Common Mormon"]
 places: ["India"]
@@ -24,6 +24,6 @@ Some female Common Mormons mimic the poisonous Common Rose so that birds leave t
 
 A macro lens turns a balcony or a garden bed into a whole new world of colour and detail.
 
-Photographed in India.
+Photographed in India, January 2020.
 
 I kept my distance, used a long lens and moved on before it showed any sign of stress.

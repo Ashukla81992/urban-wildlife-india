@@ -1,5 +1,5 @@
 ---
-title: "Little Egret beside plastic litter"
+title: "Egret on the green carpet, strutting"
 date: 2024-05-23
 location: "India"
 species: "Little Egret (Egretta garzetta)"
@@ -9,7 +9,7 @@ camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO400"
 caption: "Little Egret (Egretta garzetta), beside plastic litter."
-description: "Little Egret beside plastic litter. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
+description: "Little Egret: Egret on the green carpet, strutting. Black legs, yellow feet: the Little Egret's 'golden slippers' give it away"
 categories: ["Birds"]
 animals: ["Little Egret"]
 places: ["India"]
