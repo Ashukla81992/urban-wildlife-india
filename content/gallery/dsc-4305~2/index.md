@@ -1,15 +1,28 @@
 ---
-title: Purple Sunbird
-date: 
-location: India
-species: Purple Sunbird (Cinnyris asiaticus)
-camera: 
-lens: 
-settings: 
-caption: Purple Sunbird in urban India.
-categories: ["birds"]
+title: "Purple Sunbird (male)"
+date: 2020-01-01
+location: "India"
+species: "Purple Sunbird (male) (Cinnyris asiaticus)"
+common_name: "Purple Sunbird (male)"
+scientific_name: "Cinnyris asiaticus"
+camera: ""
+lens: ""
+settings: ""
+caption: "Purple Sunbird (male) (Cinnyris asiaticus)."
+description: "Purple Sunbird (male). In breeding plumage the male Purple Sunbird is glossy purple-black and shines like oil in the sun"
+categories: ["Birds"]
+animals: ["Purple Sunbird"]
+places: ["India"]
+colours: ["purple", "black", "blue"]
+species_code: "SUNBIRDM"
 draft: false
-tags: ["sunbird"]
-description: 
 ---
-<!-- Add your story / observation notes here -->
+I spent a while watching this Purple Sunbird (male) before taking a single frame.
+
+In breeding plumage the male Purple Sunbird is glossy purple-black and shines like oil in the sun. Sunbirds are vital pollinators of garden flowers, sipping nectar with their curved bills.
+
+Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
+
+Photographed in India.
+
+If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="page-hero compact">
+  <p class="eyebrow">Browse</p>
+  <h1 class="display">{{ if eq .Data.Plural "animals" }}Species{{ else }}{{ .Title }}{{ end }}</h1>
+  <p class="lede">{{ len .Data.Terms }} {{ if eq .Data.Plural "animals" }}species and subjects{{ else }}{{ lower .Title }}{{ end }} in the collection.</p>
+</section>
+<div class="term-grid">
+  {{ $sorted := .Data.Terms.Alphabetical }}
+  {{ if ne .Data.Plural "animals" }}{{ $sorted = .Data.Terms.ByCount }}{{ end }}
+  {{ range $sorted }}
+    {{ $cover := "" }}{{ $sci := "" }}
+    {{ range first 1 .Pages }}{{ $sci = .Params.scientific_name }}{{ with .Resources.GetMatch "cover.*" }}{{ $cover = (.Fill "600x420 webp q74 Smart").RelPermalink }}{{ end }}{{ end }}
+    <a class="term-card" href="{{ .Page.RelPermalink }}">
+      <span class="term-img" style="background-image:url('{{ $cover }}')"></span>
+      <span class="img-shield" aria-hidden="true"></span>
+      <span class="term-label"><strong>{{ .Page.Title }}</strong>{{ if and $sci (eq $.Data.Plural "animals") }}<em>{{ $sci }}</em>{{ end }}<small>{{ .Count }} photo{{ if ne .Count 1 }}s{{ end }}</small></span>
+    </a>
+  {{ end }}
+</div>
+{{ end }}

@@ -1,17 +1,28 @@
 ---
-title: Rufous Treepie
+title: "Rufous Treepie"
 date: 2024-06-28
-location: India
-species: Rufous Treepie (Dendrocitta vagabunda)
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO560
-caption: Rufous Treepie in urban India.
-categories: ["birds"]
-tags: ["treepie", "dendrocitta"]
-description: 
+location: "India"
+species: "Rufous Treepie (Dendrocitta vagabunda)"
+common_name: "Rufous Treepie"
+scientific_name: "Dendrocitta vagabunda"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO560"
+caption: "Rufous Treepie (Dendrocitta vagabunda)."
+description: "Rufous Treepie. A long-tailed member of the crow family with a musical call, often raiding fruiting trees in gardens."
+categories: ["Birds"]
+animals: ["Rufous Treepie"]
+places: ["India"]
+colours: ["brown", "black", "grey"]
+species_code: "TREEPIE"
 draft: false
 ---
-The Rufous Treepie is the louder, more colourful cousin of the house crow — a corvid with a long graduated tail, rich rufous-brown body, and a vocabulary that extends from liquid melodious calls to harsh alarm notes. It is a bold, intelligent bird, equally at home stealing food from a kitchen windowsill as it is foraging in the forest canopy.
+I found this Rufous Treepie going about its day, unbothered by the city around it.
 
-This individual seemed unconcerned by the camera, turning its head to show the clean boundary between the slate-grey hood and warm chestnut body — a bird that is genuinely beautiful at close range, something its rowdy personality tends to obscure.
+A long-tailed member of the crow family with a musical call, often raiding fruiting trees in gardens.
+
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
+
+Photographed in India, June 2024.
+
+If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

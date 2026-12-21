@@ -1,0 +1,34 @@
+{{/* Filter bar for the gallery: search, animal group, colour, place */}}
+<div class="filterbar" id="filterbar">
+  <div class="fb-row">
+    <label class="fb-search">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
+      <input type="search" id="fb-q" placeholder="Search a bird, animal, place…" autocomplete="off" list="fb-species">
+      <datalist id="fb-species">{{ range .Site.Taxonomies.animals.Alphabetical }}<option value="{{ .Page.Title }}">{{ end }}</datalist>
+    </label>
+    <select id="fb-place" aria-label="Place">
+      <option value="">All places</option>
+      {{ range .Site.Taxonomies.places.ByCount }}<option value="{{ .Page.Title | urlize }}">{{ .Page.Title }} ({{ .Count }})</option>{{ end }}
+    </select>
+    <select id="fb-sort" aria-label="Sort">
+      <option value="new">Newest first</option>
+      <option value="old">Oldest first</option>
+      <option value="az">Species A–Z</option>
+      <option value="shuffle">Surprise me</option>
+    </select>
+  </div>
+  <div class="fb-row chips" role="group" aria-label="Animal group">
+    <button class="chip active" data-group="">All</button>
+    {{ range .Site.Taxonomies.categories.ByCount }}
+      <button class="chip" data-group="{{ .Page.Title | urlize }}">{{ .Page.Title }} <span>{{ .Count }}</span></button>
+    {{ end }}
+  </div>
+  <div class="fb-row swatches" role="group" aria-label="Colour">
+    <span class="fb-label">Colour</span>
+    {{ range .Site.Taxonomies.colours.ByCount }}
+      <button class="swatch c-{{ .Name }}" data-colour="{{ .Name }}" title="{{ .Name | title }} ({{ .Count }})" aria-label="{{ .Name }}"></button>
+    {{ end }}
+    <button class="fb-clear" id="fb-clear" hidden>Clear filters ✕</button>
+    <span class="fb-count" id="fb-count"></span>
+  </div>
+</div>

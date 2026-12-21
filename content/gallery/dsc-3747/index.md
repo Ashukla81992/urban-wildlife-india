@@ -1,17 +1,28 @@
 ---
-title: Tailorbird Chick
+title: "Common Tailorbird (chick)"
 date: 2024-07-08
-location: India
-species: Common Tailorbird chick (Orthotomus sutorius)
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO2200
-caption: Common Tailorbird chick in urban India.
-categories: ["birds"]
-tags: ["tailorbird", "chick"]
-description: 
+location: "India"
+species: "Common Tailorbird (chick) (Orthotomus sutorius)"
+common_name: "Common Tailorbird (chick)"
+scientific_name: "Orthotomus sutorius"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO2200"
+caption: "Common Tailorbird (chick) (Orthotomus sutorius)."
+description: "Common Tailorbird (chick). Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their parents"
+categories: ["Birds"]
+animals: ["Common Tailorbird"]
+places: ["India"]
+colours: ["green", "white", "yellow"]
+species_code: "TAILORCHICK"
 draft: false
 ---
-The Common Tailorbird is famous for its extraordinary nest — two large leaves stitched together at the edges with plant fibre to form a cup. This pair of fledglings had recently left that nest and were perched together, still finding their feet and calling insistently for the parents that flitted just out of frame.
+A quiet moment with a Common Tailorbird (chick).
 
-Tailorbirds are one of the most successful urban breeders in India, nesting in garden shrubs, hedges, and even potted plants on balconies. Their loud *tow-tow-tow* call is the soundtrack of every Indian suburb.
+Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their parents. If you find a fledgling like this, the kindest thing is usually to leave it, keep cats away and let the parents return.
+
+Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
+
+Photographed in India, July 2024.
+
+I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

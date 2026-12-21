@@ -1,15 +1,28 @@
 ---
-title: Chital
+title: "Asian Elephant at the forest edge"
 date: 2023-12-14
-location: India
-species: Spotted Deer (Axis axis)
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO400
-caption: Spotted Deer in urban India.
-categories: ["mammals"]
+location: "India"
+species: "Asian Elephant (Elephas maximus)"
+common_name: "Asian Elephant"
+scientific_name: "Elephas maximus"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO400"
+caption: "Asian Elephant (Elephas maximus), at the forest edge."
+description: "Asian Elephant at the forest edge. Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farms"
+categories: ["Mammals"]
+animals: ["Asian Elephant"]
+places: ["India"]
+colours: ["grey", "brown"]
+species_code: "ELEPHANT"
 draft: false
-tags: ["chital"]
-description: 
 ---
-<!-- Add your story / observation notes here -->
+A quiet moment with an Asian Elephant at the forest edge.
+
+Asian elephants are Endangered, and their migration corridors are under heavy pressure from roads and farms. They are gentle until they feel threatened, so I always keep a long lens and a long distance.
+
+Mammals in the city live in the gaps we leave them: old trees, empty plots, lake edges and the kindness of neighbours.
+
+Photographed in India, December 2023.
+
+I kept my distance, used a long lens and moved on before it showed any sign of stress.

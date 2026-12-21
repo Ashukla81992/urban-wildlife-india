@@ -1,17 +1,29 @@
 ---
-title: Shikra Preening
+title: "Shikra"
 date: 2024-06-15
-location: India
-species: Shikra (Accipiter badius)
-camera: 
-lens: 
-settings: 
-caption: Shikra in urban India.
-categories: ["birds", "raptors"]
-tags: ["shikra"]
-description: 
-draft: false
+location: "India"
+species: "Shikra (Accipiter badius)"
+common_name: "Shikra"
+scientific_name: "Accipiter badius"
+camera: ""
+lens: ""
+settings: ""
+caption: "Shikra (Accipiter badius)."
+description: "Shikra. The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover"
+categories: ["Birds"]
+animals: ["Shikra"]
+places: ["India"]
+colours: ["grey", "white", "orange"]
+species_code: "SHIKRA"
+curated: hidden
+draft: true
 ---
-The Shikra is one of India's most common urban raptors — yet most people walk beneath them every day without a second glance. This individual had settled into the dappled shade of a large tree and seemed entirely unbothered, methodically working through its breast feathers with its hooked bill.
+I found this Shikra going about its day, unbothered by the city around it.
 
-The Shikra (*Accipiter badius*) is a small sparrowhawk found across South and Southeast Asia. In cities it preys on sparrows, mynas, and small lizards — a silent, effective hunter that has adapted remarkably well to the urban landscape.
+The Shikra is the small hawk of Indian cities, hunting lizards, sparrows and dragonflies from leafy cover. Its red-orange eye and fine barring on the chest are stunning up close, but it rarely allows that. I never use playback or bait for raptors; patience and a quiet approach are the only tools I use.
+
+Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
+
+Photographed in India, June 2024.
+
+No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

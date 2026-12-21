@@ -1,15 +1,28 @@
 ---
-title: 
+title: "Paper Wasp"
 date: 2020-11-10
-location: 
-species: 
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO280
-caption: 
-categories: []
-draft: true
-tags: []
-description: 
+location: "India"
+species: "Paper Wasp (Polistes sp.)"
+common_name: "Paper Wasp"
+scientific_name: "Polistes sp."
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO280"
+caption: "Paper Wasp (Polistes sp.)."
+description: "Paper Wasp. Paper wasps chew wood fibre into paper to build their open-celled nests"
+categories: ["Insects & Spiders"]
+animals: ["Paper Wasp"]
+places: ["India"]
+colours: ["orange", "brown", "black"]
+species_code: "WASP"
+draft: false
 ---
-<!-- Add your story / observation notes here -->
+This Paper Wasp let me watch for a few minutes from a respectful distance.
+
+Paper wasps chew wood fibre into paper to build their open-celled nests. They hunt caterpillars and are quiet helpers in any vegetable garden.
+
+A macro lens turns a balcony or a garden bed into a whole new world of colour and detail.
+
+Photographed in India, November 2020.
+
+Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

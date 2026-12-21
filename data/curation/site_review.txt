@@ -1,0 +1,726 @@
+dsc-0285|SKIP
+dsc-0289|WTK|silhouette on a wire
+dsc-0290|WTK|silhouette on a wire
+dsc-1159|PS|
+dsc-1161|SKIP
+dsc-1163|PS|with a Grey Heron gliding past
+dsc-1164|GH|in flight over the lake
+dsc-1166|PS|pair foraging
+dsc-1169|AO|preening
+dsc-1171|DRONGO|
+dsc-1172|DRONGO|
+dsc-1173|PS|feeding
+dsc-1175|AO|pair on a mudbank
+dsc-1177|PS|pair feeding
+dsc-1178|PS|pair feeding
+dsc-1180|AO|among water hyacinth
+dsc-1183|AO|in flight
+dsc-1184|AO|in flight
+dsc-1185|SKIP
+dsc-1188|SWAMPHEN|
+dsc-1191|GC|drying wings on rocks
+dsc-1194|GH|in flight
+dsc-1195|GH|in flight
+dsc-1204|BWS|flock in the shallows
+dsc-1207|PS|with an Asian Openbill
+dsc-1209|BK|
+dsc-1211|BK|
+dsc-1217|BK|
+dsc-1219|BK|
+dsc-1224|PS|
+dsc-1228|PS|
+dsc-1231|PS|with a Black-winged Stilt
+dsc-1235|PS|with a Black-winged Stilt
+dsc-1238|PS|as a stilt takes off
+dsc-1239|GH|wading
+dsc-1240|PS|
+dsc-3176~2|LIZARD|
+dsc-3744|SKIP
+dsc-3846(1)|SHIKRA|in a neem tree
+dsc-3847|SHIKRA|in a neem tree
+dsc-3849|SHIKRA|in a neem tree
+dsc-3850|SHIKRA|in a neem tree
+dsc-3892|TAILOR|
+dsc-4258|TREEPIE|
+dsc-4267(1)|DUP
+dsc-4268(1)|DUP
+dsc-4469|WASP|
+dsc-4470|WASP|
+dsc-4471|WASP|
+dsc-4472|WASP|
+dsc-4473|WASP|
+dsc-4475|WASP|
+dsc-4510|PUPPY|
+dsc-4511|PUPPY|
+dsc-4513|JSPIDER|on a marigold
+dsc-4514|JSPIDER|on a marigold
+dsc-4517|JSPIDER|on a marigold
+dsc-4518|DUP
+dsc-4522|POTTER|
+dsc-4523|POTTER|on a marigold
+dsc-4524|POTTER|on a marigold
+dsc-4525|POTTER|
+dsc-4526|POTTER|
+dsc-4527|POTTER|
+dsc-4528|POTTER|
+dsc-4529|POTTER|
+dsc-4543|TAILORCHICK|
+dsc-4547|TAILORCHICK|at a bird feeder
+dsc-4548|TAILORCHICK|at a bird feeder
+dsc-4939|LOW
+dsc-4940|LOW
+dsc-4945|MALLARD|
+dsc-4958|MONAL|
+dsc-4972|BURST:BLUETAIL|
+dsc-4973|BLUETAIL|
+dsc-4974|BURST:BLUETAIL|
+dsc-4981|LOW
+dsc-5061|SUNBIRDF|
+dsc-5246|BURST:SQUIRREL|basking on a wall
+dsc-5247(1)|DUP
+dsc-5249|SQUIRREL|snacking on a biscuit
+dsc-5250|SQUIRREL|snacking on a biscuit
+dsc-5251|SQUIRREL|snacking on a biscuit
+dsc-5255|CK|on a wire
+dsc-5256|SKIP
+dsc-5581|BURST:PEAFOWL|
+dsc-5583|PEAFOWL|on a rooftop wall
+dsc-5584|PEAFOWL|on a rooftop wall
+dsc-5585|PEAFOWL|on a rooftop wall
+dsc-5728|PS|at the nesting colony
+dsc-5730|PELICAN|
+dsc-5731|PELICAN|
+dsc-5733|PELICAN|
+dsc-5734|PELICAN|
+dsc-5737|PS|at the nesting colony
+dsc-5742|PS|at the nesting colony
+dsc-5743|PS|at the nesting colony
+dsc-5744|PS|at the nesting colony
+dsc-5745|PS|colony in the treetops
+dsc-5802|CATFISH|
+dsc-5804|IPH|by the pond edge
+dsc-5881|MORMON|
+dsc-7582|PEKIN|
+dsc-7586|DUP
+dsc-7587|DUP
+dsc-7588|PEKIN|
+dsc-7906|AGAMA|
+dsc-7909|AGAMA|
+dsc-7920|EMU|
+dsc-7921|EMU|
+dsc-7922|EMU|
+dsc-7926|EMU|
+dsc-7927|BURST:EMU|
+dsc-7928|EMU|
+dsc-7930|EMU|portrait
+dsc-7931|EMU|
+dsc-8463|LC|drying wings on water hyacinth
+dsc-8522|CATTLE|
+dsc-8523|CATTLE|
+dsc-8595|BURST:SHIKRA|at night
+dsc-8596|BURST:SHIKRA|at night
+dsc-8597|BURST:SHIKRA|at night
+dsc-8598|BURST:SHIKRA|at night
+dsc-8599|BURST:SHIKRA|at night
+dsc-8601|BURST:SHIKRA|at night
+dsc-8602|BURST:SHIKRA|at night
+dsc-8603|SHIKRA|against festival lights
+dsc-8604|BURST:SHIKRA|against festival lights
+dsc-8606|BURST:SHIKRA|at night
+dsc-8608|BURST:SHIKRA|at night
+dsc-8610|BURST:SHIKRA|at night
+dsc-8611|SHIKRA|portrait at night
+dsc-8615|LC|on a dead tree
+dsc-8623|IPH|on water lettuce
+dsc-8626|GE|on water lettuce
+dsc-8627|KITTEN|
+dsc-8628|KITTEN|
+dsc-8629|KITTEN|four on a bench
+dsc-8631|BURST:KITTEN|
+dsc-8641|SKIMMER|
+dsc-8644|BURST:IBIS|with a Great Egret
+dsc-8646|BURST:IBIS|with a Great Egret
+dsc-8648|BURST:IBIS|with a Great Egret
+dsc-8649|BURST:IBIS|with a Great Egret
+dsc-8650|SKIP
+dsc-8652|GE|
+dsc-8656|ARGIOPE|on a chain-link fence
+dsc-8657|BURST:ARGIOPE|on a chain-link fence
+dsc-8658|ARGIOPE|on a chain-link fence
+dsc-8661|ARGIOPE|web behind a fence
+dsc-8663|BURST:ARGIOPE|web behind a fence
+dsc-8664|BURST:ARGIOPE|web behind a fence
+dsc-8667|BURST:ARGIOPE|
+dsc-8675|DEER|herd at the forest edge
+dsc-8682|DEER|stag grazing
+dsc-8684|ELEPHANT|in morning mist
+dsc-8686|ELEPHANT|in morning mist
+dsc-8693|ELEPHANT|in a forest clearing
+dsc-8696|DEER|resting in a clearing
+dsc-8698|DEER|herd in a clearing
+dsc-8804|BURST:TIT|
+dsc-8805|BURST:TIT|
+dsc-8808|BURST:TIT|on a feeder
+dsc-8809|BURST:TIT|on a feeder
+dsc-8810|BURST:TIT|on a feeder
+dsc-8811|BURST:TIT|on a feeder
+dsc-8812|TIT|on a feeder
+dsc-8813|BURST:TIT|on a feeder
+dsc-8814|BURST:TIT|on a feeder
+dsc-8815|BURST:TIT|on a feeder
+dsc-8816|BURST:TIT|on a feeder
+dsc-8817|BURST:TIT|on a feeder
+dsc-8818|BURST:TIT|on a feeder
+dsc-8819|BURST:TIT|on a feeder
+dsc-8821|BURST:TIT|on a feeder
+dsc-8822|BURST:TIT|on a feeder
+dsc-8856|GAUR|
+dsc-8857|GAUR|
+dsc-8858|BURST:GAUR|
+dsc-8859|BURST:GAUR|
+dsc-8861|BURST:GAUR|
+dsc-8862|GAUR|profile
+dsc-8863|BURST:GAUR|
+dsc-8864|GAUR|
+dsc-8865|GAUR|in the forest
+dsc-8866|GAUR|with a langur nearby
+dsc-8867|BURST:GAUR|
+dsc-8868|GAUR|in the forest
+dsc-8869|BURST:GAUR|
+dsc-8871|IBIS|foraging
+dsc-8872|BURST:IBIS|foraging
+dsc-8873|BURST:IBIS|foraging
+dsc-8874|BURST:IBIS|foraging
+dsc-8876|BURST:IBIS|foraging
+dsc-8877|BURST:IBIS|foraging
+dsc-8878|BURST:IBIS|foraging
+dsc-8880|BURST:IBIS|foraging
+dsc-8881|BURST:IBIS|foraging
+dsc-8882|BURST:IBIS|foraging
+dsc-8884|BURST:IBIS|foraging
+dsc-8885|BURST:IBIS|foraging
+dsc-8886|BURST:IBIS|foraging
+dsc-8888|BURST:IBIS|foraging
+dsc-8889|BURST:IBIS|foraging
+dsc-8891|BURST:IBIS|foraging
+dsc-8892|BURST:IBIS|foraging
+dsc-8894|BURST:IBIS|foraging
+dsc-8895|BURST:IBIS|foraging
+dsc-8879|BURST:IBIS|foraging in the grass
+dsc-8883|BURST:IBIS|foraging in the grass
+dsc-8887|BURST:IBIS|foraging in the grass
+dsc-8890|IBIS|with an Indian Pond Heron
+dsc-8896|IBIS|at the water's edge
+dsc-8933|SKIP
+dsc-8934|SKIP
+dsc-8935|SQUIRREL|among yellow blossoms
+dsc-8936|BURST:SQUIRREL|among yellow blossoms
+dsc-8937|BURST:SQUIRREL|among yellow blossoms
+dsc-8939|HIBISCUS|
+dsc-8940|BURST:HIBISCUS|
+dsc-8941|SKIP
+dsc-8943|TRADESC|
+dsc-8944|BURST:TRADESC|
+dsc-8945|BURST:TRADESC|
+dsc-8946|SKIP
+dsc-8947|LEMON|
+dsc-8948|SKIP
+dsc-8949|TRADESC|bloom close-up
+dsc-8951|SQUIRREL|on a vine
+dsc-8952|BURST:SQUIRREL|on a vine
+dsc-8953|SKIP
+dsc-8955|SKIP
+dsc-8961|SKIP
+dsc-8963|SQUIRREL|in a neem tree
+dsc-8964|BURST:SQUIRREL|in a neem tree
+dsc-8966|SQUIRREL|in a neem tree
+dsc-8967|BURST:SQUIRREL|in a neem tree
+dsc-8968|SQUIRREL|in a neem tree
+dsc-8969|BURST:SQUIRREL|in a neem tree
+dsc-8972|DOVE|
+dsc-8974|DOVE|on a balcony ledge
+dsc-8975|BURST:DOVE|on a balcony ledge
+dsc-8976|BURST:DOVE|
+dsc-8978|SKIP
+dsc-8980|SKIP
+dsc-8981|SKIP
+dsc-8982|SKIP
+dsc-8983|SKIP
+dsc-8986|SUNBIRDM|
+dsc-8987|SUNBIRDF|
+dsc-8989|SUNBIRDF|
+dsc-8991|SQUIRREL|in a neem tree
+dsc-8992|BURST:SQUIRREL|in a neem tree
+dsc-8993|SQUIRREL|peeking from a branch
+dsc-8994|BURST:SQUIRREL|
+dsc-8995|SQUIRREL|in a neem tree
+dsc-8998|ROBINF|on a terrace wall
+dsc-9002|BURST:ROBIN|on a terrace wall
+dsc-9004|BURST:RVB|
+dsc-9005|RVB|with a berry
+dsc-9006|RVB|with a berry
+dsc-9007|BURST:RVB|
+dsc-9008|RVB|dropping its berry
+dsc-9009|BURST:RVB|
+dsc-9010|ROBINF|
+dsc-9011|ROBINF|
+dsc-9018|MYNA|at a water bowl
+dsc-9019|MYNA|at a water bowl
+dsc-9023|RRP|at a feeder
+dsc-9035|BURST:OWLET|
+dsc-9036|BURST:OWLET|
+dsc-9037|BURST:OWLET|
+dsc-9038|OWLET|in a tree hollow
+dsc-9039|BURST:OWLET|
+dsc-9041|SKIP
+dsc-9042|BURST:OWLET|
+dsc-9043|BURST:OWLET|
+dsc-9044|BURST:OWLET|
+dsc-9045|BURST:OWLET|
+dsc-9046|BURST:OWLET|
+dsc-9047|BURST:OWLET|
+dsc-9049|BURST:OWLET|
+dsc-9050|BURST:OWLET|
+dsc-9051|BURST:OWLET|
+dsc-9054|OWLET|staring down the lens
+dsc-9058|OWLET|in golden light
+dsc-9059|BURST:OWLET|
+dsc-9061|BURST:OWLET|
+dsc-9064|BURST:OWLET|
+dsc-9065|OWLET|on a broken stump
+dsc-9066|BURST:GREENPIGEON|
+dsc-9067|GREENPIGEON|
+dsc-9068|BURST:GREENPIGEON|
+dsc-9071|GREENPIGEON|
+dsc-9072|GREENPIGEON|against a blue sky
+dsc-9073|BURST:GREENPIGEON|
+dsc-9074|BURST:WTK|
+dsc-9075|WTK|
+dsc-9076|BURST:WTK|
+dsc-9078|WTK|
+dsc-9079|BURST:WTK|
+dsc-9082|RRP|backlit in the canopy
+dsc-9085|PUPPY|litter resting in the shade
+dsc-9087|SKIP
+dsc-9088|DUP
+dsc-9091|BURST:BABBLER|
+dsc-9092|BURST:BABBLER|
+dsc-9093|BURST:BABBLER|sharing crumbs with a squirrel
+dsc-9094|BURST:BABBLER|
+dsc-9095|BURST:BABBLER|
+dsc-9096|BURST:BABBLER|
+dsc-9097|BABBLER|sharing crumbs with a squirrel
+dsc-9098|BURST:BABBLER|on a rock with a squirrel
+dsc-9099|BURST:BABBLER|
+dsc-9102|PEAHEN|
+dsc-9112|BURST:PEAFOWL|
+dsc-9113|BURST:PEAFOWL|pair in scrub forest
+dsc-9114|BURST:PEAFOWL|
+dsc-9115|BURST:PEAFOWL|
+dsc-9116|PEAFOWL|pair in scrub forest
+dsc-9117|BURST:GBE|
+dsc-9118|GBE|on a bare twig
+dsc-9119|BURST:OWLET|
+dsc-9120|BURST:OWLET|
+dsc-9121|OWLET|pair preening each other
+dsc-9122|BURST:OWLET|
+dsc-9126|BURST:OWLET|pair on a branch
+dsc-9127|BURST:OWLET|
+dsc-9128|BABBLER|at a bird table
+dsc-9138|ZEBU|
+dsc-9139|ZEBU|
+dsc-9129|BURST:SPARROW|female at a birdhouse
+dsc-9131|BURST:SPARROW|female at a birdhouse
+dsc-9132|BURST:SPARROW|at a birdhouse
+dsc-9133|BURST:SPARROW|at a birdhouse
+dsc-9136|SPARROW|female peering from a birdhouse
+dsc-9140|BURST:ZEBU|
+dsc-9141|SKIP
+dsc-9142|SKIP
+dsc-9145|SKINK|on a garden wall
+dsc-9146|BURST:SKINK|
+dsc-9147|SKINK|basking on a ledge
+dsc-9150|BURST:SKINK|
+dsc-9151|SKINK|on a ledge
+dsc-9152|BURST:SKINK|
+dsc-9156|DOMDUCK|family on a shaded pond
+dsc-9158|IPH|hunting from a twig
+dsc-9159|DOMDUCK|ducklings on a green pond
+dsc-9161|BURST:DOMDUCK|
+dsc-9162|DOMDUCK|resting
+dsc-9163|PEKIN|resting
+dsc-9164|BURST:DOMDUCK|
+dsc-9167|FUNGI|
+dsc-9168|SBD|with white ducks
+dsc-9169|BURST:SBD|with white ducks
+dsc-9170|LE|beside plastic litter
+dsc-9171|LE|beside plastic litter
+dsc-9176|PEKIN|
+dsc-9217|MOORHEN|
+dsc-9223|BURST:CK|
+dsc-9225|CK|on a driftwood stump
+dsc-9227|BURST:CK|
+dsc-9230|CK|on a driftwood stump
+dsc-9231|BURST:CK|
+dsc-9234|CK|on a driftwood stump
+dsc-9237|SPITZ|
+dsc-9238|SPITZ|
+dsc-9244|LIME|
+dsc-9251|SKIP
+dsc-9256|COOT|with a Little Grebe
+dsc-9259|SKIP
+dsc-9265|SKIP
+dsc-9268|SKIP
+dsc-9269|SKIP
+dsc-9276|CKEEL|swimming
+dsc-9291|CKEEL|in leaf litter
+dsc-9297|FROGX|
+dsc-9298|FROGX|
+dsc-9312|SKIP
+dsc-9334|MOORHEN|on its nest
+dsc-9336|SWALLOW|
+dsc-9338|SWALLOW|
+dsc-9350|CK|skimming the water
+dsc-9353|CK|
+dsc-9356|CK|on a lakeside kerb
+dsc-9358|CK|in the reeds
+dsc-9392|SKINK|on a painted kerb
+dsc-9394|BURST:SKINK|
+dsc-9447|SKIP
+dsc-9448|PEKIN|swimming
+dsc-9453|SKIP
+dsc-9454|SKIP
+dsc-9472|LC|taking off
+dsc-9475|SBD|on a stump
+dsc-9477|MUSCOVY|
+dsc-9478|SBD|on a stump
+dsc-9481|DOG|
+dsc-9493|BRAHMINY|
+dsc-9522|SKIP
+dsc-9524|SKIP
+dsc-9533|SKIP
+dsc-9544|LC|on a drowned tree with a coot
+dsc-9557|LC|drying wings on a pole
+dsc-9588|DOG|
+dsc-9589|BURST:DOG|
+dsc-9896|PEKIN|resting
+dsc-9902|SKIP
+dsc-9903|GE|in flight
+dsc-9904|GE|landing
+dsc-9905|SKIP
+dsc-9912|MOORHEN|on its nest
+dsc-9913|SKIP
+dsc-9920|SKIP
+dsc-9922|DRAGONFLY|in flight
+dsc-9923|BURST:DRAGONFLY|
+dsc-9941|LE|roost by the lake
+dsc-9948|BCNH|
+img-20191122-030713-963|BK|
+img-20191122-030947-133|CROW|
+img-20191122-031146-947|SQUIRREL|
+img-20191122-031311-089|MACAQUE|
+img-20191124-135048|SKIP
+img-20191125-104416|SKIP
+img-20191227-152152|LION|
+img-20191227-152154|BURST:LION|
+img-20200503-154559-903|SPARROWM|
+img-20200503-181104-672|GLASSY|
+img-20201013-080317|SKIP
+img-20201121-121049|TAILOR|resting in a rescuer's hand
+img-20210102-162114|PIGEON|
+img-20210313-151205|SKIP
+img-20210619-091439|RRP|
+img-20210619-200636|SKIP
+img-20210619-200657|SKIP
+img-20210619-200703|SKIP
+img-20210619-200706|SKIP
+img-20210619-200714|SKIP
+img-20210619-200759|SKIP
+img-20210619-200801|SKIP
+img-20210719-060512|SKIP
+img-20210722-090601|SNAIL|
+img-20210801-104052|BURST:RNI|
+img-20210801-104154|BURST:RNI|
+img-20210801-104207|RNI|on a street lamp
+img-20210816-101248|SKIP
+img-20210925-162025|DOVECHICK|
+img-20210925-162029|BURST:DOVECHICK|
+img-20210925-171941|LIMECAT|
+img-20210925-171951|BURST:LIMECAT|
+img-20210925-180347|BURST:LIMECAT|
+img-20211016-095041|BURST:ANTLION|
+img-20211016-095050|BURST:ANTLION|
+img-20211016-095056|ANTLION|
+img-20211024-195236|SKIP
+img-20211024-195238|SKIP
+img-20220120-200722|BURST:MANTIS|
+img-20220120-200735-copy|BURST:MANTIS|
+img-20220120-200742|MANTIS|on a night road
+img-20220120-200759|BURST:MANTIS|
+img-20220120-200843|MANTIS|on a twig
+img-20220120-200849|BURST:MANTIS|
+img-20220120-223428|MANTIS|hidden among leaves
+img-20220224-113458|BURST:PUPPY|
+img-20220224-113518-bokeh|PUPPY|asleep on a doormat
+img-20230526-06440309|SKIP
+img20231124151026|SKIP
+img20231124152950|SKIP
+img20231127172609|BURST:PUPPY|
+img20240703091242-01|CK|on a dead tree in the lake
+inshot-20230730-220039893|PEAFOWL|dancing in full display
+inshot-20240212-102406327|DUP
+screenshot-20201111-113741|PUPPY|peeking from a burrow
+a-lazy-hawk-beautifying-himself-(2)-moment|BURST
+dsc-0027|BURST
+dsc-0032|BURST
+dsc-0035|BURST
+dsc-0037|BURST
+dsc-0169|BURST
+dsc-0184|BURST
+dsc-0213|FIX:DOMDUCK|Khaki Campbell ducks paddling
+dsc-0214|BURST
+dsc-0215|FIX:DOMDUCK|Khaki Campbell ducks paddling
+dsc-0217|BURST
+dsc-0218|BURST
+dsc-0219|BURST
+dsc-0221|FIX:LC|taking off from the water
+dsc-0223|BURST
+dsc-0224|BURST
+dsc-0226|BURST
+dsc-0227|BURST
+dsc-0228|BURST
+dsc-0231|BURST
+dsc-0234|BURST
+dsc-0239|BURST
+dsc-0240|BURST
+dsc-0241|BURST
+dsc-0242|BURST
+dsc-0243|BURST
+dsc-0257|BURST
+dsc-0258|BURST
+dsc-0259|BURST
+dsc-0260|BURST
+dsc-0261|BURST
+dsc-0264|BURST
+dsc-0265|BURST
+dsc-0266|BURST
+dsc-0267|BURST
+dsc-0269|BURST
+dsc-0270|BURST
+dsc-0271|BURST
+dsc-0272|BURST
+dsc-0274|BURST
+dsc-0275|BURST
+dsc-0279|BURST
+dsc-0283|BURST
+dsc-0284|BURST
+dsc-0288|BURST
+dsc-0300|BURST
+dsc-0304|BURST
+dsc-0337|BURST
+dsc-0341|BURST
+dsc-0343|BURST
+dsc-0350|BURST
+dsc-0353|BURST
+dsc-0357|BURST
+dsc-0437|BURST
+dsc-0447|BURST
+dsc-0464|BURST
+dsc-0474|BURST
+dsc-0475|BURST
+dsc-1145|FIX:GBE|with a dragonfly catch
+dsc-1149|BURST
+dsc-1153|FIX:BK|banking against a blue sky
+dsc-1165|FIX:PS|pair feeding
+dsc-1199|FIX:PS|
+dsc-1227|FIX:PS|feeding
+dsc-1246|FIX:IGH|on a coconut palm
+dsc-1250|BURST
+dsc-1264|BURST
+dsc-1602|BURST
+dsc-1604|BURST
+dsc-1660|BURST
+dsc-1673|FIX:YBB|
+dsc-3358|BURST
+dsc-3688|BURST
+dsc-3695|BURST
+dsc-3704|BURST
+dsc-3712|BURST
+dsc-3714|BURST
+dsc-3732(1)|BURST
+dsc-3742|BURST
+dsc-3743|BURST
+dsc-3747~2|BURST
+dsc-3773(1)|BURST
+dsc-3775-1|BURST
+dsc-3775|BURST
+dsc-3784|FIX:SNAIL|
+dsc-3807|FIX:GLIDER|on a reed stem
+dsc-3846|FIX:SHIKRA|in a neem tree
+dsc-3855|FIX:SPIDER|
+dsc-3857|BURST
+dsc-3887|FIX:GLIDER|
+dsc-3907|BURST
+dsc-3914|BURST
+dsc-3952|FIX:SUNBIRDM|on a wire
+dsc-3974|FIX:GLIDER|close-up
+dsc-3994|FIX:BABBLER|on a wall
+dsc-4009|FIX:PEAFOWL|in the canopy
+dsc-4030|FIX:PEAFOWL|in the canopy
+dsc-4091|FIX:ROLLER|on a wire
+dsc-4181|FIX:BABBLER|on a terrace
+dsc-4213|BURST
+dsc-4253|FIX:BABBLER|family on a vine
+dsc-4293|FIX:RRP|
+dsc-4446-(2)|FIX:TREEHOPPER|
+dsc-4467|FIX:WASP|
+dsc-4468|BURST
+dsc-4474|FIX:WASP|
+dsc-4505|FIX:DOG|mother and pup at a water bowl
+dsc-4515|FIX:JSPIDER|on a marigold
+dsc-4541|FIX:TAILORCHICK|on the ground
+dsc-4630|FIX:RWB|
+dsc-4630~2|FIX:RWB|close-up
+dsc-4717-(2)|FIX:MOORHEN|
+dsc-4718|BURST
+dsc-4722|BURST
+dsc-4726-(2)|FIX:MOORHEN|on water hyacinth
+dsc-4743-(2)|FIX:LC|on a post
+dsc-4759~2|BURST
+dsc-4774-(2)|FIX:CROW|on a railing
+dsc-4799|BURST
+dsc-4821-(2)|FIX:MALLARD|resting on a Himalayan pond
+dsc-4825|BURST
+dsc-4835|FIX:WHITEWAG|among river stones
+dsc-4877|BURST
+dsc-4956|BURST
+dsc-4968|BURST
+dsc-4971|BURST
+dsc-4990|FIX:AMATA|
+dsc-5060|BURST
+dsc-5245|BURST
+dsc-5292|BURST
+dsc-5293|BURST
+dsc-5294|BURST
+dsc-5295|BURST
+dsc-5295~2|FIX:ROLLER|on a wire
+dsc-5296|BURST
+dsc-5296~2|BURST
+dsc-5621(1)|BURST
+dsc-5787|BURST
+dsc-5850|BURST
+dsc-5886~2|BURST
+dsc-6015|BURST
+dsc-6075|FIX:BARBET|pair in a neem tree
+dsc-6105|BURST
+dsc-6107|BURST
+dsc-7564|FIX:SBD|mother with ducklings
+dsc-7891|FIX:GC|surfacing with a fish
+dsc-8441|FIX:GC|pair on a pole
+dsc-8451~2|FIX:GH|with a pond heron below
+dsc-8451~3|BURST
+dsc-8503~2|BURST
+dsc-8503~4|FIX:CKEEL|with a tilapia catch
+dsc-8517~2|FIX:STRIATED|on water hyacinth
+dsc-8520|BURST
+dsc-8520~2|FIX:ROOSTER|portrait
+dsc-8521~2|FIX:CATTLEEGRET|with a frog catch
+dsc-8593|BURST
+dsc-8594|BURST
+dsc-8607|BURST
+dsc-8636|BURST
+dsc-8637|BURST
+dsc-8639|BURST
+dsc-8647|FIX:IBIS|with a Great Egret
+dsc-8651|BURST
+dsc-8660-copy|BURST
+dsc-8686-copy|FIX:ELEPHANT|at the forest edge
+dsc-8695|FIX:DEER|herd in a forest glade
+dsc-8802|BURST
+dsc-8806|BURST
+dsc-8860|BURST
+dsc-8893|FIX:IBIS|at the water's edge
+dsc-8897|FIX:DRONGOASHY|
+dsc-8929|FIX:SPARROW|at a birdhouse
+dsc-8931|BURST
+dsc-8960|FIX:BWK|on a treetop
+dsc-8970|BURST
+dsc-8987~2|FIX:SUNBIRDF|close-up
+dsc-8988|BURST
+dsc-8999|BURST
+dsc-9000|BURST
+dsc-9088~2|FIX:PEAHEN|in the forest
+dsc-9111|BURST
+dsc-9130|FIX:SPARROW|female at a birdhouse
+dsc-9160|FIX:PEKIN|
+dsc-9182|FIX:SWALLOW|skimming the lake
+dsc-9196|BURST
+dsc-9214|FIX:LC|taking off
+dsc-9280|BURST
+dsc-9281|BURST
+dsc-9282|FIX:SKIP|
+dsc-9285|FIX:RUBYDARTER|
+dsc-9295|BURST
+dsc-9306|FIX:FISHBAIT|
+dsc-9328|FIX:MUSCOVY|close-up
+dsc-9331|BURST
+dsc-9349|BURST
+dsc-9346|BURST
+dsc-9441|BURST
+dsc-9466|BURST
+dsc-9491|BURST
+dsc-9521|BURST
+dsc-9538|BURST
+dsc-9784|FIX:PIPIT|
+dsc-9892|FIX:GREBE|
+dsc-9999|FIX:SPIDERX|on a single thread
+img-1581|BURST
+img-1584-copy|FIX:PEKIN|pair dabbling
+img-1584|BURST
+img-1585|BURST
+img-1586-copy|BURST
+img-1587-copy|BURST
+img-1587|FIX:GC|on driftwood
+img-1586|FIX:GC|on driftwood
+img-1588-copy|FIX:CLUBTAIL|
+img-1591-copy|BURST
+img-1591|BURST
+img-1594|BURST
+img-20201110-193427|BURST
+img-20201111-110616|BURST
+img-20201111-110622|BURST
+img-20201111-110630|BURST
+img-20201111-110634|BURST
+img-20201114-092648|BURST
+img-20201114-092705|BURST
+img-20201114-092706|BURST
+img-20201114-092713|BURST
+img-20201114-092715|BURST
+img-20201114-092822|BURST
+img-20201114-092825|BURST
+img-20210124-111210|BURST
+img-20210313-154235|BURST
+img-20210419-205039|BURST
+img-20210420-102128|BURST
+img20231107204850|BURST
+img20231117173133|BURST
+img20231117173208|BURST
+img20231117173213|BURST
+img20231123194847|BURST
+img20231123194848|BURST
+img20231123194854~2|BURST
+img20231124152952|BURST
+img20231124153000|BURST
+img20231128162152|BURST
+img20231202093905|BURST
+img20231202093912|BURST
+img20231202093913|BURST
+img20231215100635|BURST
+img20231215100635~2|BURST
+img20231215124440|BURST
+img-20171019-081923721|BURST
+img-1592|FIX:CHICKEN|foraging under a hedge
+img20231028094041|FIX:CATERPILLAR|
+img20231107204848|FIX:TASAR|
+img-20201227-195750|FIX:DOG|lounging at night
+dji-fly-536070330-231640-157-1695998873820-photo|LANDSCAPE|from a drone

@@ -1,5 +1,5 @@
 <header class="site-header">
-  <nav class="nav-inner">
+  <nav class="nav-inner" aria-label="Main">
     <a href="{{ .Site.Home.RelPermalink }}" class="site-logo">
       <span class="logo-mark">◈</span>
       <span class="logo-text">{{ .Site.Title }}</span>
@@ -7,6 +7,9 @@
     <ul class="nav-links">
       <li><a href="{{ .Site.Home.RelPermalink }}" {{ if .IsHome }}class="active"{{ end }}>Home</a></li>
       <li><a href="{{ "gallery/" | relURL }}" {{ if eq .Section "gallery" }}class="active"{{ end }}>Gallery</a></li>
+      <li><a href="{{ "animals/" | relURL }}" {{ if eq .Section "animals" }}class="active"{{ end }}>Species</a></li>
+      <li><a href="{{ "places/" | relURL }}" {{ if eq .Section "places" }}class="active"{{ end }}>Places</a></li>
+      <li><a href="{{ "moments/" | relURL }}" {{ if eq .Section "moments" }}class="active"{{ end }}>Animals &amp; Me</a></li>
       <li><a href="{{ "about/" | relURL }}" {{ if and .IsPage (eq .Title "About") }}class="active"{{ end }}>About</a></li>
     </ul>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">

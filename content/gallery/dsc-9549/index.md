@@ -1,15 +1,28 @@
 ---
-title: Pied Kingfisher
+title: "Pied Kingfisher"
 date: 2024-07-02
-location: India
-species: Pied Kingfisher (Ceryle rudis)
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO800
-caption: Pied Kingfisher in urban India.
-categories: ["birds", "waterbirds"]
+location: "India"
+species: "Pied Kingfisher (Ceryle rudis)"
+common_name: "Pied Kingfisher"
+scientific_name: "Ceryle rudis"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO800"
+caption: "Pied Kingfisher (Ceryle rudis)."
+description: "Pied Kingfisher. A black-and-white kingfisher that hovers over open water before plunging, something few kingfishers can do."
+categories: ["Birds"]
+animals: ["Pied Kingfisher"]
+places: ["India"]
+colours: ["black", "white"]
+species_code: "PIEDKF"
 draft: false
-tags: ["kingfisher", "pied kingfisher"]
-description: 
 ---
-<!-- Add your story / observation notes here -->
+I found this Pied Kingfisher going about its day, unbothered by the city around it.
+
+A black-and-white kingfisher that hovers over open water before plunging, something few kingfishers can do.
+
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
+
+Photographed in India, July 2024.
+
+Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

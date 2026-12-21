@@ -1,15 +1,28 @@
 ---
-title: 
+title: "Indian Peafowl on a rooftop wall"
 date: 2021-08-08
-location: 
-species: 
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO2200
-caption: 
-categories: []
-draft: true
-tags: []
-description: 
+location: "India"
+species: "Indian Peafowl (Pavo cristatus)"
+common_name: "Indian Peafowl"
+scientific_name: "Pavo cristatus"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO2200"
+caption: "Indian Peafowl (Pavo cristatus), on a rooftop wall."
+description: "Indian Peafowl on a rooftop wall. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old"
+categories: ["Birds"]
+animals: ["Indian Peafowl"]
+places: ["India"]
+colours: ["blue", "green", "brown"]
+species_code: "PEAFOWL"
+draft: false
 ---
-<!-- Add your story / observation notes here -->
+This Indian Peafowl was on a rooftop wall when I raised the camera.
+
+India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old. Peafowl have moved into many towns and campuses, where they are protected by law and by tradition.
+
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
+
+Photographed in India, August 2021.
+
+I kept my distance, used a long lens and moved on before it showed any sign of stress.

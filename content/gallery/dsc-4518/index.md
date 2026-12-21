@@ -10,6 +10,7 @@ caption:
 categories: []
 tags: []
 description: 
+curated: hidden
 draft: true
 ---
 Jumping spiders are among the most visually acute animals on the planet, with eight eyes arranged to give them near-360° vision — and those two large forward-facing principal eyes that give them their characteristic, almost mammalian expressiveness.

@@ -1,15 +1,28 @@
 ---
-title: 
+title: "Emu, portrait"
 date: 2023-08-12
-location: 
-species: 
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO1100
-caption: 
-categories: []
-draft: true
-tags: []
-description: 
+location: "India"
+species: "Emu (Dromaius novaehollandiae)"
+common_name: "Emu"
+scientific_name: "Dromaius novaehollandiae"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO1100"
+caption: "Emu (Dromaius novaehollandiae), portrait."
+description: "Emu, portrait. The Emu is an Australian bird kept on farms and in parks in India"
+categories: ["Birds"]
+animals: ["Emu"]
+places: ["India"]
+colours: ["brown", "black", "blue"]
+species_code: "EMU"
+draft: false
 ---
-<!-- Add your story / observation notes here -->
+Portrait: an Emu, photographed as I found it.
+
+The Emu is an Australian bird kept on farms and in parks in India. Its shaggy double-shafted feathers and curious stare make it a fun subject, but it is not a wild Indian species.
+
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
+
+Photographed in India, August 2023.
+
+Zoo animals are ambassadors for their wild relatives; I hope this picture makes someone care about the forests they come from.

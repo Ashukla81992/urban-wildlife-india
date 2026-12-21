@@ -1,0 +1,21 @@
+{{ define "main" }}
+<section class="page-hero compact">
+  <p class="eyebrow">Behind the lens</p>
+  <h1 class="display">Animals &amp; Me</h1>
+  <div class="lede">{{ .Content }}</div>
+</section>
+<div class="bento moments" id="moments-gallery">
+  {{ range .Pages.ByDate.Reverse }}
+    {{ $p := . }}
+    {{ with .Resources.GetMatch "cover.*" }}
+      {{ $t := .Fit "900x900 webp q78" }}{{ $b := .Fit "1800x1400 webp q82" }}
+      {{ $ratio := div (float .Width) .Height }}
+      <a class="tile {{ if ge $ratio 1.7 }}wide{{ else if le $ratio 0.8 }}tall{{ end }}" href="#" data-bg="{{ $t.RelPermalink }}" data-full="{{ $b.RelPermalink }}" data-title="{{ $p.Title }}" data-caption="{{ $p.Params.caption }}" data-date="{{ $p.Date.Format "January 2006" }}" data-nolink="1">
+        <span class="tile-img" aria-hidden="true"></span><span class="img-shield" aria-hidden="true"></span>
+        <span class="tile-meta"><span class="tile-name">{{ $p.Title }}</span><em class="tile-sci">{{ $p.Date.Format "January 2006" }}</em></span>
+      </a>
+    {{ end }}
+  {{ end }}
+</div>
+{{ partial "lightbox.html" . }}
+{{ end }}

@@ -1,17 +1,28 @@
 ---
-title: Black-winged Kite
+title: "Black-winged Kite"
 date: 2024-11-02
-location: India
-species: Black-winged Kite (Elanus caeruleus)
-camera: 
-lens: 
-settings: 
-caption: Black-winged Kite in urban India.
-categories: ["birds", "raptors"]
-tags: ["kite"]
-description: 
+location: "India"
+species: "Black-winged Kite (Elanus caeruleus)"
+common_name: "Black-winged Kite"
+scientific_name: "Elanus caeruleus"
+camera: ""
+lens: ""
+settings: ""
+caption: "Black-winged Kite (Elanus caeruleus)."
+description: "Black-winged Kite. Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel over open ground"
+categories: ["Birds"]
+animals: ["Black-winged Kite"]
+places: ["India"]
+colours: ["white", "grey", "black"]
+species_code: "BWK"
 draft: false
 ---
-The Black-winged Kite is one of India's most elegant raptors — pearl-white with black 'shoulders' and, most startlingly, blood-red eyes that give it an otherworldly quality. It is more often seen hovering over grassland or perched atop a wire than sitting on the ground, which makes this low-angle frame an unusual and intimate view.
+I found this Black-winged Kite going about its day, unbothered by the city around it.
 
-Found in open country, farmland, and increasingly on urban fringes, it preys mainly on small rodents and large insects, hunting by hovering — a behaviour more typical of kestrels — and then dropping with closed wings.
+Pale grey and white with jet-black shoulders and ruby-red eyes, the Black-winged Kite hovers like a kestrel over open ground. It hunts rodents, which makes it a friend of every farmer and gardener.
+
+Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
+
+Photographed in India, November 2024.
+
+No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

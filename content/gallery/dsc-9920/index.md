@@ -8,6 +8,7 @@ lens: 70-300mm f/4.5-6.3 AF-P VR
 settings: ISO640
 caption: 
 categories: []
+curated: hidden
 draft: true
 tags: []
 description: 

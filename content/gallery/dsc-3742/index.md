@@ -1,15 +1,29 @@
 ---
-title: Tailorbird Chick
+title: "Common Tailorbird (chick)"
 date: 2020-08-03
-location: India
-species: Common Tailorbird chick (Orthotomus sutorius)
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO2000
-caption: Common Tailorbird chick in urban India.
-categories: ["birds"]
-draft: false
-tags: ["tailorbird", "chick"]
-description: 
+location: "India"
+species: "Common Tailorbird (chick) (Orthotomus sutorius)"
+common_name: "Common Tailorbird (chick)"
+scientific_name: "Orthotomus sutorius"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO2000"
+caption: "Common Tailorbird (chick) (Orthotomus sutorius)."
+description: "Common Tailorbird (chick). Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their parents"
+categories: ["Birds"]
+animals: ["Common Tailorbird"]
+places: ["India"]
+colours: ["green", "white", "yellow"]
+species_code: "TAILORCHICK"
+curated: hidden
+draft: true
 ---
-<!-- Add your story / observation notes here -->
+This Common Tailorbird (chick) let me watch for a few minutes from a respectful distance.
+
+Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their parents. If you find a fledgling like this, the kindest thing is usually to leave it, keep cats away and let the parents return.
+
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
+
+Photographed in India, August 2020.
+
+I kept my distance, used a long lens and moved on before it showed any sign of stress.

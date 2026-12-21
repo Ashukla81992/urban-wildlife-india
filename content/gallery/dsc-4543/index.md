@@ -1,17 +1,28 @@
 ---
-title: 
+title: "Common Tailorbird (chick)"
 date: 2024-04-12
-location: 
-species: 
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO400
-caption: 
-categories: []
-tags: []
-description: 
-draft: true
+location: "India"
+species: "Common Tailorbird (chick) (Orthotomus sutorius)"
+common_name: "Common Tailorbird (chick)"
+scientific_name: "Orthotomus sutorius"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO400"
+caption: "Common Tailorbird (chick) (Orthotomus sutorius)."
+description: "Common Tailorbird (chick). Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their parents"
+categories: ["Birds"]
+animals: ["Common Tailorbird"]
+places: ["India"]
+colours: ["green", "white", "yellow"]
+species_code: "TAILORCHICK"
+draft: false
 ---
-If you live in an Indian city and have any green space nearby, you almost certainly share it with Common Tailorbirds. They are remarkable architects — the female stitches large leaves together using plant fibre and spider silk to create a cup-shaped nest, behaviour that gives them their name.
+This Common Tailorbird (chick) let me watch for a few minutes from a respectful distance.
 
-This individual was sunning itself on a balcony railing, plumage puffed up in that round, soft way that small birds adopt when relaxed and warm. The rufous cap, a breeding-season feature in males, catches the light beautifully against the terracotta wall.
+Young tailorbirds leave the nest before they can fly well, and spend a few days on low branches being fed by their parents. If you find a fledgling like this, the kindest thing is usually to leave it, keep cats away and let the parents return.
+
+Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
+
+Photographed in India, April 2024.
+
+Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

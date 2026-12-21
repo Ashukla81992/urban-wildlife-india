@@ -1,15 +1,28 @@
 ---
-title: 
+title: "Jumping Spider on a marigold"
 date: 2020-11-15
-location: 
-species: 
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO320
-caption: 
-categories: []
-draft: true
-tags: []
-description: 
+location: "India"
+species: "Jumping Spider (Salticidae)"
+common_name: "Jumping Spider"
+scientific_name: "Salticidae"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO320"
+caption: "Jumping Spider (Salticidae), on a marigold."
+description: "Jumping Spider on a marigold. Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats"
+categories: ["Insects & Spiders"]
+animals: ["Jumping Spider"]
+places: ["India"]
+colours: ["brown", "black", "white"]
+species_code: "JSPIDER"
+draft: false
 ---
-<!-- Add your story / observation notes here -->
+A quiet moment with a Jumping Spider on a marigold.
+
+Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats. They are curious, turning to look straight at the camera, which makes them a joy to photograph.
+
+A macro lens turns a balcony or a garden bed into a whole new world of colour and detail.
+
+Photographed in India, November 2020.
+
+I kept my distance, used a long lens and moved on before it showed any sign of stress.
