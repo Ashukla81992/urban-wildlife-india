@@ -1,61 +1,87 @@
 /**
- * Image Shielding — Urban Wildlife India
+ * Image protection — Urban Wildlife India
  *
- * Layers:
- *  1. Block context menu on all gallery surfaces (background-image divs, stage, shields).
- *  2. Block keyboard shortcuts: Ctrl/Cmd+S, U, F12, DevTools combos.
- *  3. Block drag on any <img> element (PhotoSwipe internal ones, etc.).
- *  4. Prevent text/selection on gallery surfaces.
- *
- * NOTE: CSS background-image (used for all gallery tiles and the single photo stage)
- * already prevents the "Save Image As" browser menu item on the painted surface.
- * This script adds a second layer for completeness.
+ * A web page can never fully stop screenshots or a determined copier; this
+ * script makes casual saving and copying hard and deters screen capture:
+ *  1. No right-click menu, drag, long-press or text selection on photo surfaces.
+ *  2. Save, view-source, print and DevTools shortcuts are blocked.
+ *  3. Print Screen clears the clipboard and covers the page.
+ *  4. The page is veiled while the window is not focused (tab switch, snipping
+ *     tools, screen-capture overlays that steal focus).
+ *  5. Printing is disabled in CSS (@media print).
+ * Photos themselves are CSS backgrounds behind a transparent shield and carry
+ * a visible signature watermark.
  */
 (function () {
   "use strict";
 
-  const GALLERY_SELECTORS = [
-    "img",
-    ".img-shield",
-    ".img-bg",
-    ".img-wrap",
-    ".gallery-item",
-    ".photo-stage",
-    ".photo-full",
-    ".footnav-thumb",
-  ];
+  var SURFACES = [
+    "img", ".img-shield", ".tile", ".photo-stage", ".lightbox",
+    ".hero-slides", ".group-card", ".term-card", ".tile-img", ".lb-img",
+  ].join(",");
 
-  function isGallerySurface(el) {
-    return GALLERY_SELECTORS.some((sel) => el.closest(sel));
+  function onSurface(el) { return el && el.closest && el.closest(SURFACES); }
+
+  var body = document.body;
+  var veilTimer;
+  function veil(ms) {
+    body.classList.add("veiled");
+    clearTimeout(veilTimer);
+    if (ms) veilTimer = setTimeout(unveil, ms);
   }
+  function unveil() { body.classList.remove("veiled"); }
 
-  /* 1 ── Context menu */
-  document.addEventListener("contextmenu", (e) => {
-    if (isGallerySurface(e.target)) {
+  /* 1 ── Context menu, drag, selection, long-press */
+  document.addEventListener("contextmenu", function (e) { if (onSurface(e.target)) e.preventDefault(); });
+  document.addEventListener("dragstart", function (e) { if (onSurface(e.target)) e.preventDefault(); });
+  document.addEventListener("selectstart", function (e) { if (onSurface(e.target)) e.preventDefault(); });
+  document.addEventListener("copy", function (e) {
+    if (onSurface(e.target) || onSurface(document.activeElement)) {
       e.preventDefault();
-      return false;
+      if (e.clipboardData) e.clipboardData.setData("text/plain", "© Urban Wildlife India. All rights reserved.");
     }
   });
 
   /* 2 ── Keyboard shortcuts */
-  document.addEventListener("keydown", (e) => {
-    const ctrl = e.ctrlKey || e.metaKey;
-
-    if (e.key === "F12")                            { e.preventDefault(); return false; }
-    if (ctrl && e.key.toLowerCase() === "s")        { e.preventDefault(); return false; }
-    if (ctrl && e.key.toLowerCase() === "u")        { e.preventDefault(); return false; }
-    if (ctrl && e.shiftKey && e.key === "I")        { e.preventDefault(); return false; }
-    if (ctrl && e.shiftKey && e.key === "C")        { e.preventDefault(); return false; }
-    if (ctrl && e.shiftKey && e.key === "J")        { e.preventDefault(); return false; }
+  document.addEventListener("keydown", function (e) {
+    var ctrl = e.ctrlKey || e.metaKey;
+    var k = (e.key || "").toLowerCase();
+    if (k === "printscreen") { clip(); veil(1500); return; }
+    var blocked =
+      k === "f12" ||
+      (ctrl && (k === "s" || k === "u" || k === "p")) ||
+      (ctrl && e.shiftKey && (k === "i" || k === "c" || k === "j" || k === "s")) ||
+      // macOS screenshot combos (Cmd+Shift+3/4/5) — we can only react, not stop them
+      (e.metaKey && e.shiftKey && (k === "3" || k === "4" || k === "5"));
+    if (blocked) {
+      e.preventDefault();
+      if (e.metaKey && e.shiftKey) veil(1500);
+    }
+  });
+  document.addEventListener("keyup", function (e) {
+    if ((e.key || "").toLowerCase() === "printscreen") { clip(); veil(1500); }
   });
 
-  /* 3 ── Drag prevention on any <img> (e.g. PhotoSwipe internal images) */
-  document.addEventListener("dragstart", (e) => {
-    if (e.target.tagName === "IMG") e.preventDefault();
+  /* 3 ── Overwrite the clipboard after Print Screen */
+  function clip() {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText("© Urban Wildlife India. Screenshots of these photographs are not permitted.");
+      }
+    } catch (err) { /* ignore */ }
+  }
+
+  /* 4 ── Veil while the page is not focused */
+  window.addEventListener("blur", function () { veil(); });
+  window.addEventListener("focus", unveil);
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) veil(); else unveil();
+  });
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest(".privacy-veil")) unveil();
   });
 
-  /* 4 ── Selection prevention on gallery surfaces */
-  document.addEventListener("selectstart", (e) => {
-    if (isGallerySurface(e.target)) e.preventDefault();
-  });
+  /* 5 ── Print */
+  window.addEventListener("beforeprint", function () { veil(); });
+  window.addEventListener("afterprint", unveil);
 })();

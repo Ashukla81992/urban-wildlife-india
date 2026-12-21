@@ -12,11 +12,17 @@ enableRobotsTXT = true
   openseaURL = ""
   author = "@urbanwildlifeindia"
   watermark = "@urbanwildlifeindia"
-  # PhotoSwipe lightbox version
-  photoswipeVersion = "5.4.3"
+  # Photos shown in the home page slideshow (gallery folder names)
+  featured = ["album-271", "dsc-5294(1)", "dsc-5848~2", "dsc-8820", "dsc-5785", "album-301", "dsc-5876", "dsc-9289", "album-348", "dsc-4518(1)", "dsc-5458~2", "album-101"]
   # Optional: Search Console → HTML *tag* method only — paste the exact `content="..."` value
   # Google gives you (not the same as the HTML *file* body). Leave empty to omit the meta tag.
   googleSiteVerification = ""
+
+[taxonomies]
+  category = "categories"
+  animal = "animals"
+  place = "places"
+  colour = "colours"
 
 [markup.goldmark.renderer]
   unsafe = true

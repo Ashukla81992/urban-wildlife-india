@@ -1,17 +1,29 @@
 ---
-title: 
+title: "Praying Mantis"
 date: 2022-01-20
-location: 
-species: 
-camera: ONEPLUS A6010
-lens: 
-settings: ISO500
-caption: 
-categories: []
-tags: []
-description: 
+location: "India"
+species: "Praying Mantis (Mantodea)"
+common_name: "Praying Mantis"
+scientific_name: "Mantodea"
+camera: "ONEPLUS A6010"
+lens: ""
+settings: "ISO500"
+caption: "Praying Mantis (Mantodea)."
+description: "Praying Mantis. A mantis can turn its head almost all the way round, and it watches the photographer as closely as the photographer watches it"
+categories: ["Insects & Spiders"]
+animals: ["Praying Mantis"]
+places: ["India"]
+colours: ["green", "brown"]
+species_code: "MANTIS"
+curated: hidden
 draft: true
 ---
-Shot at close range on a darkened apartment terrace, this praying mantis delivered an expression that could only be described as confrontational. The front-facing composition — the triangular head, the forward-pointing compound eyes, the spiked forelegs raised in readiness — distils everything that makes mantises so captivating and so alien.
+I found this Praying Mantis going about its day, unbothered by the city around it.
 
-The Indian Praying Mantis (*Hierodula membranacea*) is one of the largest mantis species in Asia and a highly effective ambush predator, taking prey as large as small lizards and even hummingbirds-sized insects. On urban terraces at night it is drawn to the insects that gather around lights — a secondary ecological chain that runs entirely through the human-made environment.
+A mantis can turn its head almost all the way round, and it watches the photographer as closely as the photographer watches it. It is an ambush hunter, waiting motionless among the leaves.
+
+A macro lens turns a balcony or a garden bed into a whole new world of colour and detail.
+
+Photographed in India, January 2022.
+
+If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

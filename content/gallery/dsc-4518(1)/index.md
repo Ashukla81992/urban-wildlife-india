@@ -1,15 +1,28 @@
 ---
-title: Jumping Spider
-date: 
-location: India
-species: Jumping Spider
-camera: 
-lens: 
-settings: 
-caption: Jumping Spider in urban India.
-categories: ["invertebrates", "macro"]
+title: "Jumping Spider"
+date: 2020-01-01
+location: "India"
+species: "Jumping Spider (Salticidae)"
+common_name: "Jumping Spider"
+scientific_name: "Salticidae"
+camera: ""
+lens: ""
+settings: ""
+caption: "Jumping Spider (Salticidae)."
+description: "Jumping Spider. Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats"
+categories: ["Insects & Spiders"]
+animals: ["Jumping Spider"]
+places: ["India"]
+colours: ["brown", "black", "white"]
+species_code: "JSPIDER"
 draft: false
-tags: ["spider"]
-description: 
 ---
-<!-- Add your story / observation notes here -->
+I spent a while watching this Jumping Spider before taking a single frame.
+
+Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats. They are curious, turning to look straight at the camera, which makes them a joy to photograph.
+
+A macro lens turns a balcony or a garden bed into a whole new world of colour and detail.
+
+Photographed in India.
+
+No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

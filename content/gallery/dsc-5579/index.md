@@ -1,17 +1,28 @@
 ---
-title: Indian Peafowl
+title: "Indian Peafowl"
 date: 2024-06-05
-location: India
-species: Indian Peafowl (Pavo cristatus)
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO6400
-caption: Indian Peafowl in urban India.
-categories: ["birds"]
-tags: ["peafowl", "peacock"]
-description: 
+location: "India"
+species: "Indian Peafowl (Pavo cristatus)"
+common_name: "Indian Peafowl"
+scientific_name: "Pavo cristatus"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO6400"
+caption: "Indian Peafowl (Pavo cristatus)."
+description: "Indian Peafowl. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old"
+categories: ["Birds"]
+animals: ["Indian Peafowl"]
+places: ["India"]
+colours: ["blue", "green", "brown"]
+species_code: "PEAFOWL"
 draft: false
 ---
-While peacocks are most famous for the dramatic fan display of breeding season, this shot captures a different quality — the bird at home in tall vegetation, moving with surprising stealth through dense reeds at the edge of an urban lake.
+I spent a while watching this Indian Peafowl before taking a single frame.
 
-The cobalt iridescence of the neck appears almost artificially saturated against the muted greens of the reed stems, and the complex scalloped pattern of the mantle feathers is visible in full detail. Peafowl are strong swimmers and are often found near water, a fact that surprises most people.
+India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old. Peafowl have moved into many towns and campuses, where they are protected by law and by tradition.
+
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
+
+Photographed in India, June 2024.
+
+No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

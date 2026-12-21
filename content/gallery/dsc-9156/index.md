@@ -1,15 +1,28 @@
 ---
-title: 
+title: "Domestic Duck, family on a shaded pond"
 date: 2024-05-23
-location: 
-species: 
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO400
-caption: 
-categories: []
-draft: true
-tags: []
-description: 
+location: "India"
+species: "Domestic Duck (Anas platyrhynchos domesticus)"
+common_name: "Domestic Duck"
+scientific_name: "Anas platyrhynchos domesticus"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO400"
+caption: "Domestic Duck (Anas platyrhynchos domesticus), family on a shaded pond."
+description: "Domestic Duck, family on a shaded pond. Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wild relatives."
+categories: ["Birds"]
+animals: ["Domestic Duck"]
+places: ["India"]
+colours: ["brown", "white"]
+species_code: "DOMDUCK"
+draft: false
 ---
-<!-- Add your story / observation notes here -->
+Family on a shaded pond: a Domestic Duck, photographed as I found it.
+
+Village and temple-pond ducks are part of the urban wetland scene too, dabbling alongside their wild relatives.
+
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
+
+Photographed in India, May 2024.
+
+No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

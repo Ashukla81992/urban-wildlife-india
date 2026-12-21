@@ -8,6 +8,7 @@ lens:
 settings: ISO100
 caption: 
 categories: []
+curated: hidden
 draft: true
 tags: []
 description: 

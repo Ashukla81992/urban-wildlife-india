@@ -1,0 +1,86 @@
+A0|DEER|herd at a feeding trough
+A3|SAMBAR|herd in the scrub
+A6|DEER|fawn grazing
+A8|GAUR|resting in the shade
+A11|ELEPHANT|cooling off in a pond
+A14|SLOTHBEAR|resting in a tree fork
+A18|SLOTHBEAR|in a bamboo thicket
+A20|LION|in a bamboo grove
+A29|PORTERWEED|
+A34|MORMONF|on pentas flowers
+A38|MORMONF|mud-puddling
+A41|MORMONF|on a leaf blade
+A55|ARGIOPE|in a misty web
+A56|SCORPION|
+A68|MORMONF|resting on a ledge
+A77|ZEBRA|
+A82|ZEBRA|portrait
+A90|GIRAFFE|
+A93|GIRAFFE|browsing
+A95|NILGAI|female at a trough
+A96|NILGAI|bull with a female
+A97|NILGAI|bull feeding
+A99|TIGER|on the prowl
+A101|TIGER|resting
+A107|OSTRICH|
+A109|HYENA|asleep
+A111|WOLF|pack at rest
+A113|JACKAL|
+A119|HIPPO|pair feeding
+A122|ELEPHANT|young elephants feeding
+A124|BCNH|preening on a railing
+A127|PS|beside a zoo pond
+A133|BABOON|
+A144|ME|holding a lamb in a mountain meadow
+A145|ME|with a sleepy golden puppy
+A146|ME|with a shaggy mountain dog
+A147|ME|carrying a German Shepherd
+A149|ME|by a waterfall with a German Shepherd
+A150|ME|with a white calf
+A157|ME|rescuing two puppies at night
+A164|ME|with a sparrow on my shoulder
+A172|ME|with a yak in the Himalaya
+A181|ME|caring for an injured dove
+A184|ME|making friends with a calico cat
+A188|ME|with a street puppy
+A190|ME|greeting a husky
+A187|ME|with a calf on a night street
+A200|ME|meeting an emu at a farmstay
+A227|ME|holding a rescued chick
+A230|ME|on a lakeside shoot at Kannamangala
+A239|TURTLE|basking beside a coot
+A244|BRAHMINY|in flight
+A247|GH|in the lakeside scrub
+A252|BK|chased by a House Crow
+A255|WTK|on an insulator
+A260|WTK|on a pole-top insulator
+A263|CK|on a dead stump
+A268|CK|on a forked snag
+A271|CK|staring head-on
+A275|CK|in soft lake light
+A283|BCNH|juvenile in the canopy
+A284|PURPLEHERON|on a branch
+A290|LC|swimming
+A293|COOT|
+A295|GREBE|chick
+A301|GREBE|feeding its chicks
+A303|SKINK|on a painted kerb
+A306|GH|on a snag
+A307|LC|roost with a Great Cormorant
+A309|PUPPY|alone by a sand pile
+A310|LC|splashing take-off
+A312|BRAHMINY|in a leafy canopy
+A315|PURPLEHERON|with a pond heron
+A317|SQUIRREL|gathering nest material
+A318|IPH|preening on a stump
+A319|GREBE|juvenile
+A322|JACKAL|crossing a road at night
+A336|BK|on a railing
+A341|RVB|on a neem twig
+A348|AGAMA|breeding colours
+A353|MYNA|
+A355|WTK|against a clear sky
+A357|KOEL|female in a neem tree
+A358|KOEL|male in a neem tree
+A359|KOEL|female on a branch
+A382|SUNBIRDF|

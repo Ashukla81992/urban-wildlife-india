@@ -1,0 +1,15 @@
+{{ define "main" }}
+<section class="page-hero compact">
+  <p class="eyebrow"><a href="{{ .Parent.RelPermalink }}">{{ if eq .Data.Plural "animals" }}Species{{ else }}{{ .Data.Plural | title }}{{ end }}</a></p>
+  <h1 class="display">{{ .Title | title }}</h1>
+  {{ $first := index .Pages 0 }}
+  {{ if eq .Data.Plural "animals" }}
+    {{ with $first.Params.scientific_name }}<p class="lede"><em>{{ . }}</em></p>{{ end }}
+  {{ end }}
+  <p class="muted">{{ len .Pages }} photograph{{ if ne (len .Pages) 1 }}s{{ end }}</p>
+</section>
+<div class="bento" id="wildlife-gallery">
+  {{ range .Pages.ByDate.Reverse }}{{ partial "gallery-card.html" . }}{{ end }}
+</div>
+{{ partial "lightbox.html" . }}
+{{ end }}

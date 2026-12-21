@@ -66,30 +66,62 @@ def load_font(size: int) -> ImageFont.FreeTypeFont:
     return ImageFont.load_default()
 
 
-def add_watermark(img: Image.Image, text: str) -> Image.Image:
-    """Overlay semi-transparent watermark at bottom-right."""
+def _bold_font(size: int) -> ImageFont.FreeTypeFont:
+    for path in ["/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+                 "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                 "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]:
+        if os.path.exists(path):
+            return ImageFont.truetype(path, size)
+    return load_font(size)
+
+
+def add_watermark(img: Image.Image, text: str = WATERMARK_TEXT, year: int | None = None) -> Image.Image:
+    """Burn a signature block into the bottom-right corner:
+
+        ◆  URBAN WILDLIFE INDIA
+           © 2026 @urbanwildlifeindia · All rights reserved
+
+    The diamond logo and both lines are drawn in semi-transparent white over a soft
+    shadow, so they stay legible on bright and dark backgrounds.
+    """
+    from datetime import date
+    from PIL import ImageFilter
+
+    year = year or date.today().year
     img = img.convert("RGBA")
+    W, H = img.size
+    unit = max(12, int(min(W, H) * 0.028))           # scales with the photo
+    title_font = _bold_font(unit)
+    small_font = load_font(max(10, int(unit * 0.62)))
+    title = "URBAN WILDLIFE INDIA"
+    line2 = f"\u00a9 {year} {text} \u00b7 All rights reserved"
+
+    probe = ImageDraw.Draw(img)
+    tb = probe.textbbox((0, 0), title, font=title_font)
+    sb = probe.textbbox((0, 0), line2, font=small_font)
+    logo = int(unit * 1.5)
+    gap = int(unit * 0.5)
+    block_w = logo + gap + max(tb[2] - tb[0], sb[2] - sb[0])
+    block_h = max(logo, (tb[3] - tb[1]) + int(unit * 0.35) + (sb[3] - sb[1]))
+    margin = max(MARGIN, int(unit * 1.2))
+    x0, y0 = W - block_w - margin, H - block_h - margin
+
+    def draw_block(d, fill_main, fill_sub):
+        cx, cy, r = x0 + logo // 2, y0 + block_h // 2, logo // 2
+        d.polygon([(cx, cy - r), (cx + r, cy), (cx, cy + r), (cx - r, cy)], outline=fill_main, width=max(2, unit // 8))
+        r2 = int(r * 0.45)
+        d.polygon([(cx, cy - r2), (cx + r2, cy), (cx, cy + r2), (cx - r2, cy)], fill=fill_main)
+        tx = x0 + logo + gap
+        d.text((tx, y0 - tb[1]), title, font=title_font, fill=fill_main)
+        d.text((tx, y0 + (tb[3] - tb[1]) + int(unit * 0.35) - sb[1]), line2, font=small_font, fill=fill_sub)
+
+    shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    draw_block(ImageDraw.Draw(shadow), (0, 0, 0, 150), (0, 0, 0, 150))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(max(2, unit // 6)))
     overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    draw = ImageDraw.Draw(overlay)
-
-    font_size = max(14, int(img.width * FONT_RATIO))
-    font = load_font(font_size)
-
-    # Measure text using textbbox (Pillow ≥ 9.2; avoids deprecated textsize)
-    bbox = draw.textbbox((0, 0), text, font=font)
-    text_w = bbox[2] - bbox[0]
-    text_h = bbox[3] - bbox[1]
-
-    x = img.width  - text_w - MARGIN
-    y = img.height - text_h - MARGIN
-
-    # Subtle drop shadow
-    draw.text((x + 1, y + 1), text, font=font, fill=(0, 0, 0, 140))
-    # Main text — white at 55% opacity
-    draw.text((x, y), text, font=font, fill=(255, 255, 255, 140))
-
-    combined = Image.alpha_composite(img, overlay)
-    return combined.convert("RGB")
+    draw_block(ImageDraw.Draw(overlay), (255, 255, 255, 175), (255, 255, 255, 150))
+    out = Image.alpha_composite(Image.alpha_composite(img, shadow), overlay)
+    return out.convert("RGB")
 
 
 def slug(filename: str) -> str:

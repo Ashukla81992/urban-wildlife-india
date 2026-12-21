@@ -1,15 +1,28 @@
 ---
-title: 
+title: "Antlion"
 date: 2021-10-16
-location: 
-species: 
-camera: ONEPLUS A6010
-lens: 
-settings: ISO320
-caption: 
-categories: []
-draft: true
-tags: []
-description: 
+location: "India"
+species: "Antlion (Myrmeleontidae)"
+common_name: "Antlion"
+scientific_name: "Myrmeleontidae"
+camera: "ONEPLUS A6010"
+lens: ""
+settings: "ISO320"
+caption: "Antlion (Myrmeleontidae)."
+description: "Antlion. Antlion larvae dig funnel traps in sand; the adults are delicate, lacy fliers that look like damselflies."
+categories: ["Insects & Spiders"]
+animals: ["Antlion"]
+places: ["India"]
+colours: ["brown", "grey"]
+species_code: "ANTLION"
+draft: false
 ---
-<!-- Add your story / observation notes here -->
+I found this Antlion going about its day, unbothered by the city around it.
+
+Antlion larvae dig funnel traps in sand; the adults are delicate, lacy fliers that look like damselflies.
+
+A macro lens turns a balcony or a garden bed into a whole new world of colour and detail.
+
+Photographed in India, October 2021.
+
+I kept my distance, used a long lens and moved on before it showed any sign of stress.

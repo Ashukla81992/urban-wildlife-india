@@ -1,17 +1,28 @@
 ---
-title: 
+title: "Spot-billed Pelican"
 date: 2024-12-10
-location: 
-species: 
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO320
-caption: 
-categories: []
-tags: []
-description: 
-draft: true
+location: "India"
+species: "Spot-billed Pelican (Pelecanus philippensis)"
+common_name: "Spot-billed Pelican"
+scientific_name: "Pelecanus philippensis"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO320"
+caption: "Spot-billed Pelican (Pelecanus philippensis)."
+description: "Spot-billed Pelican. Spot-billed Pelicans nest in tall trees in a few heronries and travel to lakes to fish in loose groups"
+categories: ["Birds"]
+animals: ["Spot-billed Pelican"]
+places: ["India"]
+colours: ["white", "grey", "pink"]
+species_code: "PELICAN"
+draft: false
 ---
-Few sights in urban birding match the quiet grandeur of a group of Great White Pelicans — birds with a two-metre wingspan — drifting in tight formation across a city lake. These were wintering birds, possibly from breeding colonies in Rajasthan or further north, using this urban water body as a staging ground.
+I spent a while watching this Spot-billed Pelican before taking a single frame.
 
-The dark, reflective water acts as a perfect mirror, and the birds' white plumage takes on a warm blush from the angle of the afternoon light. Pelicans are cooperative hunters, forming lines or semicircles to herd fish into shallow water.
+Spot-billed Pelicans nest in tall trees in a few heronries and travel to lakes to fish in loose groups. They are Near Threatened, and the colonies that remain depend on villages and towns tolerating them.
+
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
+
+Photographed in India, December 2024.
+
+I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

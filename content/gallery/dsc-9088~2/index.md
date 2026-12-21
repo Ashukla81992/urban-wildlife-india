@@ -1,15 +1,28 @@
 ---
-title: Large Grey Babbler
-date: 
-location: India
-species: Large Grey Babbler (Turdoides malcolmi)
-camera: 
-lens: 
-settings: 
-caption: Large Grey Babbler in urban India.
-categories: ["birds"]
+title: "Indian Peafowl (female) in the forest"
+date: 2020-01-01
+location: "India"
+species: "Indian Peafowl (female) (Pavo cristatus)"
+common_name: "Indian Peafowl (female)"
+scientific_name: "Pavo cristatus"
+camera: ""
+lens: ""
+settings: ""
+caption: "Indian Peafowl (female) (Pavo cristatus), in the forest."
+description: "Indian Peafowl (female) in the forest. The peahen is quieter in colour but does all the work of raising the chicks"
+categories: ["Birds"]
+animals: ["Indian Peafowl"]
+places: ["India"]
+colours: ["brown", "green", "white"]
+species_code: "PEAHEN"
 draft: false
-tags: ["babbler"]
-description: 
 ---
-<!-- Add your story / observation notes here -->
+Sometimes the best encounters are the unplanned ones: an Indian Peafowl (female) in the forest.
+
+The peahen is quieter in colour but does all the work of raising the chicks. Her green neck shimmers in the right light, a detail most people never notice.
+
+Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
+
+Photographed in India.
+
+If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

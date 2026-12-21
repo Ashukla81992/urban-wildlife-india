@@ -1,15 +1,28 @@
 ---
-title: 
+title: "Common Myna at a water bowl"
 date: 2024-03-21
-location: 
-species: 
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO400
-caption: 
-categories: []
-draft: true
-tags: []
-description: 
+location: "India"
+species: "Common Myna (Acridotheres tristis)"
+common_name: "Common Myna"
+scientific_name: "Acridotheres tristis"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO400"
+caption: "Common Myna (Acridotheres tristis), at a water bowl."
+description: "Common Myna at a water bowl. The yellow eye patch and white wing flashes of the Common Myna are a familiar part of Indian streets"
+categories: ["Birds"]
+animals: ["Common Myna"]
+places: ["India"]
+colours: ["brown", "yellow", "black"]
+species_code: "MYNA"
+draft: false
 ---
-<!-- Add your story / observation notes here -->
+A quiet moment with a Common Myna at a water bowl.
+
+The yellow eye patch and white wing flashes of the Common Myna are a familiar part of Indian streets. Mynas walk rather than hop and are quick to take advantage of a water bowl on a hot day.
+
+Watch the eye and the posture: a relaxed bird preens, feeds and ignores you, and that is the moment worth waiting for.
+
+Photographed in India, March 2024.
+
+I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

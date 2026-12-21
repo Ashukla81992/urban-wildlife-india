@@ -1,17 +1,28 @@
 ---
-title: Green Bee-eater
+title: "Indian Peafowl in the canopy"
 date: 2024-05-02
-location: India
-species: Green Bee-eater (Merops orientalis)
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO800
-caption: Green Bee-eater in urban India.
-categories: ["birds"]
-tags: ["bee-eater", "merops"]
-description: 
+location: "India"
+species: "Indian Peafowl (Pavo cristatus)"
+common_name: "Indian Peafowl"
+scientific_name: "Pavo cristatus"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO800"
+caption: "Indian Peafowl (Pavo cristatus), in the canopy."
+description: "Indian Peafowl in the canopy. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old"
+categories: ["Birds"]
+animals: ["Indian Peafowl"]
+places: ["India"]
+colours: ["blue", "green", "brown"]
+species_code: "PEAFOWL"
 draft: false
 ---
-India's national bird needs little introduction — but this portrait captures something that photographs of peafowl displaying often miss: the quiet authority of a male at rest. No fan of tail feathers, just the extraordinary iridescent blue-green neck, the jewel-like crest, and an expression of absolute self-possession.
+A quiet moment with an Indian Peafowl in the canopy.
 
-This individual was foraging through a park in late afternoon, the soft diffused light picking up every gloss and sheen on his plumage. Peafowl are increasingly common in Indian cities, roosting on water towers and building terraces as their forest habitat shrinks.
+India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old. Peafowl have moved into many towns and campuses, where they are protected by law and by tradition.
+
+Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
+
+Photographed in India, May 2024.
+
+I share this frame to remind us how much life still lives alongside us, and how much it depends on our care.

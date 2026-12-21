@@ -18,13 +18,14 @@ A curated gallery of original urban wildlife photography from across India — l
 
 | Feature | Detail |
 |---|---|
-| Dark, minimal UI | NHM Wildlife Photographer of the Year inspired |
-| Masonry grid | CSS `columns` layout, responsive 1–3 col |
-| Per-photo detail pages | Full-bleed stage · EXIF table · species info · prev/next nav |
-| PhotoSwipe 5 lightbox | Opens on single-photo zoom button |
-| Category filters | JS-powered, works with multi-category photos |
-| Image protection | CSS `background-image` (no right-click Save As) · transparent shield overlay · keyboard shortcut blocking |
-| Watermark baked in | Python script embeds handle into pixel data before upload |
+| Dark, photo-first UI | Hero slideshow, stats, "explore by group" and "explore by colour" |
+| Bento gallery | CSS grid; wide photos span two columns, tall photos two rows |
+| Filter bar | Search, animal group, colour (multi-select), place and sort; state kept in the URL (`#group=birds&colour=grey`) |
+| Built-in lightbox | Keyboard, swipe, caption panel and a link to the full story |
+| Browse pages | Species (`/animals/`), Places (`/places/`), Colours (`/colours/`), Groups (`/categories/`), Animals & Me (`/moments/`) |
+| Per-photo pages | Story, species, tags, "more of this species" |
+| Image protection | CSS `background-image` + transparent shield · no right-click/drag/long-press · blocked save/print/DevTools keys · page veiled on Print Screen or when the window loses focus · printing disabled · tiled on-screen watermark |
+| Signature watermark | `watermark.py` burns the logo, name and © line into the pixels |
 | EXIF stripped | GPS & metadata removed on export |
 | WebP output | Hugo image processing + Pillow both output WebP |
 | Auto-deploy | GitHub Actions builds & deploys on every push to `main` |
@@ -98,8 +99,12 @@ camera: "Sony A7 IV"
 lens: "200–600mm f/5.6–6.3 G"
 settings: "1/2000s · f/6.3 · ISO 1600"
 caption: "A male kingfisher hits the water at 40 km/h."
-categories: ["birds", "waterbirds"]
-tags: ["kingfisher", "alcedo atthis", "urban lake", "dive"]
+common_name: "Common Kingfisher"
+scientific_name: "Alcedo atthis"
+categories: ["Birds"]                 # animal group (one of species_data.GROUPS)
+animals: ["Common Kingfisher"]        # species page
+places: ["Mumbai"]                    # place page
+colours: ["blue", "orange"]           # colour filter: black white grey brown orange yellow green blue red pink purple
 description: "SEO meta description here (150–160 chars)."
 draft: false
 ---
@@ -118,6 +123,19 @@ git push
 ```
 
 GitHub Actions builds and deploys automatically — live in ~2 minutes.
+
+---
+
+## Curation scripts
+
+| Script | What it does |
+|---|---|
+| `scripts/species_data.py` | Species list: name, scientific name, group, colours and a short note, keyed by a code (e.g. `CK` = Common Kingfisher) |
+| `scripts/curate_gallery.py` | Reads the review files in `data/curation/` and rewrites every photo's front matter and caption; photos judged duplicates or weak get `draft: true` (nothing is deleted) |
+| `scripts/import_albums.py` | Downloads the picked Google Photos album images, adds the signature watermark and creates page bundles |
+
+`data/curation/site_review.txt` holds one line per site photo: `slug|CODE|note` (or `SKIP`, `DUP`, `LOW`, `BURST`).
+`data/curation/album_picks.txt` holds the chosen album photos as `A<index>|CODE|note`; `CODE` `ME` puts the photo in *Animals & Me*.
 
 ---
 
@@ -142,24 +160,29 @@ GitHub Actions builds and deploys automatically — live in ~2 minutes.
 │   │   ├── taxonomy.html         ← category list page
 │   │   └── term.html             ← single category page
 │   ├── gallery/
-│   │   ├── list.html             ← masonry grid with filters
+│   │   ├── list.html             ← bento grid with filter bar
 │   │   └── single.html           ← full-bleed photo + metadata
 │   ├── index.html                ← homepage (hero + featured grid)
 │   └── partials/
 │       ├── header.html
 │       ├── footer.html
-│       └── gallery-card.html     ← card with shield overlay
+│       ├── gallery-card.html     ← tile with shield overlay
+│       ├── filters.html          ← search / group / colour / place filters
+│       └── lightbox.html
 │
 ├── raw_photos/                   ← .gitignored — originals go here
 │
 ├── scripts/
-│   └── watermark.py              ← batch watermark + WebP converter
+│   ├── watermark.py              ← batch watermark + WebP converter
+│   ├── species_data.py
+│   ├── curate_gallery.py
+│   └── import_albums.py
 │
 ├── static/
-│   ├── css/main.css              ← dark theme, masonry, responsive
+│   ├── css/main.css              ← dark theme, bento grid, lightbox, responsive
 │   └── js/
-│       ├── gallery.js            ← category filters + mobile nav
-│       └── shield.js             ← right-click / keyboard protection
+│       ├── gallery.js            ← lazy loading, filters, lightbox, slideshow, nav
+│       └── shield.js             ← copy / screenshot deterrents
 │
 └── hugo.toml                     ← site config
 ```
@@ -199,10 +222,13 @@ No browser-side protection is absolute, but these layers stop the vast majority 
 | **CSS `background-image`** | Right-clicking a gallery tile shows no "Save Image As" — the image URL is in CSS, not in an `<img>` tag |
 | **Transparent shield div** | A `position:absolute` div sits above the background, so any right-click hits the div, not the image |
 | **`shield.js`** | Blocks context menu on gallery surfaces; blocks `Ctrl/Cmd+S`, `F12`, DevTools keyboard shortcuts |
-| **`pointer-events: none`** on `<img>` | Prevents drag-to-desktop of any `<img>` elements (e.g. inside PhotoSwipe) |
+| **Privacy veil** | The page blurs and is covered when the window loses focus, on Print Screen and when printing |
+| **Tiled watermark** | The lightbox and photo pages lay a faint repeating © mark over the photo |
 | **Watermark in pixel data** | `watermark.py` burns your handle into the image before it ever reaches the server — survives any download |
 | **EXIF stripped** | No GPS location or camera metadata in published files (`exif=b""` in Pillow) |
-| **Medium-res lightbox** | PhotoSwipe opens a 1200px version, not the full master |
+| **Medium-res lightbox** | The lightbox opens an 1800px version, not the master |
+
+Screenshots cannot be fully blocked by any website; these layers deter them and the burned-in signature travels with any copy.
 
 ---
 

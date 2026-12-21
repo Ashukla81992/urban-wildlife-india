@@ -1,15 +1,28 @@
 ---
-title: 
+title: "Common Kingfisher on a dead tree in the lake"
 date: 2024-07-03
-location: 
-species: 
-camera: OnePlus 11R 5G
-lens: 
-settings: ISO64
-caption: 
-categories: []
-draft: true
-tags: []
-description: 
+location: "India"
+species: "Common Kingfisher (Alcedo atthis)"
+common_name: "Common Kingfisher"
+scientific_name: "Alcedo atthis"
+camera: "OnePlus 11R 5G"
+lens: ""
+settings: "ISO64"
+caption: "Common Kingfisher (Alcedo atthis), on a dead tree in the lake."
+description: "Common Kingfisher on a dead tree in the lake. No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water"
+categories: ["Birds"]
+animals: ["Common Kingfisher"]
+places: ["India"]
+colours: ["blue", "orange"]
+species_code: "CK"
+draft: false
 ---
-<!-- Add your story / observation notes here -->
+This Common Kingfisher was on a dead tree in the lake when I raised the camera.
+
+No bigger than a sparrow, the Common Kingfisher is a flash of electric blue along clean water. It needs clear water to see fish, so its presence says something good about a lake. I sit still at a favourite perch and let the bird return; chasing it along the bank only drives it away.
+
+Birds are the easiest wildlife to notice in a city, and each one tells you something about the trees, water and insects around it.
+
+Photographed in India, July 2024.
+
+I kept my distance, used a long lens and moved on before it showed any sign of stress.

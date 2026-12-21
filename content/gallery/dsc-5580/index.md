@@ -1,15 +1,28 @@
 ---
-title: Indian Peafowl
+title: "Indian Peafowl"
 date: 2021-08-08
-location: India
-species: Indian Peafowl (Pavo cristatus)
-camera: Nikon D5300
-lens: 70-300mm f/4.5-6.3 AF-P VR
-settings: ISO5600
-caption: Indian Peafowl in urban India.
-categories: ["birds"]
+location: "India"
+species: "Indian Peafowl (Pavo cristatus)"
+common_name: "Indian Peafowl"
+scientific_name: "Pavo cristatus"
+camera: "Nikon D5300"
+lens: "70-300mm f/4.5-6.3 AF-P VR"
+settings: "ISO5600"
+caption: "Indian Peafowl (Pavo cristatus)."
+description: "Indian Peafowl. India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old"
+categories: ["Birds"]
+animals: ["Indian Peafowl"]
+places: ["India"]
+colours: ["blue", "green", "brown"]
+species_code: "PEAFOWL"
 draft: false
-tags: ["peafowl", "peacock"]
-description: 
 ---
-<!-- Add your story / observation notes here -->
+A quiet moment with an Indian Peafowl.
+
+India's national bird needs no introduction, but watching a peacock in the wild, rattling its train at dawn, never gets old. Peafowl have moved into many towns and campuses, where they are protected by law and by tradition.
+
+Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
+
+Photographed in India, August 2021.
+
+If you meet this animal, enjoy it quietly and give it space. That is the whole secret.

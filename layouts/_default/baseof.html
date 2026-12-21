@@ -50,15 +50,12 @@
   {{- end }}
   <title>{{ $title }}</title>
 
-  {{/* PhotoSwipe CSS */}}
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.3/dist/photoswipe.min.css" />
-
   <link rel="stylesheet" href="{{ "css/main.css" | relURL }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="protected">
   {{ partial "header.html" . }}
 
   <main id="main-content">
@@ -66,6 +63,8 @@
   </main>
 
   {{ partial "footer.html" . }}
+
+  <div class="privacy-veil" aria-hidden="true"><span>◈ Urban Wildlife India<br><small>Photos are protected. Click to return.</small></span></div>
 
   <script src="{{ "js/gallery.js" | relURL }}" defer></script>
   <script src="{{ "js/shield.js" | relURL }}" defer></script>

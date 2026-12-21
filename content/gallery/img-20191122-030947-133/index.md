@@ -1,15 +1,28 @@
 ---
-title: 
-date: 
-location: 
-species: 
-camera: 
-lens: 
-settings: 
-caption: 
-categories: []
-draft: true
-tags: []
-description: 
+title: "House Crow"
+date: 2020-01-01
+location: "India"
+species: "House Crow (Corvus splendens)"
+common_name: "House Crow"
+scientific_name: "Corvus splendens"
+camera: ""
+lens: ""
+settings: ""
+caption: "House Crow (Corvus splendens)."
+description: "House Crow. Clever, bold and endlessly curious, the House Crow is the true city bird of India"
+categories: ["Birds"]
+animals: ["House Crow"]
+places: ["India"]
+colours: ["black", "grey"]
+species_code: "CROW"
+draft: false
 ---
-<!-- Add your story / observation notes here -->
+I found this House Crow going about its day, unbothered by the city around it.
+
+Clever, bold and endlessly curious, the House Crow is the true city bird of India. I find them more interesting the longer I watch: they plan, cooperate and remember faces.
+
+Early mornings are best: the light is soft, the birds are busiest and the streets are still quiet.
+
+Photographed in India.
+
+No baiting, no calls and no flash: just patience, and leaving the animal exactly as I found it.

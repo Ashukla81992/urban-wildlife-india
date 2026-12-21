@@ -1,15 +1,28 @@
 ---
-title: Checkered Keelback
-date: 
-location: India
-species: Checkered Keelback (Fowlea piscator)
-camera: 
-lens: 
-settings: 
-caption: Checkered Keelback in urban India.
-categories: ["reptiles"]
+title: "Checkered Keelback with a tilapia catch"
+date: 2020-01-01
+location: "India"
+species: "Checkered Keelback (Fowlea piscator)"
+common_name: "Checkered Keelback"
+scientific_name: "Fowlea piscator"
+camera: ""
+lens: ""
+settings: ""
+caption: "Checkered Keelback (Fowlea piscator), with a tilapia catch."
+description: "Checkered Keelback with a tilapia catch. A non-venomous water snake that hunts fish and frogs in ponds and lake edges"
+categories: ["Reptiles"]
+animals: ["Checkered Keelback"]
+places: ["India"]
+colours: ["green", "brown", "black"]
+species_code: "CKEEL"
 draft: false
-tags: ["snake"]
-description: 
 ---
-<!-- Add your story / observation notes here -->
+A quiet moment with a Checkered Keelback with a tilapia catch.
+
+A non-venomous water snake that hunts fish and frogs in ponds and lake edges. It is often killed out of fear, though it is harmless to people when left alone.
+
+Most reptiles are shy and harmless, and they are far more afraid of us than we are of them.
+
+Photographed in India.
+
+Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

@@ -1,32 +1,18 @@
 {{ define "main" }}
-
-<section class="gallery-hero">
-  <div class="gallery-hero-inner">
-    <p class="gallery-eyebrow">Urban Wildlife India</p>
-    <h1 class="gallery-title">{{ .Title | default "Gallery" }}</h1>
-    {{ with .Content }}
-      <p class="gallery-intro">{{ . }}</p>
-    {{ else }}
-      <p class="gallery-intro">{{ .Site.Params.description }}</p>
-    {{ end }}
-    <p class="gallery-count">{{ len .Pages }} photographs</p>
-  </div>
+<section class="page-hero compact">
+  <p class="eyebrow">The collection</p>
+  <h1 class="display">Gallery</h1>
+  <p class="lede">{{ len .Pages }} photographs of {{ len .Site.Taxonomies.animals }} species, from city lakes and rooftops to forest edges. Filter by animal, colour or place, and tap any photo for its story.</p>
 </section>
 
-<section class="gallery-filters" aria-label="Filter by category">
-  <button class="filter-btn active" data-filter="all">All</button>
-  {{ range .Site.Taxonomies.categories.ByCount }}
-  <button class="filter-btn" data-filter="{{ .Page.Title | urlize }}">
-    {{ .Page.Title }}
-    <span class="filter-count">{{ .Count }}</span>
-  </button>
-  {{ end }}
-</section>
+{{ partial "filters.html" . }}
 
-<div class="masonry-grid" id="wildlife-gallery">
-  {{ range .Pages }}
+<div class="bento" id="wildlife-gallery">
+  {{ range .Pages.ByDate.Reverse }}
     {{ partial "gallery-card.html" . }}
   {{ end }}
 </div>
+<p class="empty-state" id="empty-state" hidden>No photos match these filters yet. Try another colour or group.</p>
 
+{{ partial "lightbox.html" . }}
 {{ end }}
