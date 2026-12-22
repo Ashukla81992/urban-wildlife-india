@@ -9,7 +9,10 @@ enableRobotsTXT = true
   # Links shown in the footer and in structured data (leave a value empty to hide it)
   xURL = "https://x.com/UrbanWildlifeIn"
   redbubbleURL = ""
-  openseaURL = ""
+  openseaURL = "https://opensea.io/UrbanWildlifeIn/holdings/items"
+  opensea2URL = "https://opensea.io/MrAbhishek"
+  youtubeURL = "https://www.youtube.com/@theurbanwildlife"
+  instagramURL = "https://www.instagram.com/urbanwildlifeindia/"
   author = "@urbanwildlifeindia"
   watermark = "@urbanwildlifeindia"
   # Slideshow and Spotlight photos are chosen in each photo's front matter

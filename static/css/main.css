@@ -157,8 +157,9 @@ body.veiled main { filter: blur(24px); }
   max-width: var(--max); margin: 3.5rem auto 0; padding: 0 1.5rem;
   display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 2.5rem; align-items: center;
 }
+.spot-frame { aspect-ratio: var(--ar, 1.5); border-radius: var(--radius); }
 .spot-stage {
-  position: relative; aspect-ratio: var(--ar, 1.5); border-radius: var(--radius); overflow: hidden;
+  position: relative; width: 100%; height: 100%; border-radius: var(--radius); overflow: hidden;
   background: var(--bg-2) center/cover no-repeat;
   box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(214,179,106,.35);
 }

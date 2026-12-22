@@ -45,11 +45,12 @@
   {{- end -}}
   {{- if .IsHome -}}
   {{- $same := slice -}}
-  {{- range slice .Site.Params.xURL .Site.Params.redbubbleURL .Site.Params.openseaURL }}{{ with . }}{{ $same = $same | append . }}{{ end }}{{ end -}}
+  {{- range slice .Site.Params.xURL .Site.Params.youtubeURL .Site.Params.instagramURL .Site.Params.redbubbleURL .Site.Params.openseaURL .Site.Params.opensea2URL }}{{ with . }}{{ $same = $same | append . }}{{ end }}{{ end -}}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.Home.Permalink "description" $desc "sameAs" $same | jsonify | safeJS }}</script>
   {{- end }}
   <title>{{ $title }}</title>
 
+  <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml" />
   <link rel="stylesheet" href="{{ "css/main.css" | relURL }}" />
   <link rel="stylesheet" href="{{ "css/fun.css" | relURL }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />

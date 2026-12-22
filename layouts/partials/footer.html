@@ -1,13 +1,14 @@
 <footer class="site-footer">
   <div class="footer-inner">
+    <a href="{{ .Site.Home.RelPermalink }}" class="footer-logo"><img src="{{ "images/logo-mark.svg" | relURL }}" alt="" width="44" height="44"><span>Urban Wildlife <em>India</em></span></a>
+    <p class="footer-follow">Follow the wild side</p>
+    {{ partial "social.html" . }}
     <p class="footer-copy">
       &copy; {{ now.Year }} {{ .Site.Title }} &mdash; All photographs are original works and protected under copyright law.
     </p>
     <p class="footer-handle">{{ .Site.Params.author }}</p>
     <p class="footer-links">
-      {{ with .Site.Params.xURL }}<a href="{{ . }}" rel="me">X / Twitter</a>{{ end }}
-      {{ with .Site.Params.redbubbleURL }} · <a href="{{ . }}">Prints &amp; T-shirts on Redbubble</a>{{ end }}
-      {{ with .Site.Params.openseaURL }} · <a href="{{ . }}">NFTs on OpenSea</a>{{ end }}
+      {{ with .Site.Params.redbubbleURL }}<a href="{{ . }}">Prints &amp; T-shirts on Redbubble</a>{{ end }}
     </p>
     <p class="footer-links">More by the same creator:
       <a href="https://solar-system-five-alpha.vercel.app/">3D Solar System</a> ·
