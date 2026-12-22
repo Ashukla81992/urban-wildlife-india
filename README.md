@@ -130,19 +130,19 @@ GitHub Actions builds and deploys automatically — live in ~2 minutes.
 
 Open **/admin/** on the live site to change any photo's title, species, place, colours, story, visibility, slideshow position or Spotlight. Sign in with a GitHub fine-grained token for this repository with *Contents: read and write*; each save is a commit to `main`, and the site redeploys a few minutes later. Anyone can open the page, but without a token that can write to the repository nothing can be saved. The token stays in your browser.
 
-After editing online, don't re-run `scripts/curate_gallery.py`: it rewrites every photo from the files in `data/curation/` and would undo those edits.
+After editing online, don't re-run `scripts/curate_gallery.py`: it rewrites every photo from the files in `curation/` and would undo those edits.
 
 ## Curation scripts
 
 | Script | What it does |
 |---|---|
 | `scripts/species_data.py` | Species list: name, scientific name, group, colours and a short note, keyed by a code (e.g. `CK` = Common Kingfisher) |
-| `scripts/curate_gallery.py` | Reads the review files in `data/curation/` and rewrites every photo's front matter and caption; photos judged duplicates or weak get `draft: true` (nothing is deleted) |
+| `scripts/curate_gallery.py` | Reads the review files in `curation/` and rewrites every photo's front matter and caption; photos judged duplicates or weak get `draft: true` (nothing is deleted) |
 | `scripts/import_albums.py` | Downloads the picked Google Photos album images, adds the signature watermark and creates page bundles |
 
-`data/curation/site_review.txt` holds one line per site photo: `slug|CODE|note` (or `SKIP`, `DUP`, `LOW`, `BURST`).
-`data/curation/titles.txt` (`slug|title`) holds the witty display titles; `hidden.txt` lists extra slugs to hide; `featured.txt` sets the slideshow order (the first one is the Spotlight); `stories/<slug>.md` replaces the generated story for one photo.
-`data/curation/album_picks.txt` holds the chosen album photos as `A<index>|CODE|note`; `CODE` `ME` puts the photo in *Animals & Me*.
+`curation/site_review.txt` holds one line per site photo: `slug|CODE|note` (or `SKIP`, `DUP`, `LOW`, `BURST`).
+`curation/titles.txt` (`slug|title`) holds the witty display titles; `hidden.txt` lists extra slugs to hide; `featured.txt` sets the slideshow order (the first one is the Spotlight); `stories/<slug>.md` replaces the generated story for one photo.
+`curation/album_picks.txt` holds the chosen album photos as `A<index>|CODE|note`; `CODE` `ME` puts the photo in *Animals & Me*.
 
 ---
 

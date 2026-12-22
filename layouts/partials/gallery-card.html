@@ -10,7 +10,7 @@
   {{ $ratio := div (float .Width) .Height }}
   {{ $shape := "" }}
   {{ if ge $ratio 1.7 }}{{ $shape = "wide" }}{{ else if le $ratio 0.8 }}{{ $shape = "tall" }}{{ end }}
-  <a class="tile {{ $shape }}" href="{{ $p.RelPermalink }}"
+  <a class="tile {{ $shape }}{{ with $p.Params.colours }} c-{{ index . 0 }}{{ end }}" href="{{ $p.RelPermalink }}"
      data-bg="{{ $thumb.RelPermalink }}"
      data-full="{{ $big.RelPermalink }}"
      data-title="{{ $p.Title }}"

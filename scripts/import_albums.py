@@ -2,8 +2,8 @@
 """
 import_albums.py — bring the photos picked from the shared Google Photos albums into the site.
 
-Reads data/curation/album_items.json (index -> image URL, album, timestamp) and
-data/curation/album_picks.txt (which items to keep), downloads each picked photo at
+Reads curation/album_items.json (index -> image URL, album, timestamp) and
+curation/album_picks.txt (which items to keep), downloads each picked photo at
 2400 px on the long edge (the original full-resolution file never leaves Google Photos),
 burns in the signature watermark, strips metadata and saves a WebP page bundle:
 
@@ -28,7 +28,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from watermark import add_watermark  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-CUR = ROOT / "data" / "curation"
+CUR = ROOT / "curation"
 
 
 def main():
