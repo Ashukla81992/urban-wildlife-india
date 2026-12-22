@@ -10,7 +10,9 @@
   {{ end }}
   <div class="img-shield" aria-hidden="true"></div>
   <div class="fireflies" aria-hidden="true"></div>
+  <div class="hero-shine" aria-hidden="true"></div>
   <div class="hero-copy">
+    <img class="hero-logo" src="{{ "images/logo-512.png" | relURL }}" alt="The Urban Wildlife logo" width="130" height="122">
     <p class="eyebrow">India, through a patient lens</p>
     <h1 class="hero-title"><span class="ht-word">Urban</span><br><em class="ht-word">Wildlife</em></h1>
     <p class="hero-sub">Birds, beasts and tiny wonders living right beside us, photographed with respect and without disturbance.</p>
@@ -18,6 +20,7 @@
       <a href="{{ "gallery/" | relURL }}" class="btn-solid">Explore the gallery</a>
       <a href="{{ "animals/" | relURL }}" class="btn-ghost">Browse species</a>
     </div>
+    {{ partial "social.html" . }}
   </div>
   <div class="slide-caption" id="slide-caption">
     {{ range $i, $p := $featured }}<a href="{{ $p.RelPermalink }}" class="sc{{ if eq $i 0 }} active{{ end }}">{{ $p.Title }}<span> · {{ $p.Params.common_name }}</span></a>{{ end }}
@@ -30,9 +33,11 @@
 {{ with .Resources.GetMatch "cover.*" }}
 {{ $big := .Fit "1800x1400 webp q84" }}
 <section class="spotlight" aria-label="Spotlight photograph">
-  <div class="spot-stage" style="background-image:url('{{ $big.RelPermalink }}'); --ar: {{ div (float .Width) .Height }}">
-    <div class="img-shield" aria-hidden="true"></div>
-    <div class="lb-watermark" aria-hidden="true"></div>
+  <div class="spot-frame" style="--ar: {{ div (float .Width) .Height }}">
+    <div class="spot-stage" style="background-image:url('{{ $big.RelPermalink }}')">
+      <div class="img-shield" aria-hidden="true"></div>
+      <div class="lb-watermark" aria-hidden="true"></div>
+    </div>
   </div>
   <div class="spot-copy">
     <p class="eyebrow">★ Spotlight · my favourite frame</p>
