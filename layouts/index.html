@@ -9,9 +9,10 @@
     {{ end }}
   {{ end }}
   <div class="img-shield" aria-hidden="true"></div>
+  <div class="fireflies" aria-hidden="true"></div>
   <div class="hero-copy">
     <p class="eyebrow">India, through a patient lens</p>
-    <h1 class="hero-title">Urban<br><em>Wildlife</em></h1>
+    <h1 class="hero-title"><span class="ht-word">Urban</span><br><em class="ht-word">Wildlife</em></h1>
     <p class="hero-sub">Birds, beasts and tiny wonders living right beside us, photographed with respect and without disturbance.</p>
     <div class="hero-ctas">
       <a href="{{ "gallery/" | relURL }}" class="btn-solid">Explore the gallery</a>
@@ -45,9 +46,9 @@
 {{ end }}
 
 <section class="stats">
-  <div><strong>{{ len $gallery }}</strong><span>photographs</span></div>
-  <div><strong>{{ len .Site.Taxonomies.animals }}</strong><span>species &amp; subjects</span></div>
-  <div><strong>{{ len .Site.Taxonomies.categories }}</strong><span>animal groups</span></div>
+  <div><strong data-count="{{ len $gallery }}">{{ len $gallery }}</strong><span>photographs</span></div>
+  <div><strong data-count="{{ len .Site.Taxonomies.animals }}">{{ len .Site.Taxonomies.animals }}</strong><span>species &amp; subjects</span></div>
+  <div><strong data-count="{{ len .Site.Taxonomies.categories }}">{{ len .Site.Taxonomies.categories }}</strong><span>animal groups</span></div>
   <div><strong>0</strong><span>animals disturbed</span></div>
 </section>
 
@@ -57,8 +58,10 @@
     {{ range .Site.Taxonomies.categories.ByCount }}
       {{ $cover := "" }}
       {{ range first 1 (where .Pages "Params.species_code" "!=" "") }}{{ with .Resources.GetMatch "cover.*" }}{{ $cover = (.Fill "700x500 webp q75 Smart").RelPermalink }}{{ end }}{{ end }}
-      <a class="group-card" href="{{ "gallery/" | relURL }}#group={{ .Page.Title | urlize }}" style="background-image:url('{{ $cover }}')">
+      {{ $g := index site.Data.groups .Page.Title | default dict }}
+      <a class="group-card tilt" href="{{ "gallery/" | relURL }}#group={{ .Page.Title | urlize }}" style="background-image:url('{{ $cover }}'); --gc: {{ $g.colour | default "#d6b36a" | safeCSS }}">
         <span class="img-shield" aria-hidden="true"></span>
+        <span class="gc-emoji" aria-hidden="true">{{ $g.emoji }}</span>
         <span class="gc-label">{{ .Page.Title }}<small>{{ .Count }} photos</small></span>
       </a>
     {{ end }}

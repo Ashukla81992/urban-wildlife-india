@@ -1,0 +1,9 @@
+# Emoji and accent colour for each animal group (used on chips and group cards)
+Birds: { emoji: "🐦", colour: "#4cc9ff" }
+Mammals: { emoji: "🐘", colour: "#ff8a5c" }
+Reptiles: { emoji: "🦎", colour: "#b8f24a" }
+Amphibians: { emoji: "🐸", colour: "#2ee6c5" }
+"Insects & Spiders": { emoji: "🦋", colour: "#ffc93c" }
+Fish: { emoji: "🐟", colour: "#5b8cff" }
+"Plants & Fungi": { emoji: "🌸", colour: "#ff6fb5" }
+"Sky & Landscapes": { emoji: "🌙", colour: "#a68bff" }

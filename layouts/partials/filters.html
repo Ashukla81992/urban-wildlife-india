@@ -20,7 +20,8 @@
   <div class="fb-row chips" role="group" aria-label="Animal group">
     <button class="chip active" data-group="">All</button>
     {{ range .Site.Taxonomies.categories.ByCount }}
-      <button class="chip" data-group="{{ .Page.Title | urlize }}">{{ .Page.Title }} <span>{{ .Count }}</span></button>
+      {{ $g := index site.Data.groups .Page.Title | default dict }}
+      <button class="chip" data-group="{{ .Page.Title | urlize }}" style="--gc: {{ $g.colour | default "#d6b36a" | safeCSS }}">{{ with $g.emoji }}<i aria-hidden="true">{{ . }}</i> {{ end }}{{ .Page.Title }} <span>{{ .Count }}</span></button>
     {{ end }}
   </div>
   <div class="fb-row swatches" role="group" aria-label="Colour">

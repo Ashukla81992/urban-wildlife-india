@@ -3,12 +3,12 @@
 curate_gallery.py — rewrite gallery front matter from the curation lists.
 
 Inputs
-  data/curation/site_review.txt   one line per reviewed photo already in content/gallery:
+  curation/site_review.txt   one line per reviewed photo already in content/gallery:
                                    slug|CODE|scene        keep, identified as CODE
                                    slug|FIX:CODE|scene    keep, re-identified
                                    slug|BURST[:CODE]|...  near-duplicate of a better frame -> hidden
                                    slug|SKIP / DUP / LOW  not wildlife, exact duplicate, or unusable -> hidden
-  data/curation/album_picks.txt    A<index>|CODE|scene for photos imported from the shared albums
+  curation/album_picks.txt    A<index>|CODE|scene for photos imported from the shared albums
   scripts/species_data.py          species names, groups, colours and notes
 
 Hidden photos are only set to draft: true (curated: hidden), nothing is deleted.
@@ -28,7 +28,7 @@ from species_data import S, NAME_TO_CODE  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 GALLERY = ROOT / "content" / "gallery"
 MOMENTS = ROOT / "content" / "moments"
-CURATION = ROOT / "data" / "curation"
+CURATION = ROOT / "curation"
 IST = timezone(timedelta(hours=5, minutes=30))
 
 ALBUM_PLACES = {
