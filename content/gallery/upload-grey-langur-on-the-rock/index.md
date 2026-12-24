@@ -19,4 +19,6 @@ draft: false
 
 A grey langur sits on a rock with a calm, thoughtful expression. Langurs eat leaves and fruit and are at home in both forests and city trees. I kept my distance so the troop could keep feeding.
 
+The langur sat on the rock with a calm, thoughtful expression and a long grey coat. Langurs eat leaves and fruit and are at home in both forests and city trees. I kept my distance so the troop could carry on feeding.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

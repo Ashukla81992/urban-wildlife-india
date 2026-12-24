@@ -19,4 +19,6 @@ draft: false
 
 An Indian pond heron stalks through dry grass with its head lowered and eyes fixed on the ground. It waits patiently for frogs, insects and small fish. Quiet watching is the only way to see this moment.
 
+The heron walked through the dry grass with its head low and its eyes on the ground. It waits patiently for frogs, insects and small fish, moving very slowly until it strikes. Quiet watching was the only way to see this moment.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

@@ -19,4 +19,6 @@ draft: false
 
 Three green bee-eaters sit in a row on a thin wire, watching for insects to fly past. They catch bees and wasps in mid-air and beat them on a perch before eating. Their bright colours make them easy to find on a quiet morning.
 
+The three bee-eaters sat in a row on the thin wire, watching for insects to fly past. They catch bees and wasps in mid-air and beat them against a perch before eating. Their bright colours make them easy to spot on a quiet morning.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

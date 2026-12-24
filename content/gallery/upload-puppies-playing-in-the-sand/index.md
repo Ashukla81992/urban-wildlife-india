@@ -19,4 +19,6 @@ draft: false
 
 Two puppies play on a sandy patch, one standing tall and the other sitting back on its haunches. Play like this teaches young dogs how to share space. I watched from a distance so they stayed relaxed.
 
+The puppies were wrestling in the sand, with one playing the bigger role and the other pushing back. Play like this teaches young dogs how to read signals and share space. I watched from a distance so they could stay relaxed and keep playing.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

@@ -19,4 +19,6 @@ draft: false
 
 A close view of a black and white dog, its nose and ear turned toward the light. Dogs in our streets read our moods very well, and a calm approach goes a long way. I took this photo from a respectful distance.
 
+The dog turned its head toward the light and kept one eye on me the whole time. Dogs read our body language very closely, so I kept my movements slow and my posture relaxed. A little patience usually gives a much better picture than a fast approach.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

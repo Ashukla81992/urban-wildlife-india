@@ -19,4 +19,6 @@ draft: false
 
 A brown puppy sits in the sand and looks straight into the lens with a dark muzzle and big eyes. Puppies in our streets need food, shelter and kindness to grow up well. I crouched down to meet it at eye level.
 
+The puppy sat in the sand and looked straight into the camera with dark eyes and a soft muzzle. Puppies in our streets need food, shelter and gentle hands to grow up well. I crouched down to meet it at its own level.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

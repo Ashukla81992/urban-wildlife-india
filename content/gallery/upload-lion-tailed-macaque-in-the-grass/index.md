@@ -19,4 +19,6 @@ draft: false
 
 A lion-tailed macaque walks through the tall grass with its silver-brown mane flowing around its head. This endangered monkey lives only in the Western Ghats and needs intact forest. I kept my distance and let it move on its own schedule.
 
+The macaque moved through the grass with its silver-tipped mane spread around its head. This endangered monkey lives only in the Western Ghats, where it needs intact forest and a steady food supply. I kept my distance and let it take its own route through the grass.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

@@ -19,4 +19,6 @@ draft: false
 
 A striped blister beetle clings to the petals of a red hibiscus flower. Its bright colours are a warning that it is best left alone. I photographed it from a few centimetres away without touching it.
 
+The beetle clung to the red petal with its striped abdomen and dark head clearly visible. Blister beetles produce a chemical that can irritate skin, which is why their colours warn predators to keep away. I photographed it from close but did not touch it.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

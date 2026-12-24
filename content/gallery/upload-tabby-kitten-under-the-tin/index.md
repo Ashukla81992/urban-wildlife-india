@@ -19,4 +19,6 @@ draft: false
 
 A spotted kitten peeks out from the shadow under a rusty tin sheet, with wide, curious eyes. Young cats learn to hide, hunt and stay alert in places like this. I photographed it from low down so it could keep an eye on me.
 
+The kitten stayed low under the tin sheet with only its eyes and ears showing. Cats hide when they are unsure, and a sudden movement can send them deeper into cover. I waited, kept still and let it decide when to come out.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

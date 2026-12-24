@@ -19,4 +19,6 @@ draft: false
 
 A hoopoe walks along a dusty track, its fan-shaped crest raised and its black-and-white wings folded. Hoopoes probe the soil with long bills for insects and grubs. Seeing one on a country road always makes my day.
 
+The hoopoe walked slowly along the dusty track, probing the soil with its long bill. Its crest opened and closed as it moved, and its barred wings flashed as it stepped. I followed it at a distance until it moved off into the grass.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

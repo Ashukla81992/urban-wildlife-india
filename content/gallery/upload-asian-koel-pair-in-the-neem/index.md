@@ -19,4 +19,6 @@ draft: false
 
 A pair of Asian koels sit in a neem tree, one with a bright red eye and the other a spotted, barred plumage. The male's loud call is a sign of the breeding season. I stayed quietly on the ground below.
 
+The koels sat deep in the neem leaves, one with a bright red eye and the other barred with spots. The male's loud call is a sign of the breeding season, and the female lays her eggs in other birds' nests. I stayed on the ground below and watched them from there.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

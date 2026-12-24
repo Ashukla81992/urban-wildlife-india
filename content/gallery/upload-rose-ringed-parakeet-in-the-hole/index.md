@@ -19,4 +19,6 @@ draft: false
 
 A rose-ringed parakeet peeks out of a hollow in an old tree trunk, its red bill and green feathers standing out against the bark. Parakeets nest in tree holes like this one. I watched it quietly for a while.
 
+The parakeet looked out of its hollow with bright green feathers and a red bill. Parakeets nest in tree holes, and they often return to the same place each season. I watched quietly and did not move closer.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

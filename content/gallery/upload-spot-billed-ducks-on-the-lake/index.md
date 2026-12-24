@@ -19,4 +19,6 @@ draft: false
 
 Two Indian spot-billed ducks glide across calm lake water, with more ducks behind them. Their bright bill spots are visible even from afar. Lakes that keep a few shallow edges are great places to see them.
 
+The ducks glided across the calm water with more of their flock behind them. Their bright spots on the bill are easy to see even from a distance. Lakes that keep a few shallow edges are good places to find them.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

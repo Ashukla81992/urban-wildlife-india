@@ -19,4 +19,6 @@ draft: false
 
 A grey hornbill rests in a leafy tree, its long curved bill held high. Hornbills eat fruit and help spread seeds across the forest. Seeing one in a city park is a good sign that the big trees are still standing.
 
+The hornbill sat very upright and kept its long curved bill raised while scanning the leaves. Hornbills depend on big old trees for both food and nest holes, so their presence says a lot about a place. I was glad to see one this close to the city.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.

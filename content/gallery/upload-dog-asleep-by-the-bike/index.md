@@ -19,4 +19,6 @@ draft: false
 
 A dog lies fast asleep in the sand beside a motorbike wheel, its legs stretched out. Street dogs find a sunny patch of ground and make it their own. I took the photo quietly so it could keep sleeping.
 
+The dog had stretched out on the sand beside a motorbike wheel and fallen fast asleep. Street dogs find sunny patches and make them their own. I took the photo without a flash so it could keep sleeping.
+
 Wildlife comes first; if a subject changes its behaviour because of me, I have come too close.
