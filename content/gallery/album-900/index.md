@@ -1,5 +1,5 @@
 ---
-title: "Three turtles, one log, zero personal space"
+title: "Three flatmates, one 1BHK"
 date: 2026-03-30
 location: "India"
 species: "Freshwater Turtles"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Freshwater Turtles, three kinds basking on one log."
-description: "Freshwater Turtles: Three turtles, one log, zero personal space. Turtles haul out on logs to bask: the sun warms them, helps them digest and dries off algae a"
+description: "Freshwater Turtles: Three flatmates, one 1BHK. Turtles haul out on logs to bask: the sun warms them, helps them digest and dries off algae a"
 categories: ["Reptiles"]
 animals: ["Freshwater Turtles"]
 places: ["India"]
@@ -21,6 +21,9 @@ featured_order: 1
 spotlight: true
 draft: false
 ---
+Rent split three ways.\
+Nobody has cleaned since March.
+
 Three turtles, three different kinds, sharing one half-sunken log in the middle of a lake. Of all the frames I have taken, this is the one I keep coming back to.
 
 On the left is an Indian Flapshell Turtle (*Lissemys punctata*), a softshell with a leathery, olive shell and flaps of skin that close over its legs when it pulls them in. In the middle sits a dark, hard-shelled pond turtle with its neck stretched towards the sun. On the right is a Red-eared Slider (*Trachemys scripta elegans*), easy to tell by the yellow stripes on its head and neck.

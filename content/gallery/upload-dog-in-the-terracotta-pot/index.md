@@ -1,5 +1,5 @@
 ---
-title: "Bath is optional, the pot is not"
+title: "I planted a dog"
 date: 2026-12-24
 location: "India"
 species: "Indian Pariah Dog (Canis lupus familiaris)"
@@ -9,13 +9,15 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Pariah Dog, photographed in India."
-description: "Indian Pariah Dog: Bath is optional, the pot is not. A dog has curled up inside a large, weathered terracotta pot in the warm glow of a verandah."
+description: "Indian Pariah Dog: I planted a dog. A dog has curled up inside a large, weathered terracotta pot in the warm glow of a verandah."
 categories: ["Mammals"]
 animals: ["Indian Pariah Dog"]
 places: ["India"]
 colours: ['brown', 'white']
 draft: false
 ---
+Watered daily. Good sunlight.\
+Expecting puppies by monsoon.
 
 A dog has curled up inside a large, weathered terracotta pot in the warm glow of a verandah. Street dogs often find the one spot in town that feels safe for a nap. I photographed it at night and left it to rest.
 

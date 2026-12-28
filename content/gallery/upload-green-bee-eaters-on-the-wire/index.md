@@ -1,5 +1,5 @@
 ---
-title: "Three bee-eaters, waiting for the bell"
+title: "Men will be men"
 date: 2026-12-24
 location: "India"
 species: "Green Bee-eater (Merops orientalis)"
@@ -9,13 +9,16 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Green Bee-eater, photographed in India."
-description: "Green Bee-eater: Three bee-eaters, waiting for the bell. Three green bee-eaters sit in a row on a thin wire, watching for insects to fly past."
+description: "Green Bee-eater: Men will be men. Three green bee-eaters sit in a row on a thin wire, watching for insects to fly past."
 categories: ["Birds"]
 animals: ["Green Bee-eater"]
 places: ["India"]
 colours: ['green', 'blue', 'yellow']
 draft: false
 ---
+She walked past. Three heads turned. Same second, same angle, zero shame.
+
+Human, bird, any species: men will be men.
 
 Three green bee-eaters sit in a row on a thin wire, watching for insects to fly past. They catch bees and wasps in mid-air and beat them on a perch before eating. Their bright colours make them easy to find on a quiet morning.
 

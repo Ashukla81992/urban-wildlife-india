@@ -1,5 +1,5 @@
 ---
-title: "Carrying a nest on its back, half the work done"
+title: "“Get two small things for the house”"
 date: 2026-12-24
 location: "India"
 species: "Indian Palm Squirrel (Funambulus pennantii)"
@@ -9,13 +9,15 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Indian Palm Squirrel, photographed in India."
-description: "Indian Palm Squirrel: Carrying a nest on its back, half the work done."
+description: "Indian Palm Squirrel: “Get two small things for the house”."
 categories: ["Mammals"]
 animals: ["Indian Palm Squirrel"]
 places: ["India"]
 colours: ['brown', 'grey', 'orange']
 draft: false
 ---
+That is what she said.\
+This is trip number fourteen.
 
 A five-striped palm squirrel stands on the dirt with a bundle of dry grass in its paws, moving it toward a nest site.
 

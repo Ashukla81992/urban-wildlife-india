@@ -1,5 +1,5 @@
 ---
-title: "A bee-eater and a bulbul, one wire, no personal space"
+title: "The whole wire is empty, bro"
 date: 2020-01-01
 location: "India"
 species: "Green Bee-eater (Merops orientalis)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Green Bee-eater (Merops orientalis)."
-description: "Green Bee-eater: A bee-eater and a bulbul, one wire, no personal space. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees"
+description: "Green Bee-eater: The whole wire is empty, bro. The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees"
 categories: ["Birds"]
 animals: ["Green Bee-eater"]
 places: ["India"]
@@ -17,6 +17,10 @@ colours: ["green", "blue", "orange"]
 species_code: "GBE"
 draft: false
 ---
+Empty bus. Forty free seats.
+
+Him: sits right next to you.
+
 A quiet moment with a Green Bee-eater, and the Red-vented Bulbul (*Pycnonotus cafer*) that came to sit beside it.
 
 The Green Bee-eater is a jewel of open country, sallying out from wires and twigs to snatch bees and dragonflies. It bashes stinging prey against the perch to remove the venom before swallowing. On cold mornings bee-eaters huddle in a line on a wire, which is one of my favourite sights.
