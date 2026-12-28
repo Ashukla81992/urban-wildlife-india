@@ -2,16 +2,16 @@
 title: "Babblers and a squirrel, gossip circle"
 date: 2024-03-22
 location: "India"
-species: "Babbler (Argya sp.)"
-common_name: "Babbler"
-scientific_name: "Argya sp."
+species: "Large Grey Babbler (Argya malcolmi)"
+common_name: "Large Grey Babbler"
+scientific_name: "Argya malcolmi"
 camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO640"
-caption: "Babbler (Argya sp.), sharing crumbs with a squirrel."
+caption: "Large Grey Babbler (Argya malcolmi), sharing crumbs with a squirrel."
 description: "Babbler: Babblers and a squirrel, gossip circle. Babblers live in tight family groups, the 'seven sisters' of Indian folklore, and almost never travel alone"
 categories: ["Birds"]
-animals: ["Babbler"]
+animals: ["Large Grey Babbler"]
 places: ["India"]
 colours: ["brown", "grey"]
 species_code: "BABBLER"

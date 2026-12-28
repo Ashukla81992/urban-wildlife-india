@@ -41,6 +41,14 @@
         {{ range .GetTerms "places" }}<a class="tag" href="{{ .RelPermalink }}">📍 {{ .LinkTitle }}</a>{{ end }}
         {{ range .GetTerms "colours" }}<a class="tag tag-colour" href="{{ .RelPermalink }}"><i class="dot c-{{ .LinkTitle | lower }}"></i>{{ .LinkTitle }}</a>{{ end }}
       </div>
+      {{/* Links to this photo's own posts. Front matter: social: { instagram: URL, x: URL, youtube: URL } */}}
+      {{ with .Params.social }}
+      <div class="photo-tags photo-posts">
+        {{ with .instagram }}<a class="tag" href="{{ . }}" target="_blank" rel="noopener">See the Instagram post →</a>{{ end }}
+        {{ with .x }}<a class="tag" href="{{ . }}" target="_blank" rel="noopener">See the X post →</a>{{ end }}
+        {{ with .youtube }}<a class="tag" href="{{ . }}" target="_blank" rel="noopener">See the YouTube post →</a>{{ end }}
+      </div>
+      {{ end }}
       <p class="copyright-note">© {{ .Date.Year }} {{ .Site.Title }}. This photograph is protected by copyright. For prints or licensing, please get in touch through the About page.</p>
     </aside>
   </div>

@@ -14,7 +14,7 @@ categories: ["Plants & Fungi"]
 animals: ["Orange Jasmine"]
 places: ["India"]
 colours: ['white', 'green']
-draft: false
+draft: true
 ---
 
 White star-shaped flowers cluster among glossy dark green leaves.

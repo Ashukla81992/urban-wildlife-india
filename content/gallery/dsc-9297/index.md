@@ -2,24 +2,24 @@
 title: "Frog with a bad attitude"
 date: 2024-06-15
 location: "India"
-species: "Frog (Anura)"
-common_name: "Frog"
-scientific_name: "Anura"
+species: "Bicoloured Frog (Clinotarsus curtipes)"
+common_name: "Bicoloured Frog"
+scientific_name: "Clinotarsus curtipes"
 camera: "Nikon D5300"
 lens: "70-300mm f/4.5-6.3 AF-P VR"
 settings: "ISO800"
-caption: "Frog (Anura)."
-description: "Frog: Frog with a bad attitude. Frogs are the night choir of the monsoon and a sensitive measure of how clean our water is."
+caption: "Bicoloured Frog (Clinotarsus curtipes)."
+description: "Bicoloured Frog: Frog with a bad attitude. Frogs are the night choir of the monsoon and a sensitive measure of how clean our water is."
 categories: ["Amphibians"]
-animals: ["Frog"]
+animals: ["Bicoloured Frog"]
 places: ["India"]
 colours: ["brown", "green"]
 species_code: "FROGX"
 draft: false
 ---
-I found this Frog going about its day, unbothered by the city around it.
+I found this Bicoloured Frog going about its day, unbothered by the city around it.
 
-Frogs are the night choir of the monsoon and a sensitive measure of how clean our water is.
+This frog lives in the leaf litter and streams of the Western Ghats and nowhere else on Earth. Frogs are a sensitive measure of how clean our water is.
 
 Amphibians need clean water and damp shelter, two things that are vanishing fast from our cities.
 
