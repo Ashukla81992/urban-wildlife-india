@@ -1,5 +1,5 @@
 ---
-title: "Jumping spider, front row seat"
+title: "Watching the neighbours fight"
 date: 2020-01-01
 location: "India"
 species: "Jumping Spider (Salticidae)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Jumping Spider (Salticidae)."
-description: "Jumping Spider: Jumping spider, front row seat. Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats"
+description: "Jumping Spider: Watching the neighbours fight. Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats"
 categories: ["Insects & Spiders"]
 animals: ["Jumping Spider"]
 places: ["India"]
@@ -19,6 +19,9 @@ featured: true
 featured_order: 11
 draft: false
 ---
+Best seat in the building.\
+I only came to water the plants.
+
 I spent a while watching this Jumping Spider before taking a single frame.
 
 Jumping spiders have some of the best eyesight of any invertebrate and stalk their prey like tiny cats. They are curious, turning to look straight at the camera, which makes them a joy to photograph.

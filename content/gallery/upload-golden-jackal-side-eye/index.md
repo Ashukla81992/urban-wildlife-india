@@ -1,5 +1,5 @@
 ---
-title: "Side-eye from the grass, no comment"
+title: "I heard my name"
 date: 2026-12-24
 location: "India"
 species: "Golden Jackal (Canis aureus)"
@@ -9,13 +9,15 @@ camera: ""
 lens: ""
 settings: ""
 caption: "Golden Jackal, photographed in India."
-description: "Golden Jackal: Side-eye from the grass, no comment. A golden jackal stands in dry grass and looks back over its shoulder."
+description: "Golden Jackal: I heard my name. A golden jackal stands in dry grass and looks back over its shoulder."
 categories: ["Mammals"]
 animals: ["Golden Jackal"]
 places: ["India"]
 colours: ['brown', 'orange', 'grey']
 draft: false
 ---
+Go on. Finish the sentence.\
+I am listening.
 
 A golden jackal stands in dry grass and looks back over its shoulder. Jackals are shy and adaptable, living in farmland, scrub and even near cities. I waited for it to settle before taking this shot.
 

@@ -1,5 +1,5 @@
 ---
-title: "Crow and pigeon, frenemies"
+title: "Main character. And the friend."
 date: 2020-01-01
 location: "India"
 species: "House Crow (Corvus splendens)"
@@ -9,7 +9,7 @@ camera: ""
 lens: ""
 settings: ""
 caption: "House Crow (Corvus splendens)."
-description: "House Crow: Crow and pigeon, frenemies. Clever, bold and endlessly curious, the House Crow is the true city bird of India"
+description: "House Crow: Main character. And the friend. Clever, bold and endlessly curious, the House Crow is the true city bird of India"
 categories: ["Birds"]
 animals: ["House Crow"]
 places: ["India"]
@@ -17,6 +17,9 @@ colours: ["black", "grey"]
 species_code: "CROW"
 draft: false
 ---
+Took one solo photo in my life.\
+Look who came.
+
 I found this House Crow going about its day, unbothered by the city around it.
 
 Clever, bold and endlessly curious, the House Crow is the true city bird of India. I find them more interesting the longer I watch: they plan, cooperate and remember faces.
