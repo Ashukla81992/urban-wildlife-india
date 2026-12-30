@@ -54,12 +54,18 @@
   <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}" />
   <link rel="stylesheet" href="{{ "css/main.css" | relURL }}" />
   <link rel="stylesheet" href="{{ "css/studio.css" | relURL }}" />
+  <link rel="stylesheet" href="{{ "css/noir.css" | relURL }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,500..900&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 </head>
 <body class="protected{{ if .IsHome }} home{{ end }}">
   <div class="grain" aria-hidden="true"></div>
+  {{ if .IsHome }}<div class="intro" aria-hidden="true">
+    <div class="intro-shutter top"></div><div class="intro-shutter bottom"></div>
+    <div class="intro-core"><img src="{{ "images/logo-160.png" | relURL }}" alt="" width="64" height="60"><span class="intro-count">00</span><span class="intro-bar"><i></i></span><span class="intro-word">Urban Wildlife India</span></div>
+  </div>{{ end }}
+  <div class="cursor" aria-hidden="true"><span class="cursor-label">View</span></div>
   {{ partial "header.html" . }}
 
   <main id="main-content">
