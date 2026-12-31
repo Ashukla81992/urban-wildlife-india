@@ -54,8 +54,8 @@
       <p class="reel-hint">Scroll <i aria-hidden="true">→</i></p>
     </div>
     <div class="reel-track">
-      {{ range $i, $p := $featured }}{{ with $p.Resources.GetMatch "cover.*" }}{{ $im := .Fill "900x1100 webp q80 Smart" }}
-      <a class="reel-card" href="{{ $p.RelPermalink }}">
+      {{ range $i, $p := $featured }}{{ with $p.Resources.GetMatch "cover.*" }}{{ $im := .Fit "1400x1000 webp q80" }}
+      <a class="reel-card" href="{{ $p.RelPermalink }}" style="--ar: {{ div (float .Width) .Height }}">
         <span class="reel-img" style="background-image:url('{{ $im.RelPermalink }}')"></span>
         <span class="img-shield" aria-hidden="true"></span>
         <span class="reel-no">{{ printf "%02d" (add $i 1) }}</span>

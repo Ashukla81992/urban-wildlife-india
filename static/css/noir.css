@@ -552,3 +552,42 @@ body::before {
   .blink, .flash, .vf-focus { display: none !important; }
   .lightbox:not([hidden])::after { display: none; }
 }
+
+/* ── Show whole photos: no portrait crops of landscape frames ── */
+/* Hero: the photo is shown whole (contain) over a blurred, darkened copy of itself */
+.hero-slides .slide { background-size: cover; transform: scale(1.04); }
+.hero-slides .slide.active { transform: scale(1); }
+.hero-slides .slide::before, .hero-slides .slide::after {
+  content: ""; position: absolute; background-image: inherit; background-repeat: no-repeat; background-position: center;
+}
+.hero-slides .slide::before { inset: -60px; z-index: 0; background-size: cover; filter: blur(38px) brightness(.45) saturate(.8); }
+.hero-slides .slide::after { inset: 0; z-index: 1; background-size: contain; }
+@media (min-width: 641px) {
+  /* keep the text column over the blurred margin where there is one */
+  .hero-slides .slide::after { background-position: 62% center; }
+}
+
+/* Featured reel: each card takes its photo's own shape */
+.reel-card { width: auto; height: clamp(240px, 50vh, 520px); aspect-ratio: var(--ar, 1.5); }
+.reel-img { transform: scale(1.06) translateX(var(--px, 0)); }
+@media (max-width: 640px) {
+  .reel-card { width: 86vw; height: auto; }
+  .reel-img { transform: none; }
+}
+
+/* Group plates: landscape, like the photos */
+.gc-plate { aspect-ratio: 3 / 2; }
+@media (max-width: 640px) {
+  /* Phones: the whole photo sits at the top of the stage, the words below it */
+  .hero-slides .slide::after { background-position: center top; }
+  .hero-slides::after { background: linear-gradient(0deg, var(--bg) 0%, rgba(6,7,9,.92) 52%, rgba(6,7,9,0) 66%); }
+  .hero-copy { bottom: 7.4rem; }
+  .hero-copy .social, .hero-copy .eyebrow { display: none; }
+  .hero-ctas { flex-wrap: nowrap; gap: .6rem; margin-top: 1.4rem; }
+  .hero-ctas .btn-solid, .hero-ctas .btn-ghost { flex: 1 1 50%; padding: .9rem .5rem; font-size: .58rem; letter-spacing: .08em; white-space: nowrap; }
+  .hero-ctas i { display: none; }
+  .hero-sub { font-size: .95rem; }
+  .hero-num { top: 46%; font-size: 7rem; height: 7rem; opacity: .35; }
+  .hn-roll b { height: 7rem; }
+  .viewfinder { inset: .8rem .8rem auto; height: calc((100vw - 16px) / 1.5 - 1.6rem); }
+}
