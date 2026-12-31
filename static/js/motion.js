@@ -20,6 +20,19 @@
   onScroll();
 
   var root = document.documentElement;
+  /* Spotlight callout lines: drawn in pixels so they stay 1px wide */
+  var hsSvg = document.querySelector(".hs-lines");
+  function layoutLines() {
+    if (!hsSvg) return;
+    var w = hsSvg.clientWidth, h = hsSvg.clientHeight;
+    hsSvg.setAttribute("viewBox", "0 0 " + w + " " + h);
+    hsSvg.querySelectorAll("line").forEach(function (l) {
+      l.setAttribute("x1", l.dataset.x1 * w / 100); l.setAttribute("y1", l.dataset.y1 * h / 100);
+      l.setAttribute("x2", l.dataset.x2 * w / 100); l.setAttribute("y2", l.dataset.y2 * h / 100);
+    });
+  }
+  layoutLines(); addEventListener("resize", layoutLines);
+
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { root.classList.add("ready", "no-intro"); return; }
 
   /* Reveals. A clipped element has no visible area, so IntersectionObserver
@@ -29,7 +42,8 @@
     document.querySelectorAll(list).forEach(function (el) { el.classList.add(cls); pending.push(el); });
   }
   cue(".bento .tile, .gc-plate, .term-card", "cue");
-  cue(".section-head, .spot-copy, .stats > div, .colour-pill, .photo-info > *, .footer-inner > *", "fade-cue");
+  cue(".section-head, .spot-copy, .stats > div, .colour-pill, .photo-info > *, .footer-inner > *, .ethic-head", "fade-cue");
+  cue(".ethic-steps li", "fade-cue");
 
   var checking = false;
   function check() {
@@ -173,6 +187,7 @@
       var sr = spot.getBoundingClientRect(), q = clamp((innerHeight - sr.top) / (innerHeight * .9), 0, 1);
       spot.style.setProperty("--ci", ((1 - q) * 14).toFixed(2) + "%");
       if (spotStage) spotStage.style.setProperty("--ss", (1.18 - q * .18).toFixed(3));
+      if (sr.top < innerHeight * .55) spot.classList.add("live");
     }
 
     if (stats && !counted && stats.getBoundingClientRect().top < innerHeight * .85) {

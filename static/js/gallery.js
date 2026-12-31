@@ -239,9 +239,14 @@
     slides.forEach(function (_, i) {
       var b = document.createElement("button");
       b.setAttribute("aria-label", "Show photo " + (i + 1));
+      b.innerHTML = "<span>" + String(i + 1).padStart(2, "0") + "</span>";
       b.addEventListener("click", function () { go(i); restart(); });
       dotsBox.appendChild(b); dots.push(b);
     });
+    var roll = root.querySelector(".hn-roll");
+    var prev = root.querySelector(".ht-prev"), next = root.querySelector(".ht-next");
+    if (prev) prev.addEventListener("click", function () { go(cur - 1); restart(); });
+    if (next) next.addEventListener("click", function () { go(cur + 1); restart(); });
     function go(n) {
       slides[cur].classList.remove("active");
       if (caps[cur]) caps[cur].classList.remove("active");
@@ -250,6 +255,7 @@
       slides[cur].classList.add("active");
       if (caps[cur]) caps[cur].classList.add("active");
       dots[cur].classList.add("active");
+      if (roll) roll.style.transform = "translateY(" + (-cur * 100 / slides.length) + "%)";
     }
     function restart() { clearInterval(timer); timer = setInterval(function () { go(cur + 1); }, 6500); }
     dots[0].classList.add("active");

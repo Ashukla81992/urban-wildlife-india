@@ -19,6 +19,10 @@ source_album: "Single shares"
 featured: true
 featured_order: 1
 spotlight: true
+hotspots:
+  - { x: 21.5, y: 49, cx: 4, cy: 14, tag: "Left", name: "Indian Flapshell Turtle", sci: "Lissemys punctata", note: "Native", tone: "ok" }
+  - { x: 44, y: 50.5, cx: 28, cy: 70, tag: "Middle", name: "Pond turtle", sci: "", note: "Native", tone: "ok" }
+  - { x: 53.5, y: 48.5, cx: 62, cy: 12, tag: "Right", name: "Red-eared Slider", sci: "Trachemys scripta elegans", note: "Not native", tone: "warn" }
 draft: false
 ---
 Rent split three ways.\
