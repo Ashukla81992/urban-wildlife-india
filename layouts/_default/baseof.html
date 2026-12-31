@@ -62,10 +62,10 @@
 <body class="protected{{ if .IsHome }} home{{ end }}">
   <div class="grain" aria-hidden="true"></div>
   {{ if .IsHome }}<div class="intro" aria-hidden="true">
-    <div class="intro-shutter top"></div><div class="intro-shutter bottom"></div>
-    <div class="intro-core"><img src="{{ "images/logo-160.png" | relURL }}" alt="" width="64" height="60"><span class="intro-count">00</span><span class="intro-bar"><i></i></span><span class="intro-word">Urban Wildlife India</span></div>
+    <svg class="iris" aria-hidden="true"></svg>
+    <div class="intro-core"><img src="{{ "images/logo-160.png" | relURL }}" alt="" width="64" height="60"><span class="intro-count">00</span><span class="intro-bar"><i></i></span><span class="intro-word">{{ partial "cam.html" . }} Urban Wildlife India</span></div>
   </div>{{ end }}
-  <div class="cursor" aria-hidden="true"><span class="cursor-label">View</span></div>
+  <div class="cursor" aria-hidden="true">{{ partial "cam.html" . }}<span class="cursor-label">View</span></div>
   {{ partial "header.html" . }}
 
   <main id="main-content">

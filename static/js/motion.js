@@ -73,6 +73,41 @@
   addEventListener("hashchange", function () { setTimeout(queue, 60); });
   queue();
 
+  /* ── Aperture: eight blades around a hole; t = 0 closed, 1 fully open ── */
+  var NS = "http://www.w3.org/2000/svg";
+  function buildIris(svg, gradient) {
+    if (!svg) return null;
+    svg.setAttribute("viewBox", "-100 -100 200 200");
+    svg.setAttribute("preserveAspectRatio", "xMidYMid slice");
+    if (gradient) svg.innerHTML = '<defs><linearGradient id="bladeFill" x1="0" y1="0" x2="1" y2="1">' +
+      '<stop offset="0" stop-color="#17191d"/><stop offset=".55" stop-color="#0b0c0e"/><stop offset="1" stop-color="#202328"/></linearGradient></defs>';
+    var blades = [];
+    for (var i = 0; i < 8; i++) { var pg = document.createElementNS(NS, "polygon"); svg.appendChild(pg); blades.push(pg); }
+    svg._blades = blades; drawIris(svg, 0); return svg;
+  }
+  function drawIris(svg, t) {
+    var n = 8, r = t * 150, Ro = 320, tw = (1 - t) * 1.1, pts;
+    for (var i = 0; i < n; i++) {
+      var a0 = i * 2 * Math.PI / n, a1 = (i + 1) * 2 * Math.PI / n;
+      pts = [
+        [r * Math.cos(a0 + tw), r * Math.sin(a0 + tw)],
+        [r * Math.cos(a1 + tw), r * Math.sin(a1 + tw)],
+        [Ro * Math.cos(a1 + .35), Ro * Math.sin(a1 + .35)],
+        [Ro * Math.cos(a0 + .35), Ro * Math.sin(a0 + .35)]
+      ];
+      svg._blades[i].setAttribute("points", pts.map(function (p) { return p[0].toFixed(2) + "," + p[1].toFixed(2); }).join(" "));
+    }
+  }
+  function tween(dur, fn, done) {
+    var t0 = performance.now();
+    (function step(t) { var k = Math.min(1, (t - t0) / dur); fn(k); if (k < 1) requestAnimationFrame(step); else if (done) done(); })(t0);
+  }
+  function openIris(svg, dur, done) {
+    if (!svg) { if (done) done(); return; }
+    tween(dur, function (k) { drawIris(svg, 1 - Math.pow(1 - k, 3)); }, done);
+  }
+  var introIris = buildIris(document.querySelector(".intro .iris"), true);
+
   /* ── Intro: count to 100, then open the shutter (once per visit) ── */
   var intro = document.querySelector(".intro");
   function ready() { root.classList.add("ready"); }
@@ -87,9 +122,10 @@
       intro.style.setProperty("--p", e.toFixed(3));
       if (k < 1) return requestAnimationFrame(step);
       setTimeout(function () {
-        intro.classList.add("done"); setTimeout(ready, 250);
-        setTimeout(function () { intro.classList.add("gone"); }, 1300);
-      }, 180);
+        intro.classList.add("done");
+        openIris(introIris, 1000, function () { intro.classList.add("gone"); });
+        setTimeout(ready, 350);
+      }, 220);
     })(t0);
   } else {
     root.classList.add("no-intro");
@@ -211,4 +247,34 @@
   }
   nums.forEach(function (n) { n.textContent = "0"; });
   requestAnimationFrame(frame);
+
+  /* ── Camera moves on the hero: shutter blink, flash and a focus lock ── */
+  if (hero) {
+    var blink = buildIris(hero.querySelector(".blink"), false);
+    var flash = document.createElement("div"); flash.className = "flash"; flash.setAttribute("aria-hidden", "true"); hero.appendChild(flash);
+    var focus = hero.querySelector(".vf-focus"), frameNo = hero.querySelector(".vf-frame");
+    var lock = function () {
+      if (!focus) return;
+      focus.classList.remove("lock"); void focus.offsetWidth;
+      focus.style.left = (40 + Math.random() * 30).toFixed(1) + "%"; focus.style.top = (38 + Math.random() * 22).toFixed(1) + "%";
+      focus.classList.add("lock");
+    };
+    document.addEventListener("uwi:slide", function (e) {
+      if (frameNo) frameNo.textContent = String(e.detail + 1).padStart(2, "0");
+      if (blink) {
+        drawIris(blink, 1); blink.classList.add("on");
+        tween(170, function (k) { drawIris(blink, 1 - k); }, function () {
+          flash.classList.remove("on"); void flash.offsetWidth; flash.classList.add("on");
+          tween(320, function (k) { drawIris(blink, 1 - Math.pow(1 - k, 3)); }, function () { blink.classList.remove("on"); });
+        });
+      }
+      setTimeout(lock, 450);
+    });
+    var firstLock = setInterval(function () { if (root.classList.contains("ready")) { clearInterval(firstLock); setTimeout(lock, 900); } }, 100);
+  }
+
+  /* Cursor squeezes like a shutter button on click */
+  if (ring && fine) document.addEventListener("pointerdown", function () {
+    ring.classList.remove("click"); void ring.offsetWidth; ring.classList.add("click");
+  });
 })();

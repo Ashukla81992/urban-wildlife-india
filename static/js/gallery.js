@@ -256,6 +256,7 @@
       if (caps[cur]) caps[cur].classList.add("active");
       dots[cur].classList.add("active");
       if (roll) roll.style.transform = "translateY(" + (-cur * 100 / slides.length) + "%)";
+      document.dispatchEvent(new CustomEvent("uwi:slide", { detail: cur }));
     }
     function restart() { clearInterval(timer); timer = setInterval(function () { go(cur + 1); }, 6500); }
     dots[0].classList.add("active");

@@ -21,6 +21,12 @@
     </div>
     {{ partial "social.html" . }}
   </div>
+  <div class="viewfinder" aria-hidden="true">
+    <i class="vf-c tl"></i><i class="vf-c tr"></i><i class="vf-c bl"></i><i class="vf-c br"></i>
+    <span class="vf-focus"></span>
+    <span class="vf-read"><b class="vf-rec"></b>AF-C <em>·</em> <span class="vf-frame">01</span> / {{ printf "%02d" (len $featured) }} <em>·</em> RAW</span>
+  </div>
+  <svg class="iris blink" aria-hidden="true"></svg>
   <div class="hero-num" aria-hidden="true"><span class="hn-roll">{{ range $i, $p := $featured }}<b>{{ printf "%02d" (add $i 1) }}</b>{{ end }}</span></div>
   <div class="hero-timeline">
     <div class="slide-caption" id="slide-caption">
@@ -83,7 +89,7 @@
     {{ end }}
   </div>
   <div class="spot-copy">
-    <p class="eyebrow"><span class="sec-no">02</span>Spotlight, the frame I'd keep</p>
+    <p class="eyebrow"><span class="sec-no">02</span>{{ partial "cam.html" . }} Spotlight, the frame I'd keep</p>
     <h2 class="spot-title">{{ $sp.Title }}</h2>
     <p class="spot-species">{{ $sp.Params.common_name }}{{ with $sp.Params.location }} · {{ . }}{{ end }}</p>
     <div class="spot-story">{{ $sp.Content | truncate 700 }}</div>
