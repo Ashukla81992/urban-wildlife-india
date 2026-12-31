@@ -9,23 +9,62 @@
     {{ end }}
   {{ end }}
   <div class="img-shield" aria-hidden="true"></div>
-  <div class="fireflies" aria-hidden="true"></div>
-  <div class="hero-shine" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
   <div class="hero-copy">
-    <img class="hero-logo" src="{{ "images/logo-512.png" | relURL }}" alt="The Urban Wildlife logo" width="130" height="122">
+    <img class="hero-logo" src="{{ "images/logo-512.png" | relURL }}" alt="The Urban Wildlife logo" width="88" height="83">
     <p class="eyebrow">India, through a patient lens</p>
-    <h1 class="hero-title"><span class="ht-word">Urban</span><br><em class="ht-word">Wildlife</em></h1>
+    <h1 class="hero-title"><span class="line"><span class="chrome">Urban</span></span><span class="line"><em class="split">Wildlife</em></span></h1>
     <p class="hero-sub">Birds, beasts and tiny wonders living right beside us, photographed with respect and without disturbance.</p>
     <div class="hero-ctas">
-      <a href="{{ "gallery/" | relURL }}" class="btn-solid">Explore the gallery</a>
+      <a href="{{ "gallery/" | relURL }}" class="btn-solid">Explore the gallery <i aria-hidden="true">→</i></a>
       <a href="{{ "animals/" | relURL }}" class="btn-ghost">Browse species</a>
     </div>
     {{ partial "social.html" . }}
   </div>
-  <div class="slide-caption" id="slide-caption">
-    {{ range $i, $p := $featured }}<a href="{{ $p.RelPermalink }}" class="sc{{ if eq $i 0 }} active{{ end }}">{{ $p.Title }}<span> · {{ $p.Params.common_name }}</span></a>{{ end }}
+  <div class="viewfinder" aria-hidden="true">
+    <i class="vf-c tl"></i><i class="vf-c tr"></i><i class="vf-c bl"></i><i class="vf-c br"></i>
+    <span class="vf-focus"></span>
+    <span class="vf-read"><b class="vf-rec"></b>AF-C <em>·</em> <span class="vf-frame">01</span> / {{ printf "%02d" (len $featured) }} <em>·</em> RAW</span>
   </div>
-  <div class="slide-dots" aria-hidden="true"></div>
+  <svg class="iris blink" aria-hidden="true"></svg>
+  <div class="hero-num" aria-hidden="true"><span class="hn-roll">{{ range $i, $p := $featured }}<b>{{ printf "%02d" (add $i 1) }}</b>{{ end }}</span></div>
+  <div class="hero-timeline">
+    <div class="slide-caption" id="slide-caption">
+      {{ range $i, $p := $featured }}<a href="{{ $p.RelPermalink }}" class="sc{{ if eq $i 0 }} active{{ end }}"><small>Frame {{ printf "%02d" (add $i 1) }} · {{ $p.Date.Format "Jan 2, 2006" }}</small>{{ $p.Title }}<span>{{ $p.Params.common_name }}</span></a>{{ end }}
+    </div>
+    <div class="slide-dots" aria-hidden="true"></div>
+    <div class="ht-ctrl">
+      <button class="ht-btn ht-prev" aria-label="Previous photo">←</button>
+      <button class="ht-btn ht-next" aria-label="Next photo">→</button>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  {{ $names := slice }}{{ range first 18 .Site.Taxonomies.animals.ByCount }}{{ $names = $names | append .Page.Title }}{{ end }}
+  {{ range seq 2 }}<span class="marquee-set">{{ range $names }}<span>{{ . }}</span><i>✦</i>{{ end }}</span>{{ end }}
+</div></div>
+
+<section class="reel" aria-label="Featured frames" style="--n: {{ len $featured }}">
+  <div class="reel-pin">
+    <div class="reel-head">
+      <p class="eyebrow"><span class="sec-no">01</span>Featured frames</p>
+      <h2 class="reel-title">The ones that <em>stayed</em> with me</h2>
+      <p class="reel-hint">Scroll <i aria-hidden="true">→</i></p>
+    </div>
+    <div class="reel-track">
+      {{ range $i, $p := $featured }}{{ with $p.Resources.GetMatch "cover.*" }}{{ $im := .Fit "1400x1000 webp q80" }}
+      <a class="reel-card" href="{{ $p.RelPermalink }}" style="--ar: {{ div (float .Width) .Height }}">
+        <span class="reel-img" style="background-image:url('{{ $im.RelPermalink }}')"></span>
+        <span class="img-shield" aria-hidden="true"></span>
+        <span class="reel-no">{{ printf "%02d" (add $i 1) }}</span>
+        <span class="reel-cap"><strong>{{ $p.Title }}</strong><small>{{ $p.Params.common_name }}</small></span>
+      </a>
+      {{ end }}{{ end }}
+    </div>
+    <div class="reel-progress"><i></i></div>
+  </div>
 </section>
 
 {{ with index (where $gallery "Params.spotlight" true) 0 }}
@@ -33,22 +72,44 @@
 {{ with .Resources.GetMatch "cover.*" }}
 {{ $big := .Fit "1800x1400 webp q84" }}
 <section class="spotlight" aria-label="Spotlight photograph">
+  <div class="spot-glow" aria-hidden="true"></div>
   <div class="spot-frame" style="--ar: {{ div (float .Width) .Height }}">
     <div class="spot-stage" style="background-image:url('{{ $big.RelPermalink }}')">
       <div class="img-shield" aria-hidden="true"></div>
       <div class="lb-watermark" aria-hidden="true"></div>
     </div>
+    {{ with $sp.Params.hotspots }}
+    <svg class="hs-lines" aria-hidden="true">
+      {{ range . }}<line data-x1="{{ .x }}" data-y1="{{ .y }}" data-x2="{{ .cx }}" data-y2="{{ .cy }}" pathLength="1"/>{{ end }}
+    </svg>
+    {{ range $k, $h := . }}
+    <span class="hs-dot" style="left:{{ $h.x }}%; top:{{ $h.y }}%; --k:{{ $k }}" aria-hidden="true"></span>
+    <span class="hs-card" style="left:{{ $h.cx }}%; top:{{ $h.cy }}%; --k:{{ $k }}"><small>{{ $h.tag }}</small><strong>{{ $h.name }}</strong>{{ with $h.sci }}<em>{{ . }}</em>{{ end }}{{ with $h.note }}<i class="{{ $h.tone | default "" }}">{{ . }}</i>{{ end }}</span>
+    {{ end }}
+    {{ end }}
   </div>
   <div class="spot-copy">
-    <p class="eyebrow">★ Spotlight · my favourite frame</p>
+    <p class="eyebrow"><span class="sec-no">02</span>{{ partial "cam.html" . }} Spotlight, the frame I'd keep</p>
     <h2 class="spot-title">{{ $sp.Title }}</h2>
     <p class="spot-species">{{ $sp.Params.common_name }}{{ with $sp.Params.location }} · {{ . }}{{ end }}</p>
     <div class="spot-story">{{ $sp.Content | truncate 700 }}</div>
-    <a class="btn-solid" href="{{ $sp.RelPermalink }}">Read the whole story</a>
+    <a class="btn-ghost" href="{{ $sp.RelPermalink }}">Read the whole story <i aria-hidden="true">→</i></a>
   </div>
 </section>
 {{ end }}
 {{ end }}
+
+<section class="ethic" aria-label="How I photograph">
+  <div class="ethic-head">
+    <p class="eyebrow"><span class="sec-no">03</span>Field method</p>
+    <h2 class="section-label">Close to wildlife, <em>never</em> too close</h2>
+  </div>
+  <ol class="ethic-steps">
+    <li><span class="es-no">01</span><strong>Keep my distance</strong><p>A long lens does the walking. If an animal changes what it is doing because of me, I am too close.</p></li>
+    <li><span class="es-no">02</span><strong>Wait quietly</strong><p>No calls, no bait, no flash. The best frames come after the animal forgets I am there.</p></li>
+    <li><span class="es-no">03</span><strong>Leave no trace</strong><p>No nests touched, no branches moved, no locations shared for rare or nesting species.</p></li>
+  </ol>
+</section>
 
 <section class="stats">
   <div><strong data-count="{{ len $gallery }}">{{ len $gallery }}</strong><span>photographs</span></div>
@@ -58,15 +119,14 @@
 </section>
 
 <section class="section">
-  <div class="section-head"><h2 class="section-label">Explore by group</h2></div>
+  <div class="section-head"><h2 class="section-label"><span class="sec-no">04</span>Explore by group</h2></div>
   <div class="group-cards">
     {{ range .Site.Taxonomies.categories.ByCount }}
       {{ $cover := "" }}
       {{ range first 1 (where .Pages "Params.species_code" "!=" "") }}{{ with .Resources.GetMatch "cover.*" }}{{ $cover = (.Fill "700x500 webp q75 Smart").RelPermalink }}{{ end }}{{ end }}
       {{ $g := index site.Data.groups .Page.Title | default dict }}
-      <a class="group-card tilt" href="{{ "gallery/" | relURL }}#group={{ .Page.Title | urlize }}" style="background-image:url('{{ $cover }}'); --gc: {{ $g.colour | default "#d6b36a" | safeCSS }}">
-        <span class="img-shield" aria-hidden="true"></span>
-        <span class="gc-emoji" aria-hidden="true">{{ $g.emoji }}</span>
+      <a class="group-card" href="{{ "gallery/" | relURL }}#group={{ .Page.Title | urlize }}">
+        <span class="gc-plate"><span class="gc-img" style="background-image:url('{{ $cover }}')"></span><span class="img-shield" aria-hidden="true"></span></span>
         <span class="gc-label">{{ .Page.Title }}<small>{{ .Count }} photos</small></span>
       </a>
     {{ end }}
@@ -74,7 +134,7 @@
 </section>
 
 <section class="section">
-  <div class="section-head"><h2 class="section-label">Explore by colour</h2><p class="muted">Looking for something grey? Or a flash of blue? Pick a colour.</p></div>
+  <div class="section-head"><h2 class="section-label"><span class="sec-no">05</span>Explore by colour</h2><p class="muted">Looking for something grey? Or a flash of blue? Pick a colour.</p></div>
   <div class="colour-wheel">
     {{ range .Site.Taxonomies.colours.ByCount }}
       <a class="colour-pill c-{{ .Name }}" href="{{ "gallery/" | relURL }}#colour={{ .Name }}"><i class="dot c-{{ .Name }}"></i>{{ .Name | title }} <span>{{ .Count }}</span></a>
@@ -83,7 +143,7 @@
 </section>
 
 <section class="section">
-  <div class="section-head"><h2 class="section-label">Latest from the field</h2><a href="{{ "gallery/" | relURL }}" class="link-more">View all →</a></div>
+  <div class="section-head"><h2 class="section-label"><span class="sec-no">06</span>Latest from the field</h2><a href="{{ "gallery/" | relURL }}" class="link-more">View all →</a></div>
   <div class="bento" id="featured-gallery">
     {{ range first 16 $gallery.ByDate.Reverse }}
       {{ partial "gallery-card.html" . }}
