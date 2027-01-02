@@ -26,5 +26,5 @@ python3 scripts/apply_metadata.py
 
 ## Notes
 - Needs Hugo extended ≥ 0.157.
-- Live: ashukla81992.github.io/urban-wildlife-india
+- Live: urbanwildlifegallery.shuklalabs.com
 - verified: scaffolded 2026-09-18 (commands taken from repo scripts/README; run once to confirm)

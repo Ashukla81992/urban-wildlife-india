@@ -2,7 +2,7 @@
 
 > A high-performance, dark-mode wildlife photography gallery — built with Hugo, deployed free on GitHub Pages.
 
-**Live site →** [ashukla81992.github.io/urban-wildlife-india](https://ashukla81992.github.io/urban-wildlife-india/)
+**Live site →** [urbanwildlifegallery.shuklalabs.com](https://urbanwildlifegallery.shuklalabs.com/)
 
 ---
 

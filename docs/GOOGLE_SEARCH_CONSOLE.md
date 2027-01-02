@@ -2,7 +2,7 @@
 
 Property URL should be:
 
-`https://ashukla81992.github.io/urban-wildlife-india/`
+`https://urbanwildlifegallery.shuklalabs.com/`
 
 ## 1. HTML file upload (recommended file name is fixed)
 
@@ -11,7 +11,7 @@ Property URL should be:
 3. Push to `main` and wait until **Actions → Deploy to GitHub Pages** finishes (green).
 4. In a **private/incognito** window, open:
 
-   `https://ashukla81992.github.io/urban-wildlife-india/google623a1e4044f495b1.html`
+   `https://urbanwildlifegallery.shuklalabs.com/google623a1e4044f495b1.html`
 
    You should see the same text as inside the downloaded file.
 5. Click **Verify** in Search Console.
