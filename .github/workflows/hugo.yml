@@ -57,7 +57,7 @@ jobs:
         run: |
           hugo \
             --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+            --baseURL "https://${{ steps.pages.outputs.host }}${{ steps.pages.outputs.base_path }}/"
 
       # Exact file body must match Google's download (HTML file upload method).
       - name: Ensure Google Search Console verification file
