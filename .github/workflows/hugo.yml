@@ -57,7 +57,7 @@ jobs:
         run: |
           hugo \
             --minify \
-            --baseURL "https://ashukla81992.github.io/urban-wildlife-india/"
+            --baseURL "${{ steps.pages.outputs.base_url }}/"
 
       # Exact file body must match Google's download (HTML file upload method).
       - name: Ensure Google Search Console verification file
